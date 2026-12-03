@@ -1,6 +1,22 @@
 {
  "dates": [
   {
+   "key": "2026-12-03",
+   "date": "2026-12-03",
+   "label": "Thu 12/03/2026",
+   "summary": "quiet day, 0 bid requests, 2 social media",
+   "file": "archive/2026-12-03.html",
+   "kml": "archive/2026-12-03.kml",
+   "geojson": "archive/2026-12-03.geojson",
+   "counts": {
+    "roof_search": 2,
+    "callable_lead_pins": 0,
+    "kml_points": 2,
+    "roof_social_media": 2
+   },
+   "archived_at": "2026-12-03T07:11:18-06:00"
+  },
+  {
    "key": "2026-12-02",
    "date": "2026-12-02",
    "label": "Wed 12/02/2026",
@@ -957,6 +973,6 @@
    "archived_at": "2026-10-19T18:06:09-05:00"
   }
  ],
- "latest": "2026-12-02",
+ "latest": "2026-12-03",
  "note": "Storm-Maps daily report archive. Root index.html is the latest report; each archive page has its own pins."
 }
