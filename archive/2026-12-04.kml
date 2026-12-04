@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Fri 12/4/2026</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="23">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="20">
+                <name>No contact</name>
+            </Folder>
+            <Placemark id="25">
+                <name>109 mph Mount Washington NH - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 109 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); NH: no state commercial roofing license (can solicit)</description>
+                <Point id="24">
+                    <coordinates>-71.3033,44.2705,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="27">
+                <name>75 mph 3 N Pine Springs TX - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 75 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); TX: no state commercial roofing license (can solicit)</description>
+                <Point id="26">
+                    <coordinates>-104.83,31.93,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="29">
+                <name>70 mph Pine Springs TX - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 70 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); TX: no state commercial roofing license (can solicit)</description>
+                <Point id="28">
+                    <coordinates>-104.81,31.89,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="21">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="22">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="30">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="31">
+            <name>No-license states (not researched) — 0</name>
+        </Folder>
+        <Folder id="32">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="33">
+            <Style id="36">
+                <IconStyle id="37">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="38">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="41">
+                <IconStyle id="42">
+                    <color>ff0080ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="43">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="46">
+                <IconStyle id="47">
+                    <color>ff0080ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="48">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Social Media — 3 (1 with phone/email)</name>
+            <Placemark id="35">
+                <name>Fahle building, 101 S Center St (Shelter Insurance - Linda Fahle; Evergreen Design; Shear Bliss; tanning salon) (Shelbina, MO)</name>
+                <description>Social Media | has contact: Yes
+NEW this report
+commercial building partial collapse (wall/structure gave way ~midnight 12/3; cause not reported - NOT storm-confirmed) | Open - partial building collapse (MO can solicit; not storm-confirmed) | 2026-12-03 3:07 PM CST (WGEM); also Muddy River News and KTVO 12/3
+Downtown building at 101 S. Center St., Shelbina MO partially collapsed shortly after midnight Thursday 12/3 (bricks/wall gave way). It housed Shelter Insurance and a tanning salon (owned by Fahle), Evergreen Design (sign co.) and Shear Bliss (hair salon). No injuries. Owner: building is old but maintained; "not sure what will happen with the building." Police/fire gave no cause.
+Contact: Linda Fahle (building owner; Shelter Insurance agent)
+Phone: 573-588-2185
+Email: LFahle@ShelterInsurance.com
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (general info, not legal advice)
+Website: https://www.shelterinsurance.com/CA/agent/LFAHLE
+Confidence: High for contact (owner named in news; agent page at same address). Lead quality LOW-MEDIUM: structural collapse, cause unknown, not a storm event; roof need unconfirmed
+Source: https://www.wgem.com/2026/12/03/downtown-shelbina-building-collapses-overnight-owner-explains-whats-next-her-family/ ; https://muddyrivernews.com/top-stories/shelbina-building-owner-is-keeping-partial-collapse-in-perspective/20261203171423/
+~231 mi from Omaha</description>
+                <styleUrl>#36</styleUrl>
+                <Point id="34">
+                    <coordinates>-92.040459,39.692927,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="40">
+                <name>MAPCO gas station (exact store/address not given in the article) (Silverhill / Loxley area, AL)</name>
+                <description>Social Media | has contact: No
+NEW this report
+storm damage to commercial roof/canopy (tornado, Silverhill-Loxley AL, ~5:40-6:00 AM CST 12/4) | Open - tornado damage (AL No; awareness only) | 2026-12-04 6:43 AM CST (WKRG; photos from Baldwin EMA)
+Radar-confirmed tornado touched down SW of Silverhill and tracked N-NE toward Loxley, crossing AL-59 ~5:55 AM; Baldwin EMA photo caption: "Damage at MAPCO gas station." CR48 east of CR9 blocked by trees/power lines; ~5,700 customers without power. NWS MOB LSR: 3 N Clay City tornado 11:42Z (trees/powerlines, debris signature).
+Contact: MAPCO (store not identified)
+Phone: -
+Email: -
+Can solicit: No (State license/registration required)
+State license; threshold: $100,000+ per undertaking (raised from $50,000 on Oct 1, 2024) (general info, not legal advice)
+Website: https://www.mapcoexpress.com/
+Confidence: Low - store not identified; location approximate (town center)
+Source: https://www.wkrg.com/top-stories/tornado-touches-down-in-baldwin-county/
+~869 mi from Omaha</description>
+                <styleUrl>#41</styleUrl>
+                <Point id="39">
+                    <coordinates>-87.7514,30.5452,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="45">
+                <name>North Ranch Gateway shopping center (owner/manager not named) (Westlake Village, CA)</name>
+                <description>Social Media | has contact: No
+NEW this report
+storm damage to commercial roof (record rain 12/1, roof damaged, businesses red-tagged) | Open - roof damage, red-tagged (CA No; awareness only) | 2026-12-03 2:24 PM PST (KCLU)
+North Ranch Gateway Mall, Westlake Village (TJ Maxx, Royal Egg Cafe, Jersey Mike's, Muzen Sushi, TRU Bowl, eLoong Dumplings, Banfield Pet Hospital): roof damaged in Tuesday's (12/1) storm, 10"+ rain in 24h; several buildings red-tagged and businesses closed; TJ Maxx open.
+Contact: Center owner/manager not identified
+Phone: -
+Email: -
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)
+Website: -
+Confidence: Low - owner not identified; location approximate
+Source: https://www.kclu.org/2026-12-03/popular-westlake-village-restaurants-and-shops-red-tagged-after-record-rainfall
+~1338 mi from Omaha</description>
+                <styleUrl>#46</styleUrl>
+                <Point id="44">
+                    <coordinates>-118.8056,34.1458,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
