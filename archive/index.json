@@ -1,6 +1,26 @@
 {
  "dates": [
   {
+   "key": "2026-12-06",
+   "date": "2026-12-06",
+   "label": "Sun 12/06/2026",
+   "summary": "163 storm bldgs (112 w/ contact), 0 bid requests, 3 social media",
+   "file": "archive/2026-12-06.html",
+   "kml": "archive/2026-12-06.kml",
+   "geojson": "archive/2026-12-06.geojson",
+   "counts": {
+    "storm_building_with_contact": 112,
+    "swath_or_outline": 5,
+    "storm_report": 7,
+    "storm_building_no_contact": 51,
+    "roof_search": 3,
+    "callable_lead_pins": 163,
+    "kml_points": 173,
+    "roof_social_media": 3
+   },
+   "archived_at": "2026-12-06T07:24:35-06:00"
+  },
+  {
    "key": "2026-12-05-pm",
    "date": "2026-12-05",
    "label": "Dec 5 PM (evening run)",
@@ -1025,6 +1045,6 @@
    "archived_at": "2026-10-19T18:06:09-05:00"
   }
  ],
- "latest": "2026-12-05-pm",
+ "latest": "2026-12-06",
  "note": "Storm-Maps daily report archive. Root index.html is the latest report; each archive page has its own pins."
 }
