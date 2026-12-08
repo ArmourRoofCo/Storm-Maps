@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <base href="../"><!-- SM-ARCHIVE-BASE: lets callstatus.js and called.json resolve from the site root -->
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_a1ca607f588fafc53f8179f5a3408ac0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    
+                    <style>
+                        .foliumpopup {
+                            margin: auto;
+                        }
+                       .foliumpopup table{
+                            margin: auto;
+                        }
+                        .foliumpopup tr{
+                            text-align: left;
+                        }
+                        .foliumpopup th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.css"/>
+</head>
+<body>
+    
+    <div style="position:fixed;bottom:30px;left:30px;z-index:9999;background:white;padding:8px;border:1px solid #888;font-size:13px;max-width:330px"><b>Storm leads Dec 8 (68 mph)</b><br><span style="color:#00b300">&#9679;</span> Building – has contact (phone and/or email)<br><span style="color:#ff8c00">&#9679;</span> Building – no phone or email found<br><span style="color:red">&#9679;</span> 2in+ hail ground report · <span style="color:red">&#9711;</span> 5-mile lead radius (report-based)<br><span style="color:#6a1b9a">&#9679;</span> 68+ mph wind gust report<br><span style="color:#1565c0">&#9679;</span> rain report/gauge over 2in · <span style="color:#1565c0">&#9711;</span> 2-mile lead radius · dashed blue = MRMS QPE 2in+ radar estimate (unconfirmed)<br><span style="display:inline-block;width:14px;height:9px;background:rgba(128,0,128,.15);border:1.5px dashed purple"></span> 2in+ radar hail swath (MRMS MESH) – Radar estimate (unconfirmed)<br><b>Report basis</b> <small>(confirmed always rank first)</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#555;border:2px solid #555"></span> Solid = confirmed ground report (measured, or spotter/public)<br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:rgba(85,85,85,.3);border:2px dashed #555"></span> <span style="display:inline-block;width:14px;height:9px;background:rgba(128,0,128,.15);border:1.5px dashed purple"></span> Light / dashed = Radar estimate (unconfirmed)<br><b>Can solicit?</b> <small>(state license — general info, not legal advice)</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#00b300;border:3px solid #c62828"></span> <span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#ff8c00;border:3px solid #c62828"></span> Red ring = do not solicit (state license required / pending)<br><small>Fill color still means contact: <span style="color:#00b300">green</span> = has phone/email · <span style="color:#ff8c00">orange</span> = none. Use the “Can solicit only” layer to hide No pins.</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#bdbdbd;border:2px solid #9e9e9e"></span> No-license states (not researched) — counts only, layer off by default<br><span style="color:#d4a017;font-size:15px;text-shadow:0 0 1px #000">&#9733;</span> Our Assets (HailTrace prior lead/customer/bid) <small>– dashed ring = low-precision location</small><br><span style="display:inline-block;width:11px;height:11px;background:#1a3d8f;border:2px solid #00b300;border-radius:2px"></span> <span style="display:inline-block;width:11px;height:11px;background:#1a3d8f;border:2px solid #ff8c00;border-radius:2px"></span> Bid Requests (square “B”)<br><span style="display:inline-block;width:11px;height:11px;background:#7b2cbf;border:2px solid #00b300;border-radius:50%"></span> <span style="display:inline-block;width:11px;height:11px;background:#7b2cbf;border:2px solid #ff8c00;border-radius:50%"></span> Social Media (round “S”)<br><small>Ring/pin color: <span style="color:#00b300">green</span> = has phone and/or email · <span style="color:#ff8c00">orange</span> = no phone or email</small><br><b>Assets hit:</b> 0 (HailTrace)<br><b>This report:</b> 0 solicitable storm buildings; 13 no-license (layer off by default); hail 0 reports 2in+ + 0 MESH swaths; wind 5 gust sites (thunderstorm 0 / non-thunderstorm 5); rain 0 over 2in within 180 miles<br>Rain check: within 180 miles of Omaha<br><i>Contacts only: untick the 'no contact' layers. Solicit only: enable 'Can solicit only'. Grey layer: no-license states not researched.</i></div>
+    <script src="callstatus.js"></script>
+    
+            <div class="folium-map" id="map_a1ca607f588fafc53f8179f5a3408ac0" ></div>
+        
+<!-- SM-DATEPICKER:BEGIN -->
+<div id="sm-datepick" style="position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:10000;background:#fff;border:1px solid #888;border-radius:4px;padding:4px 8px;font:13px sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.3);max-width:92vw">
+ <label for="sm-date-sel"><b>Report date:</b></label>
+ <select id="sm-date-sel" style="font:13px sans-serif;max-width:60vw"></select>
+ <span id="sm-date-note" style="color:#b3261e;margin-left:4px"></span>
+</div>
+<script>
+(function(){
+  var C={"date": "2026-12-08", "key": "2026-12-08", "label": "Tue 12/08/2026", "live": "https://armourroofco.github.io/Storm-Maps/"};
+  var sel=document.getElementById('sm-date-sel'), note=document.getElementById('sm-date-note');
+  function opt(v,t,s){var o=document.createElement('option');o.value=v;o.textContent=t;if(s)o.selected=true;sel.appendChild(o);}
+  function only(){sel.innerHTML='';opt('',C.label,true);sel.disabled=true;note.innerHTML=' <a href="'+C.live+'" target="_blank">open live map for other dates</a>';}
+  function build(j,base){
+    var L=j.dates||[];if(!L.length){only();return;}
+    sel.innerHTML='';sel.disabled=false;note.innerHTML='';var have=false;
+    L.forEach(function(e){var t=e.label+(e.key===j.latest?' \u2014 latest':'')+(e.summary?' \u00b7 '+e.summary:'');
+      var s=e.key===C.key;have=have||s;opt(e.key,t,s);});
+    if(!have)opt(C.key,C.label+' (this file)',true);
+    sel.onchange=function(){var k=sel.value;var e=L.filter(function(x){return x.key===k;})[0];if(!e)return;
+      window.location.href=(k===j.latest)?(base||'./'):(base+e.file);};
+    if(C.key!==j.latest){note.innerHTML=' archived report \u00b7 <a href="'+(base||'./')+'">back to latest</a>';}
+    // ?date=YYYY-MM-DD on the live root jumps to that archived day
+    var q=(location.search.match(/[?&]date=([0-9A-Za-z-]+)/)||[])[1];
+    if(q&&q!==C.key){var e=L.filter(function(x){return x.key===q;})[0];if(e&&q!==j.latest)location.replace(base+e.file);}
+  }
+  function get(u){return fetch(u+(u.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json();});}
+  var onLive=/^https?:$/.test(location.protocol);
+  only();
+  (onLive?get('archive/index.json').then(function(j){build(j,'');}):Promise.reject())
+   .catch(function(){return get(C.live+'archive/index.json').then(function(j){build(j,C.live);});})
+   .catch(function(){only();});
+})();
+</script>
+<!-- SM-DATEPICKER:END -->
+<!-- SM-COLLAPSE:BEGIN -->
+<style id="sm-collapse-css">
+.sm-fold-btn{display:block;width:100%;box-sizing:border-box;margin:0;font:bold 13px/1.2 sans-serif;color:#fff;background:#1a3d8f;border:0;border-radius:3px;padding:7px 10px;min-height:32px;cursor:pointer;text-align:left;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.sm-fold-btn:focus-visible{outline:2px solid #ff8c00;outline-offset:1px}
+.leaflet-control-layers.sm-fold-host{padding:4px}
+.leaflet-control-layers.sm-fold-host .sm-fold-btn{margin-bottom:4px}
+.leaflet-control-layers.sm-folded>:not(.sm-fold-btn){display:none!important}
+.leaflet-control-layers.sm-folded .sm-fold-btn{margin-bottom:0}
+.sm-legend-host .sm-fold-btn{margin:-4px -4px 6px -4px;width:calc(100% + 8px)}
+.sm-legend-host.sm-folded{padding:4px!important;max-width:none!important;width:auto!important}
+.sm-legend-host.sm-folded .sm-fold-btn{margin:0;width:auto}
+.sm-legend-host.sm-folded>.sm-fold-body{display:none!important}
+@media (max-width:767px){
+ .leaflet-control-layers.sm-fold-host .leaflet-control-layers-list{max-height:55vh;overflow-y:auto}
+ .sm-legend-host{left:10px!important;bottom:20px!important;max-width:calc(100vw - 20px)!important;box-sizing:border-box}
+ .sm-legend-host>.sm-fold-body{max-height:45vh;overflow-y:auto}
+}
+</style>
+<script>
+(function(){
+  var NARROW=768, K_F='sm.filters.open', K_L='sm.legend.open';
+  function get(k){try{var v=localStorage.getItem(k);return v===null?null:v==='1';}catch(e){return null;}}
+  function put(k,v){try{localStorage.setItem(k,v?'1':'0');}catch(e){}}
+  function dflt(k){var v=get(k);return v===null?window.innerWidth>=NARROW:v;}
+  function makeBtn(name,key,hosts){
+    var b=document.createElement('button');b.type='button';b.className='sm-fold-btn';
+    function set(open,save){
+      hosts.forEach(function(h){h.classList.toggle('sm-folded',!open);});
+      b.textContent=name+(open?' \u25BE':' \u25B8');b.setAttribute('aria-expanded',open?'true':'false');
+      b.title=(open?'Hide ':'Show ')+name.toLowerCase();
+      if(save)put(key,open);
+      clearPicker();
+    }
+    b.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();
+      set(hosts[0].classList.contains('sm-folded'),true);});
+    b._smSet=set;return b;
+  }
+  function stopMap(el){if(window.L&&L.DomEvent){L.DomEvent.disableClickPropagation(el);L.DomEvent.disableScrollPropagation(el);}}
+  function setupFilters(){
+    var cs=[].slice.call(document.querySelectorAll('.leaflet-control-layers')).filter(function(c){return !c.classList.contains('sm-fold-host');});
+    if(!cs.length)return false;
+    cs.forEach(function(c,i){
+      c.classList.add('sm-fold-host');
+      var b=makeBtn(cs.length>1?'Filters '+(i+1):'Filters',K_F,[c]);
+      b.id=i?'sm-filters-btn-'+(i+1):'sm-filters-btn';
+      c.insertBefore(b,c.firstChild);b._smSet(dflt(K_F),false);
+    });
+    return true;
+  }
+  function setupLegends(){
+    var ds=[].slice.call(document.querySelectorAll('div[style]')).filter(function(d){
+      var s=(d.getAttribute('style')||'').replace(/\s+/g,'').toLowerCase();
+      return s.indexOf('position:fixed')>=0 && !d.closest('#sm-datepick') && d.id!=='sm-datepick' &&
+             !d.classList.contains('sm-legend-host') && !d.closest('.leaflet-container') && d.title!=='Gray markers have been called';
+    });
+    ds.forEach(function(d,i){
+      d.classList.add('sm-legend-host');
+      var body=document.createElement('div');body.className='sm-fold-body';
+      while(d.firstChild)body.appendChild(d.firstChild);
+      var b=makeBtn(ds.length>1?'Legend '+(i+1):'Legend',K_L,[d]);
+      b.id=i?'sm-legend-btn-'+(i+1):'sm-legend-btn';
+      d.appendChild(b);d.appendChild(body);stopMap(d);b._smSet(dflt(K_L),false);
+    });
+    return ds.length>0;
+  }
+  // keep the top map controls (Filters, zoom, search) clear of the centred date picker when they would overlap
+  function clearPicker(){
+    var p=document.getElementById('sm-datepick'),tops=document.querySelectorAll('.leaflet-top');
+    for(var i=0;i<tops.length;i++)tops[i].style.top='';
+    if(!p)return;var r=p.getBoundingClientRect();if(!r.height)return;
+    var narrow=window.innerWidth<NARROW,hits=[];
+    for(i=0;i<tops.length;i++){var hit=false;
+      [].slice.call(tops[i].children).forEach(function(c){var q=c.getBoundingClientRect();
+        if(q.width&&q.left<r.right&&q.right>r.left&&q.top<r.bottom)hit=true;});
+      hits.push(hit);}
+    var any=hits.some(function(h){return h;});
+    // on phones shift both top corners together so the right column never lands on the left search box
+    for(i=0;i<tops.length;i++)if(hits[i]||(narrow&&any))tops[i].style.top=Math.ceil(r.bottom+4-tops[i].getBoundingClientRect().top)+'px';
+  }
+  var tries=0,fOK=false,lDone=false;
+  function run(){
+    if(!lDone){lDone=true;setupLegends();}  // static legend HTML only (one pass; never the called-counter)
+    if(!fOK)fOK=setupFilters();
+    clearPicker();
+    if(!fOK&&++tries<40)setTimeout(run,250);
+  }
+  window.addEventListener('resize',clearPicker);
+  if(window.MutationObserver){var p=document.getElementById('sm-datepick');if(p)new MutationObserver(clearPicker).observe(p,{childList:true,subtree:true,characterData:true});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>
+<!-- SM-COLLAPSE:END -->
+</body>
+<script>
+    
+    
+            var map_a1ca607f588fafc53f8179f5a3408ac0 = L.map(
+                "map_a1ca607f588fafc53f8179f5a3408ac0",
+                {
+                    center: [41.2565, -95.9345],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_37c196341bd58cffcb3fd35f4409f6b2 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri World Imagery",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_37c196341bd58cffcb3fd35f4409f6b2.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var tile_layer_5f846d986997f891be66f5b1730b8ef0 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_5f846d986997f891be66f5b1730b8ef0.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var feature_group_68e7f42c19634031d35953c77264fb5d = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_68e7f42c19634031d35953c77264fb5d.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var feature_group_eb492f372f3ca7fcf4baa47882a0b820 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_5a1e1959f3da00da7ad876fd0308bdea = L.circleMarker(
+                [44.2705, -71.3033],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+        var popup_b3d8e2124d5193907e8168b201bfcb1c = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_1adce25a37d73ab98142257901e7dd41 = $(`<div id="html_1adce25a37d73ab98142257901e7dd41" style="width: 100.0%; height: 100.0%;"><b>127 mph – Mount Washington (KMWN) NH</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - ASOS/AWOS measured gust (METAR)<br>12/07 2101Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – No state license<br>127 mph measured non-thunderstorm gust at the Mount Washington summit observatory (KMWN PK WND 270110/01). Gusts 98-108 kt most of the evening of 12/7 and night of 12/8.<br><small>IEM ASOS METAR archive (measured); no NWS LSR; SPC has no non-thunderstorm wind. Summit observatory (6,288 ft) - 0 C/I buildings &gt;=10k SF within 5 mi (FEMA/ORNL USA Structures; same site as prior runs).</small><br>QUALIFIES - 127 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures); NH: no state commercial roofing license (can solicit)</div>`)[0];
+                popup_b3d8e2124d5193907e8168b201bfcb1c.setContent(html_1adce25a37d73ab98142257901e7dd41);
+            
+        
+
+        circle_marker_5a1e1959f3da00da7ad876fd0308bdea.bindPopup(popup_b3d8e2124d5193907e8168b201bfcb1c)
+        ;
+
+        
+    
+    
+            circle_marker_5a1e1959f3da00da7ad876fd0308bdea.bindTooltip(
+                `<div>
+                     127 mph Mount Washington (KMWN) NH (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_a4584a2307396ff37748cd3140ab6c6e_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_a4584a2307396ff37748cd3140ab6c6e_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_a4584a2307396ff37748cd3140ab6c6e = L.geoJson(null, {
+                onEachFeature: geo_json_a4584a2307396ff37748cd3140ab6c6e_onEachFeature,
+            
+                style: geo_json_a4584a2307396ff37748cd3140ab6c6e_styler,
+            ...{
+}
+        });
+
+        function geo_json_a4584a2307396ff37748cd3140ab6c6e_add (data) {
+            geo_json_a4584a2307396ff37748cd3140ab6c6e
+                .addData(data);
+        }
+            geo_json_a4584a2307396ff37748cd3140ab6c6e_add({"features": [{"geometry": {"coordinates": [[[-71.2021010025849, 44.2705], [-71.20258830341795, 44.27760269132823], [-71.20404551294371, 44.28463697985624], [-71.20645859743783, 44.29153512154018], [-71.20980431757752, 44.29823068350471], [-71.21405045224888, 44.30465918382797], [-71.21915610885385, 44.31075871253765], [-71.22507211712829, 44.31647052783794], [-71.2317415026785, 44.32173962182511], [-71.23910003567576, 44.32651525024367], [-71.24707684942474, 44.33075142118134], [-71.25559512284846, 44.334407337996254], [-71.26457282031728, 44.33744779221096], [-71.27392348169688, 44.33984350258929], [-71.28355705500657, 44.341571397130664], [-71.29338076366915, 44.3426148352661], [-71.3033, 44.34296376811594], [-71.31321923633084, 44.3426148352661], [-71.32304294499342, 44.341571397130664], [-71.3326765183031, 44.33984350258929], [-71.3420271796827, 44.33744779221096], [-71.35100487715152, 44.334407337996254], [-71.35952315057524, 44.33075142118134], [-71.36749996432422, 44.32651525024367], [-71.37485849732148, 44.32173962182511], [-71.3815278828717, 44.31647052783794], [-71.38744389114613, 44.31075871253765], [-71.3925495477511, 44.30465918382797], [-71.39679568242246, 44.29823068350471], [-71.40014140256216, 44.29153512154018], [-71.40255448705628, 44.28463697985624], [-71.40401169658203, 44.27760269132823], [-71.40449899741509, 44.2705], [-71.40401169658203, 44.26339730867177], [-71.40255448705628, 44.25636302014376], [-71.40014140256216, 44.24946487845982], [-71.39679568242246, 44.242769316495284], [-71.3925495477511, 44.236340816172024], [-71.38744389114613, 44.23024128746235], [-71.3815278828717, 44.224529472162054], [-71.37485849732148, 44.21926037817489], [-71.36749996432422, 44.21448474975632], [-71.35952315057524, 44.21024857881866], [-71.35100487715152, 44.20659266200374], [-71.3420271796827, 44.20355220778904], [-71.3326765183031, 44.20115649741071], [-71.32304294499342, 44.19942860286933], [-71.31321923633084, 44.1983851647339], [-71.3033, 44.19803623188405], [-71.29338076366915, 44.1983851647339], [-71.28355705500657, 44.19942860286933], [-71.27392348169688, 44.20115649741071], [-71.26457282031728, 44.20355220778904], [-71.25559512284846, 44.20659266200374], [-71.24707684942474, 44.21024857881866], [-71.23910003567576, 44.21448474975632], [-71.2317415026785, 44.21926037817489], [-71.22507211712829, 44.224529472162054], [-71.21915610885385, 44.23024128746235], [-71.21405045224888, 44.236340816172024], [-71.20980431757752, 44.242769316495284], [-71.20645859743783, 44.24946487845982], [-71.20404551294371, 44.25636302014376], [-71.20258830341795, 44.26339730867177], [-71.2021010025849, 44.2705]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_a4584a2307396ff37748cd3140ab6c6e.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – Mount Washington (KMWN) NH (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_a4584a2307396ff37748cd3140ab6c6e.addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+            var circle_marker_aca566a19d9bbab9b349034b2202d57b = L.circleMarker(
+                [46.58, -112.25],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+        var popup_cd14a9e0dbb8f8616adb3d6d62607923 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_fa94175bedaab0cef3c4a082306ea586 = $(`<div id="html_fa94175bedaab0cef3c4a082306ea586" style="width: 100.0%; height: 100.0%;"><b>81 mph – 5 SE Blossburg MT</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, measured)<br>12/08 0357Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: No</b> – State license/registration required<br>81 mph measured non-thunderstorm gust, NWS TFX LSR 2026-12-08T03:57:00Z. Highly localized and terrain-influenced based on the surrounding regional wind sensors.<br><small>SPC: not listed (non-thunderstorm wind is not in SPC). NWS TFX remark: &quot;Highly localized and terrain-influenced based on the surrounding regional wind sensors.&quot; Public report on the Continental Divide west of Helena (MacDonald Pass area). Nearby ASOS: Helena (KHLN) below 68.</small><br>QUALIFIES - 81 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures); MT: state license required, not held (missed opportunity; buildings counted, not researched)</div>`)[0];
+                popup_cd14a9e0dbb8f8616adb3d6d62607923.setContent(html_fa94175bedaab0cef3c4a082306ea586);
+            
+        
+
+        circle_marker_aca566a19d9bbab9b349034b2202d57b.bindPopup(popup_cd14a9e0dbb8f8616adb3d6d62607923)
+        ;
+
+        
+    
+    
+            circle_marker_aca566a19d9bbab9b349034b2202d57b.bindTooltip(
+                `<div>
+                     81 mph 5 SE Blossburg MT (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_3963465f553564d7ab2a3dc34968dffa_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_3963465f553564d7ab2a3dc34968dffa_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_3963465f553564d7ab2a3dc34968dffa = L.geoJson(null, {
+                onEachFeature: geo_json_3963465f553564d7ab2a3dc34968dffa_onEachFeature,
+            
+                style: geo_json_3963465f553564d7ab2a3dc34968dffa_styler,
+            ...{
+}
+        });
+
+        function geo_json_3963465f553564d7ab2a3dc34968dffa_add (data) {
+            geo_json_3963465f553564d7ab2a3dc34968dffa
+                .addData(data);
+        }
+            geo_json_3963465f553564d7ab2a3dc34968dffa_add({"features": [{"geometry": {"coordinates": [[[-112.14457378726746, 46.58], [-112.14508144329768, 46.58710269132823], [-112.14659952238327, 46.59413697985624], [-112.14911340459275, 46.60103512154018], [-112.15259887986623, 46.60773068350471], [-112.15702238117146, 46.61415918382797], [-112.16234130777275, 46.62025871253765], [-112.1685044354993, 46.62597052783794], [-112.17545241006201, 46.63123962182511], [-112.18311831866767, 46.63601525024367], [-112.19142833442581, 46.64025142118134], [-112.20030242734195, 46.643907337996254], [-112.20965513505026, 46.64694779221096], [-112.21939638586278, 46.64934350258929], [-112.22943236620907, 46.651071397130664], [-112.23966642411219, 46.6521148352661], [-112.25, 46.65246376811594], [-112.26033357588781, 46.6521148352661], [-112.27056763379093, 46.651071397130664], [-112.28060361413722, 46.64934350258929], [-112.29034486494974, 46.64694779221096], [-112.29969757265805, 46.643907337996254], [-112.30857166557419, 46.64025142118134], [-112.31688168133233, 46.63601525024367], [-112.32454758993799, 46.63123962182511], [-112.3314955645007, 46.62597052783794], [-112.33765869222725, 46.62025871253765], [-112.34297761882854, 46.61415918382797], [-112.34740112013377, 46.60773068350471], [-112.35088659540725, 46.60103512154018], [-112.35340047761673, 46.59413697985624], [-112.35491855670232, 46.58710269132823], [-112.35542621273254, 46.58], [-112.35491855670232, 46.57289730867177], [-112.35340047761673, 46.56586302014376], [-112.35088659540725, 46.55896487845982], [-112.34740112013377, 46.552269316495284], [-112.34297761882854, 46.545840816172024], [-112.33765869222725, 46.53974128746235], [-112.3314955645007, 46.534029472162054], [-112.32454758993799, 46.52876037817489], [-112.31688168133233, 46.52398474975632], [-112.30857166557419, 46.51974857881866], [-112.29969757265805, 46.51609266200374], [-112.29034486494974, 46.51305220778904], [-112.28060361413722, 46.51065649741071], [-112.27056763379093, 46.50892860286933], [-112.26033357588781, 46.5078851647339], [-112.25, 46.50753623188405], [-112.23966642411219, 46.5078851647339], [-112.22943236620907, 46.50892860286933], [-112.21939638586278, 46.51065649741071], [-112.20965513505026, 46.51305220778904], [-112.20030242734195, 46.51609266200374], [-112.19142833442581, 46.51974857881866], [-112.18311831866767, 46.52398474975632], [-112.17545241006201, 46.52876037817489], [-112.1685044354993, 46.534029472162054], [-112.16234130777275, 46.53974128746235], [-112.15702238117146, 46.545840816172024], [-112.15259887986623, 46.552269316495284], [-112.14911340459275, 46.55896487845982], [-112.14659952238327, 46.56586302014376], [-112.14508144329768, 46.57289730867177], [-112.14457378726746, 46.58]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_3963465f553564d7ab2a3dc34968dffa.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 5 SE Blossburg MT (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_3963465f553564d7ab2a3dc34968dffa.addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+            var circle_marker_bf00dce4c990f83a737e1075330baa6d = L.circleMarker(
+                [48.36, -113.11],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+        var popup_4c0ead4187ee47e4cd4b4b4439fd028c = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_353799c95492e28833da318bb7fc4554 = $(`<div id="html_353799c95492e28833da318bb7fc4554" style="width: 100.0%; height: 100.0%;"><b>79 mph – 8 SE East Glacier Park MT</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, measured)<br>12/08 0321Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: No</b> – State license/registration required<br>79 mph measured non-thunderstorm gust, NWS TFX LSR 2026-12-08T03:21:00Z. Observation Site ID: DCRM8 Data Provider: Synoptic (RAWS)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC). RAWS DCRM8 (Synoptic), Rocky Mountain Front east of Glacier NP. Same sensor also 72 mph at 09:21Z 12/7 (late-filed TFX LSR issued 20:19Z 12/7, after the 12/7 run - same site, folded in here). Cut Bank (KCTB) AWOS peak 64 mph 04:00Z 12/8.</small><br>QUALIFIES - 79 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures); MT: state license required, not held (missed opportunity; buildings counted, not researched)</div>`)[0];
+                popup_4c0ead4187ee47e4cd4b4b4439fd028c.setContent(html_353799c95492e28833da318bb7fc4554);
+            
+        
+
+        circle_marker_bf00dce4c990f83a737e1075330baa6d.bindPopup(popup_4c0ead4187ee47e4cd4b4b4439fd028c)
+        ;
+
+        
+    
+    
+            circle_marker_bf00dce4c990f83a737e1075330baa6d.bindTooltip(
+                `<div>
+                     79 mph 8 SE East Glacier Park MT (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_0695abe8253f789a1e015b29745b1ffd_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_0695abe8253f789a1e015b29745b1ffd_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_0695abe8253f789a1e015b29745b1ffd = L.geoJson(null, {
+                onEachFeature: geo_json_0695abe8253f789a1e015b29745b1ffd_onEachFeature,
+            
+                style: geo_json_0695abe8253f789a1e015b29745b1ffd_styler,
+            ...{
+}
+        });
+
+        function geo_json_0695abe8253f789a1e015b29745b1ffd_add (data) {
+            geo_json_0695abe8253f789a1e015b29745b1ffd
+                .addData(data);
+        }
+            geo_json_0695abe8253f789a1e015b29745b1ffd_add({"features": [{"geometry": {"coordinates": [[[-113.00094141925136, 48.36], [-113.00146656612641, 48.36710269132823], [-113.00303694930007, 48.37413697985624], [-113.00563744512392, 48.38103512154018], [-113.00924300940162, 48.387730683504714], [-113.01381891857812, 48.39415918382797], [-113.01932110414667, 48.40025871253765], [-113.0256965770524, 48.405970527837944], [-113.03288393800607, 48.41123962182511], [-113.04081396879265, 48.416015250243674], [-113.0494102988807, 48.42025142118134], [-113.05859014091222, 48.423907337996255], [-113.06826508799024, 48.42694779221096], [-113.07834196508556, 48.42934350258929], [-113.08872372636313, 48.431071397130665], [-113.09931038978662, 48.4321148352661], [-113.11, 48.432463768115944], [-113.12068961021338, 48.4321148352661], [-113.13127627363687, 48.431071397130665], [-113.14165803491444, 48.42934350258929], [-113.15173491200976, 48.42694779221096], [-113.16140985908778, 48.423907337996255], [-113.1705897011193, 48.42025142118134], [-113.17918603120735, 48.416015250243674], [-113.18711606199393, 48.41123962182511], [-113.1943034229476, 48.405970527837944], [-113.20067889585333, 48.40025871253765], [-113.20618108142187, 48.39415918382797], [-113.21075699059838, 48.387730683504714], [-113.21436255487608, 48.38103512154018], [-113.21696305069993, 48.37413697985624], [-113.21853343387359, 48.36710269132823], [-113.21905858074864, 48.36], [-113.21853343387359, 48.35289730867177], [-113.21696305069993, 48.34586302014376], [-113.21436255487608, 48.33896487845982], [-113.21075699059838, 48.332269316495285], [-113.20618108142187, 48.325840816172025], [-113.20067889585333, 48.31974128746235], [-113.1943034229476, 48.314029472162055], [-113.18711606199393, 48.30876037817489], [-113.17918603120735, 48.303984749756324], [-113.1705897011193, 48.29974857881866], [-113.16140985908778, 48.296092662003744], [-113.15173491200976, 48.29305220778904], [-113.14165803491444, 48.29065649741071], [-113.13127627363687, 48.28892860286933], [-113.12068961021338, 48.2878851647339], [-113.11, 48.287536231884054], [-113.09931038978662, 48.2878851647339], [-113.08872372636313, 48.28892860286933], [-113.07834196508556, 48.29065649741071], [-113.06826508799024, 48.29305220778904], [-113.05859014091222, 48.296092662003744], [-113.0494102988807, 48.29974857881866], [-113.04081396879265, 48.303984749756324], [-113.03288393800607, 48.30876037817489], [-113.0256965770524, 48.314029472162055], [-113.01932110414667, 48.31974128746235], [-113.01381891857812, 48.325840816172025], [-113.00924300940162, 48.332269316495285], [-113.00563744512392, 48.33896487845982], [-113.00303694930007, 48.34586302014376], [-113.00146656612641, 48.35289730867177], [-113.00094141925136, 48.36]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_0695abe8253f789a1e015b29745b1ffd.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 8 SE East Glacier Park MT (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_0695abe8253f789a1e015b29745b1ffd.addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+            var circle_marker_2615d145c672f35c84559e6bdd540363 = L.circleMarker(
+                [48.54, -112.98],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+        var popup_2164f97edf5bbce600c97264862770fb = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_d5520a3b351634697af0ee5707d1260e = $(`<div id="html_d5520a3b351634697af0ee5707d1260e" style="width: 100.0%; height: 100.0%;"><b>75 mph – 2 SE Browning MT</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, measured)<br>12/08 0945Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: No</b> – State license/registration required<br>75 mph measured non-thunderstorm gust, NWS TFX LSR 2026-12-08T09:45:00Z. Observation Site ID: MTBWG Data Provider: Synoptic (MT DOT)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC). MT DOT sensor MTBWG (Synoptic) on US-2 SE of Browning (Blackfeet Reservation). Cut Bank (KCTB) AWOS peak 64 mph 04:00Z 12/8.</small><br>QUALIFIES - 75 mph measured non-thunderstorm gust; 5 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures); MT: state license required, not held (missed opportunity; buildings counted, not researched)</div>`)[0];
+                popup_2164f97edf5bbce600c97264862770fb.setContent(html_d5520a3b351634697af0ee5707d1260e);
+            
+        
+
+        circle_marker_2615d145c672f35c84559e6bdd540363.bindPopup(popup_2164f97edf5bbce600c97264862770fb)
+        ;
+
+        
+    
+    
+            circle_marker_2615d145c672f35c84559e6bdd540363.bindTooltip(
+                `<div>
+                     75 mph 2 SE Browning MT (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_a76812995e22dc4bbff6d779e2a1c67f_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_a76812995e22dc4bbff6d779e2a1c67f_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_a76812995e22dc4bbff6d779e2a1c67f = L.geoJson(null, {
+                onEachFeature: geo_json_a76812995e22dc4bbff6d779e2a1c67f_onEachFeature,
+            
+                style: geo_json_a76812995e22dc4bbff6d779e2a1c67f_styler,
+            ...{
+}
+        });
+
+        function geo_json_a76812995e22dc4bbff6d779e2a1c67f_add (data) {
+            geo_json_a76812995e22dc4bbff6d779e2a1c67f
+                .addData(data);
+        }
+            geo_json_a76812995e22dc4bbff6d779e2a1c67f_add({"features": [{"geometry": {"coordinates": [[[-112.87055415407436, 48.54], [-112.87108116573708, 48.54710269132823], [-112.87265712531486, 48.55413697985624], [-112.87526685545542, 48.56103512154018], [-112.87888522303092, 48.56773068350471], [-112.88347738118358, 48.57415918382797], [-112.88899910492009, 48.58025871253765], [-112.89539721702235, 48.585970527837944], [-112.90261010017329, 48.59123962182511], [-112.91056829036516, 48.596015250243674], [-112.91919514587607, 48.60025142118134], [-112.9284075853715, 48.603907337996255], [-112.93811688802307, 48.60694779221096], [-112.94822954793864, 48.60934350258929], [-112.95864817467505, 48.611071397130665], [-112.96927243116143, 48.6121148352661], [-112.98, 48.612463768115944], [-112.99072756883858, 48.6121148352661], [-113.00135182532496, 48.611071397130665], [-113.01177045206137, 48.60934350258929], [-113.02188311197693, 48.60694779221096], [-113.0315924146285, 48.603907337996255], [-113.04080485412393, 48.60025142118134], [-113.04943170963485, 48.596015250243674], [-113.05738989982672, 48.59123962182511], [-113.06460278297766, 48.585970527837944], [-113.07100089507992, 48.58025871253765], [-113.07652261881643, 48.57415918382797], [-113.08111477696909, 48.56773068350471], [-113.08473314454459, 48.56103512154018], [-113.08734287468515, 48.55413697985624], [-113.08891883426293, 48.54710269132823], [-113.08944584592565, 48.54], [-113.08891883426293, 48.53289730867177], [-113.08734287468515, 48.52586302014376], [-113.08473314454459, 48.51896487845982], [-113.08111477696909, 48.512269316495285], [-113.07652261881643, 48.505840816172025], [-113.07100089507992, 48.49974128746235], [-113.06460278297766, 48.494029472162055], [-113.05738989982672, 48.48876037817489], [-113.04943170963485, 48.483984749756324], [-113.04080485412393, 48.47974857881866], [-113.0315924146285, 48.476092662003744], [-113.02188311197693, 48.47305220778904], [-113.01177045206137, 48.47065649741071], [-113.00135182532496, 48.46892860286933], [-112.99072756883858, 48.4678851647339], [-112.98, 48.467536231884054], [-112.96927243116143, 48.4678851647339], [-112.95864817467505, 48.46892860286933], [-112.94822954793864, 48.47065649741071], [-112.93811688802307, 48.47305220778904], [-112.9284075853715, 48.476092662003744], [-112.91919514587607, 48.47974857881866], [-112.91056829036516, 48.483984749756324], [-112.90261010017329, 48.48876037817489], [-112.89539721702235, 48.494029472162055], [-112.88899910492009, 48.49974128746235], [-112.88347738118358, 48.505840816172025], [-112.87888522303092, 48.512269316495285], [-112.87526685545542, 48.51896487845982], [-112.87265712531486, 48.52586302014376], [-112.87108116573708, 48.53289730867177], [-112.87055415407436, 48.54]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_a76812995e22dc4bbff6d779e2a1c67f.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 2 SE Browning MT (outline based on NWS LSR report; 5 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_a76812995e22dc4bbff6d779e2a1c67f.addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+            var circle_marker_f4d21284632df50559236f6323d90769 = L.circleMarker(
+                [41.15, -71.55],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+        var popup_18b3c6019916e5af36f119fd02554b04 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_704c92b4eaeaefa9d62121f33ad27b98 = $(`<div id="html_704c92b4eaeaefa9d62121f33ad27b98" style="width: 100.0%; height: 100.0%;"><b>70 mph – 2 SE Block Island RI</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, measured)<br>12/07 1200Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: No</b> – State license/registration required<br>70 mph measured non-thunderstorm gust (CWOP F8194), coastal nor&#x27;easter winds. Late-filed.<br><small>LATE-FILED: NWS BOX LSR issued 13:46Z 12/7, after the 12/7 run pull; event 12:00Z 12/7 (inside the 12/7 window). Single CWOP/APRSWXNET station F8194; nearby Block Island (KBID) and Westerly ASOS below 68 (Quonset KOQU 58 mph). SPC: not listed (non-thunderstorm).</small><br>QUALIFIES - 70 mph measured non-thunderstorm gust; 8 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures); RI: state commercial roofing license required, not held (missed opportunity; buildings counted, not researched)</div>`)[0];
+                popup_18b3c6019916e5af36f119fd02554b04.setContent(html_704c92b4eaeaefa9d62121f33ad27b98);
+            
+        
+
+        circle_marker_f4d21284632df50559236f6323d90769.bindPopup(popup_18b3c6019916e5af36f119fd02554b04)
+        ;
+
+        
+    
+    
+            circle_marker_f4d21284632df50559236f6323d90769.bindTooltip(
+                `<div>
+                     70 mph 2 SE Block Island RI (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_8f31b7d2e602bfd4d700949202c74eb8_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_8f31b7d2e602bfd4d700949202c74eb8_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_8f31b7d2e602bfd4d700949202c74eb8 = L.geoJson(null, {
+                onEachFeature: geo_json_8f31b7d2e602bfd4d700949202c74eb8_onEachFeature,
+            
+                style: geo_json_8f31b7d2e602bfd4d700949202c74eb8_styler,
+            ...{
+}
+        });
+
+        function geo_json_8f31b7d2e602bfd4d700949202c74eb8_add (data) {
+            geo_json_8f31b7d2e602bfd4d700949202c74eb8
+                .addData(data);
+        }
+            geo_json_8f31b7d2e602bfd4d700949202c74eb8_add({"features": [{"geometry": {"coordinates": [[[-71.45376522627693, 41.15], [-71.45422862301605, 41.15710269132823], [-71.45561435046947, 41.16413697985624], [-71.45790906332434, 41.17103512154018], [-71.4610906622414, 41.17773068350471], [-71.46512850668387, 41.18415918382797], [-71.46998371000245, 41.19025871253765], [-71.47560951393507, 41.19597052783794], [-71.48195173891446, 41.20123962182511], [-71.48894930584707, 41.206015250243674], [-71.49653482433808, 41.21025142118134], [-71.50463524169776, 41.213907337996254], [-71.51317254647877, 41.21694779221096], [-71.52206451976915, 41.21934350258929], [-71.53122552700522, 41.221071397130665], [-71.5405673426794, 41.2221148352661], [-71.55, 41.222463768115944], [-71.5594326573206, 41.2221148352661], [-71.56877447299478, 41.221071397130665], [-71.57793548023085, 41.21934350258929], [-71.58682745352122, 41.21694779221096], [-71.59536475830224, 41.213907337996254], [-71.60346517566191, 41.21025142118134], [-71.61105069415292, 41.206015250243674], [-71.61804826108553, 41.20123962182511], [-71.62439048606493, 41.19597052783794], [-71.63001628999754, 41.19025871253765], [-71.63487149331613, 41.18415918382797], [-71.63890933775859, 41.17773068350471], [-71.64209093667566, 41.17103512154018], [-71.64438564953052, 41.16413697985624], [-71.64577137698394, 41.15710269132823], [-71.64623477372307, 41.15], [-71.64577137698394, 41.14289730867177], [-71.64438564953052, 41.13586302014376], [-71.64209093667566, 41.12896487845982], [-71.63890933775859, 41.122269316495284], [-71.63487149331613, 41.115840816172025], [-71.63001628999754, 41.10974128746235], [-71.62439048606493, 41.104029472162054], [-71.61804826108553, 41.09876037817489], [-71.61105069415292, 41.09398474975632], [-71.60346517566191, 41.08974857881866], [-71.59536475830224, 41.08609266200374], [-71.58682745352122, 41.08305220778904], [-71.57793548023085, 41.08065649741071], [-71.56877447299478, 41.07892860286933], [-71.5594326573206, 41.0778851647339], [-71.55, 41.077536231884054], [-71.5405673426794, 41.0778851647339], [-71.53122552700522, 41.07892860286933], [-71.52206451976915, 41.08065649741071], [-71.51317254647877, 41.08305220778904], [-71.50463524169776, 41.08609266200374], [-71.49653482433808, 41.08974857881866], [-71.48894930584707, 41.09398474975632], [-71.48195173891446, 41.09876037817489], [-71.47560951393507, 41.104029472162054], [-71.46998371000245, 41.10974128746235], [-71.46512850668387, 41.115840816172025], [-71.4610906622414, 41.122269316495284], [-71.45790906332434, 41.12896487845982], [-71.45561435046947, 41.13586302014376], [-71.45422862301605, 41.14289730867177], [-71.45376522627693, 41.15]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_8f31b7d2e602bfd4d700949202c74eb8.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 2 SE Block Island RI (outline based on NWS LSR report; 8 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_8f31b7d2e602bfd4d700949202c74eb8.addTo(feature_group_eb492f372f3ca7fcf4baa47882a0b820);
+        
+    
+            feature_group_eb492f372f3ca7fcf4baa47882a0b820.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var feature_group_979dbd37012ea910ecfdd23ab74b9e52 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_979dbd37012ea910ecfdd23ab74b9e52.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var feature_group_286e9f9e657accf39a35a7fdb45c003b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_4790ac1c3e711afbc1f8413be3e1a726 = L.circle(
+                [41.2565, -95.9345],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": "6", "dashOffset": null, "fill": false, "fillColor": "#2e7d32", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 289681.2, "stroke": true, "weight": 1}
+            ).addTo(feature_group_286e9f9e657accf39a35a7fdb45c003b);
+        
+    
+            circle_4790ac1c3e711afbc1f8413be3e1a726.bindTooltip(
+                `<div>
+                     Rain search radius: 180 miles from Omaha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_cluster_d79c54558c4e7efbe6e10c6153728b4f = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_d79c54558c4e7efbe6e10c6153728b4f.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var marker_cluster_a3d59e787b58de68998a91c90515bccf = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_a3d59e787b58de68998a91c90515bccf.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var marker_cluster_5ded8ea3b0d8b6a44b5b2a7004738ad1 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_5ded8ea3b0d8b6a44b5b2a7004738ad1.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var marker_cluster_0669829e6a935f8a8fe3f7669e77c09c = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_0669829e6a935f8a8fe3f7669e77c09c.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var marker_cluster_ad959a1903301dd77254ab05e398695f = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_ad959a1903301dd77254ab05e398695f.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var marker_cluster_49313715cbab63b1531cd5ea4ef04636 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_49313715cbab63b1531cd5ea4ef04636.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var feature_group_e539c0a7fb0d8654eb0c75bc7698cef7 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_e539c0a7fb0d8654eb0c75bc7698cef7.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var feature_group_f29fd90ecec0d88840196550eb5a672e = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var feature_group_ccda406fccd457ffee446abcf9645d84 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_7dbbb886d76506bb7b858f6299c36413 = L.circleMarker(
+                [48.565558, -113.01966],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_f62a011e87212018859293f7ffbbba4f = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_412b50d35b9f7364b96137e567ecf7dc = $(`<div id="html_412b50d35b9f7364b96137e567ecf7dc" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>760 Hospital Circle, Browning, MT<br>MT · 120,579 SF footprint<br>75 mph wind · 2 SE Browning<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_f62a011e87212018859293f7ffbbba4f.setContent(html_412b50d35b9f7364b96137e567ecf7dc);
+            
+        
+
+        circle_marker_7dbbb886d76506bb7b858f6299c36413.bindPopup(popup_f62a011e87212018859293f7ffbbba4f)
+        ;
+
+        
+    
+    
+            circle_marker_7dbbb886d76506bb7b858f6299c36413.bindTooltip(
+                `<div>
+                     No-license (MT): 760 Hospital Circle, Browning, MT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5da0b87d101fc9a8237e15ea965e676e = L.circleMarker(
+                [48.549244, -113.011873],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_c5ffd21482c8b89cf9e3300eb027598a = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_558c6c78062a8f4ed4e1c7afc66e7a73 = $(`<div id="html_558c6c78062a8f4ed4e1c7afc66e7a73" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>no street address in source, near 2 SE Browning (Glacier Co., MT)<br>MT · 32,326 SF footprint<br>75 mph wind · 2 SE Browning<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_c5ffd21482c8b89cf9e3300eb027598a.setContent(html_558c6c78062a8f4ed4e1c7afc66e7a73);
+            
+        
+
+        circle_marker_5da0b87d101fc9a8237e15ea965e676e.bindPopup(popup_c5ffd21482c8b89cf9e3300eb027598a)
+        ;
+
+        
+    
+    
+            circle_marker_5da0b87d101fc9a8237e15ea965e676e.bindTooltip(
+                `<div>
+                     No-license (MT): no street address in source, near 2 SE B
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a3898b3ca5111dad1034889112b44f92 = L.circleMarker(
+                [48.553656, -113.009013],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_aa5fc10af5e19d2a84874210fbfe0b54 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_a36df1175cf57f0a0bd8e2428452f8bb = $(`<div id="html_a36df1175cf57f0a0bd8e2428452f8bb" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>no street address in source, near 2 SE Browning (Glacier Co., MT)<br>MT · 11,595 SF footprint<br>75 mph wind · 2 SE Browning<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_aa5fc10af5e19d2a84874210fbfe0b54.setContent(html_a36df1175cf57f0a0bd8e2428452f8bb);
+            
+        
+
+        circle_marker_a3898b3ca5111dad1034889112b44f92.bindPopup(popup_aa5fc10af5e19d2a84874210fbfe0b54)
+        ;
+
+        
+    
+    
+            circle_marker_a3898b3ca5111dad1034889112b44f92.bindTooltip(
+                `<div>
+                     No-license (MT): no street address in source, near 2 SE B
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dae1fbe95b14b8975c686a20380c32b5 = L.circleMarker(
+                [48.535501, -113.009982],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_8d056dea13601fd2dd0ce6c39d9c928e = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_09bc976daae2223a26cd80b2b1b314d4 = $(`<div id="html_09bc976daae2223a26cd80b2b1b314d4" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>no street address in source, near 2 SE Browning (Glacier Co., MT)<br>MT · 24,461 SF footprint<br>75 mph wind · 2 SE Browning<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_8d056dea13601fd2dd0ce6c39d9c928e.setContent(html_09bc976daae2223a26cd80b2b1b314d4);
+            
+        
+
+        circle_marker_dae1fbe95b14b8975c686a20380c32b5.bindPopup(popup_8d056dea13601fd2dd0ce6c39d9c928e)
+        ;
+
+        
+    
+    
+            circle_marker_dae1fbe95b14b8975c686a20380c32b5.bindTooltip(
+                `<div>
+                     No-license (MT): no street address in source, near 2 SE B
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b55b892af2cb7ef8303024cc95524a55 = L.circleMarker(
+                [48.550344, -113.011277],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_26ce71fc878299c762378feee34d2f5f = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_2ae67456a3686230599ef9719bc5b96c = $(`<div id="html_2ae67456a3686230599ef9719bc5b96c" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>no street address in source, near 2 SE Browning (Glacier Co., MT)<br>MT · 40,957 SF footprint<br>75 mph wind · 2 SE Browning<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_26ce71fc878299c762378feee34d2f5f.setContent(html_2ae67456a3686230599ef9719bc5b96c);
+            
+        
+
+        circle_marker_b55b892af2cb7ef8303024cc95524a55.bindPopup(popup_26ce71fc878299c762378feee34d2f5f)
+        ;
+
+        
+    
+    
+            circle_marker_b55b892af2cb7ef8303024cc95524a55.bindTooltip(
+                `<div>
+                     No-license (MT): no street address in source, near 2 SE B
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d1f4c42ebd7cbbeee19957c838419f36 = L.circleMarker(
+                [41.167933, -71.554838],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_55e435bc339297b3ae5ed2e3d92f5414 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_59f7e51a2b07462277228a50b9939750 = $(`<div id="html_59f7e51a2b07462277228a50b9939750" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>51 Spring Street, RI<br>RI · 14,392 SF footprint<br>70 mph wind · 2 SE Block Island<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Unverified (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_55e435bc339297b3ae5ed2e3d92f5414.setContent(html_59f7e51a2b07462277228a50b9939750);
+            
+        
+
+        circle_marker_d1f4c42ebd7cbbeee19957c838419f36.bindPopup(popup_55e435bc339297b3ae5ed2e3d92f5414)
+        ;
+
+        
+    
+    
+            circle_marker_d1f4c42ebd7cbbeee19957c838419f36.bindTooltip(
+                `<div>
+                     No-license (RI): 51 Spring Street, RI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f8e3e163b0d73cc5906540bd4c90b8bb = L.circleMarker(
+                [41.17432, -71.559635],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_f61d243f470bece605781062f3c5e0ad = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_9cf9840e58e0ab468b67350f21531581 = $(`<div id="html_9cf9840e58e0ab468b67350f21531581" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>32 Dodge Street, RI<br>RI · 11,922 SF footprint<br>70 mph wind · 2 SE Block Island<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Unverified (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_f61d243f470bece605781062f3c5e0ad.setContent(html_9cf9840e58e0ab468b67350f21531581);
+            
+        
+
+        circle_marker_f8e3e163b0d73cc5906540bd4c90b8bb.bindPopup(popup_f61d243f470bece605781062f3c5e0ad)
+        ;
+
+        
+    
+    
+            circle_marker_f8e3e163b0d73cc5906540bd4c90b8bb.bindTooltip(
+                `<div>
+                     No-license (RI): 32 Dodge Street, RI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0024ab7617eb8102c534596b955f3749 = L.circleMarker(
+                [41.174308, -71.562473],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_02716070e521c836077318952a192d43 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_ed8dffd9c1bfe4c5ac2471fcacaa23d4 = $(`<div id="html_ed8dffd9c1bfe4c5ac2471fcacaa23d4" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>242 Ocean Avenue, RI<br>RI · 15,427 SF footprint<br>70 mph wind · 2 SE Block Island<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Unverified (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_02716070e521c836077318952a192d43.setContent(html_ed8dffd9c1bfe4c5ac2471fcacaa23d4);
+            
+        
+
+        circle_marker_0024ab7617eb8102c534596b955f3749.bindPopup(popup_02716070e521c836077318952a192d43)
+        ;
+
+        
+    
+    
+            circle_marker_0024ab7617eb8102c534596b955f3749.bindTooltip(
+                `<div>
+                     No-license (RI): 242 Ocean Avenue, RI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_95180fb7d78709fdd576a52d112dfa74 = L.circleMarker(
+                [41.173966, -71.559316],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_3b5eabd60d57c31101014d1a13e1eb8a = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_f0edfb312aa7c17b73cbe781144a432c = $(`<div id="html_f0edfb312aa7c17b73cbe781144a432c" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>189 Water Street, RI<br>RI · 10,441 SF footprint<br>70 mph wind · 2 SE Block Island<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Unverified (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_3b5eabd60d57c31101014d1a13e1eb8a.setContent(html_f0edfb312aa7c17b73cbe781144a432c);
+            
+        
+
+        circle_marker_95180fb7d78709fdd576a52d112dfa74.bindPopup(popup_3b5eabd60d57c31101014d1a13e1eb8a)
+        ;
+
+        
+    
+    
+            circle_marker_95180fb7d78709fdd576a52d112dfa74.bindTooltip(
+                `<div>
+                     No-license (RI): 189 Water Street, RI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8ac67fe91f8dc5f8b8b167270b986d4c = L.circleMarker(
+                [41.172549, -71.554871],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_237813fc8625b30ec6801141f5965bc1 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_07b3236758a4f87d2b5795641ca2dd36 = $(`<div id="html_07b3236758a4f87d2b5795641ca2dd36" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>42 Water Street, RI<br>RI · 19,484 SF footprint<br>70 mph wind · 2 SE Block Island<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Unverified (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_237813fc8625b30ec6801141f5965bc1.setContent(html_07b3236758a4f87d2b5795641ca2dd36);
+            
+        
+
+        circle_marker_8ac67fe91f8dc5f8b8b167270b986d4c.bindPopup(popup_237813fc8625b30ec6801141f5965bc1)
+        ;
+
+        
+    
+    
+            circle_marker_8ac67fe91f8dc5f8b8b167270b986d4c.bindTooltip(
+                `<div>
+                     No-license (RI): 42 Water Street, RI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f02aa4c02b3968c04e487e11dcd950ce = L.circleMarker(
+                [41.172763, -71.558439],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_d72ddb345284e8ddba80552ec0f4c4da = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_3147d027db5895eb1b69fc92a0434aca = $(`<div id="html_3147d027db5895eb1b69fc92a0434aca" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>244 Water Street, RI<br>RI · 24,709 SF footprint<br>70 mph wind · 2 SE Block Island<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Unverified (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_d72ddb345284e8ddba80552ec0f4c4da.setContent(html_3147d027db5895eb1b69fc92a0434aca);
+            
+        
+
+        circle_marker_f02aa4c02b3968c04e487e11dcd950ce.bindPopup(popup_d72ddb345284e8ddba80552ec0f4c4da)
+        ;
+
+        
+    
+    
+            circle_marker_f02aa4c02b3968c04e487e11dcd950ce.bindTooltip(
+                `<div>
+                     No-license (RI): 244 Water Street, RI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6250a644d98bcac49395aef04b8ea49f = L.circleMarker(
+                [41.182289, -71.582882],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_32ca6474cd57cdd564578bf757aab0df = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_c9f529a60e2f7312eafc43e1099a69b2 = $(`<div id="html_c9f529a60e2f7312eafc43e1099a69b2" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>74 West Side Road, RI<br>RI · 13,986 SF footprint<br>70 mph wind · 2 SE Block Island<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Unverified (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_32ca6474cd57cdd564578bf757aab0df.setContent(html_c9f529a60e2f7312eafc43e1099a69b2);
+            
+        
+
+        circle_marker_6250a644d98bcac49395aef04b8ea49f.bindPopup(popup_32ca6474cd57cdd564578bf757aab0df)
+        ;
+
+        
+    
+    
+            circle_marker_6250a644d98bcac49395aef04b8ea49f.bindTooltip(
+                `<div>
+                     No-license (RI): 74 West Side Road, RI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_510107c2e27eddb441952a5641a80f09 = L.circleMarker(
+                [41.182907, -71.58295],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_ccda406fccd457ffee446abcf9645d84);
+        
+    
+        var popup_bd8e37bcde5fc3c487d32db1a8dbe56b = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_9ddb9bb53d407121cc36bca595cf4df8 = $(`<div id="html_9ddb9bb53d407121cc36bca595cf4df8" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>81 West Side Road, RI<br>RI · 14,410 SF footprint<br>70 mph wind · 2 SE Block Island<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Unverified (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_bd8e37bcde5fc3c487d32db1a8dbe56b.setContent(html_9ddb9bb53d407121cc36bca595cf4df8);
+            
+        
+
+        circle_marker_510107c2e27eddb441952a5641a80f09.bindPopup(popup_bd8e37bcde5fc3c487d32db1a8dbe56b)
+        ;
+
+        
+    
+    
+            circle_marker_510107c2e27eddb441952a5641a80f09.bindTooltip(
+                `<div>
+                     No-license (RI): 81 West Side Road, RI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var feature_group_a0c890780e660e1559339a4cd98ee18c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_a0c890780e660e1559339a4cd98ee18c.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var feature_group_a2f41f3602a1866f729f22d80dcc72fd = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_a2f41f3602a1866f729f22d80dcc72fd.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+        function geo_json_c290473981982da438f2f88a627ece5c_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 1,
+};
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_c290473981982da438f2f88a627ece5c_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_c290473981982da438f2f88a627ece5c = L.geoJson(null, {
+                onEachFeature: geo_json_c290473981982da438f2f88a627ece5c_onEachFeature,
+            
+                pointToLayer: geo_json_c290473981982da438f2f88a627ece5c_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_c290473981982da438f2f88a627ece5c_add (data) {
+            geo_json_c290473981982da438f2f88a627ece5c
+                .addData(data);
+        }
+            geo_json_c290473981982da438f2f88a627ece5c_add({"features": [{"geometry": {"coordinates": [-113.01966, 48.565558], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e760 Hospital Circle, Browning, MT\u003cbr\u003eMT \u00b7 120,579 SF footprint\u003cbr\u003e75 mph wind \u00b7 2 SE Browning\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: 760 Hospital Circle, Browning, MT"}, "type": "Feature"}, {"geometry": {"coordinates": [-113.011873, 48.549244], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eno street address in source, near 2 SE Browning (Glacier Co., MT)\u003cbr\u003eMT \u00b7 32,326 SF footprint\u003cbr\u003e75 mph wind \u00b7 2 SE Browning\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: no street address in source, near 2 SE Browning (Glacier Co., MT)"}, "type": "Feature"}, {"geometry": {"coordinates": [-113.009013, 48.553656], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eno street address in source, near 2 SE Browning (Glacier Co., MT)\u003cbr\u003eMT \u00b7 11,595 SF footprint\u003cbr\u003e75 mph wind \u00b7 2 SE Browning\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: no street address in source, near 2 SE Browning (Glacier Co., MT)"}, "type": "Feature"}, {"geometry": {"coordinates": [-113.009982, 48.535501], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eno street address in source, near 2 SE Browning (Glacier Co., MT)\u003cbr\u003eMT \u00b7 24,461 SF footprint\u003cbr\u003e75 mph wind \u00b7 2 SE Browning\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: no street address in source, near 2 SE Browning (Glacier Co., MT)"}, "type": "Feature"}, {"geometry": {"coordinates": [-113.011277, 48.550344], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eno street address in source, near 2 SE Browning (Glacier Co., MT)\u003cbr\u003eMT \u00b7 40,957 SF footprint\u003cbr\u003e75 mph wind \u00b7 2 SE Browning\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: no street address in source, near 2 SE Browning (Glacier Co., MT)"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.554838, 41.167933], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e51 Spring Street, RI\u003cbr\u003eRI \u00b7 14,392 SF footprint\u003cbr\u003e70 mph wind \u00b7 2 SE Block Island\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Unverified (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license RI: 51 Spring Street, RI"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.559635, 41.17432], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e32 Dodge Street, RI\u003cbr\u003eRI \u00b7 11,922 SF footprint\u003cbr\u003e70 mph wind \u00b7 2 SE Block Island\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Unverified (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license RI: 32 Dodge Street, RI"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.562473, 41.174308], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e242 Ocean Avenue, RI\u003cbr\u003eRI \u00b7 15,427 SF footprint\u003cbr\u003e70 mph wind \u00b7 2 SE Block Island\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Unverified (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license RI: 242 Ocean Avenue, RI"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.559316, 41.173966], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e189 Water Street, RI\u003cbr\u003eRI \u00b7 10,441 SF footprint\u003cbr\u003e70 mph wind \u00b7 2 SE Block Island\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Unverified (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license RI: 189 Water Street, RI"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.554871, 41.172549], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e42 Water Street, RI\u003cbr\u003eRI \u00b7 19,484 SF footprint\u003cbr\u003e70 mph wind \u00b7 2 SE Block Island\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Unverified (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license RI: 42 Water Street, RI"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.558439, 41.172763], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e244 Water Street, RI\u003cbr\u003eRI \u00b7 24,709 SF footprint\u003cbr\u003e70 mph wind \u00b7 2 SE Block Island\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Unverified (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license RI: 244 Water Street, RI"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.582882, 41.182289], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e74 West Side Road, RI\u003cbr\u003eRI \u00b7 13,986 SF footprint\u003cbr\u003e70 mph wind \u00b7 2 SE Block Island\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Unverified (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license RI: 74 West Side Road, RI"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.58295, 41.182907], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e81 West Side Road, RI\u003cbr\u003eRI \u00b7 14,410 SF footprint\u003cbr\u003e70 mph wind \u00b7 2 SE Block Island\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Unverified (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license RI: 81 West Side Road, RI"}, "type": "Feature"}], "type": "FeatureCollection"});
+        geo_json_c290473981982da438f2f88a627ece5c.setStyle(function(feature) {return feature.properties.style;});
+
+        
+    
+    geo_json_c290473981982da438f2f88a627ece5c.bindPopup(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["info"];
+    let aliases = ["info"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <td>${handleObject(layer.feature.properties[v]).toLocaleString()}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "className": "foliumpopup",
+});
+                     
+    
+            geo_json_c290473981982da438f2f88a627ece5c.addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+        
+    
+            var geo_json_c290473981982da438f2f88a627ece5csearchControl = new L.Control.Search({
+                layer: geo_json_c290473981982da438f2f88a627ece5c,
+                
+                propertyName: 'name',
+                
+                collapsed: false,
+                textPlaceholder: 'Search owner, address, operator, bid request or social media lead',
+                position:'topleft',
+            
+                initial: false,
+                
+                zoom: 15,
+                
+                hideMarkerOnCollapse: true
+            
+                });
+                geo_json_c290473981982da438f2f88a627ece5csearchControl.on('search:locationfound', function(e) {
+                    geo_json_c290473981982da438f2f88a627ece5c.setStyle(function(feature){
+                        return feature.properties.style
+                    })
+                    
+                    if(e.layer._popup)
+                        e.layer.openPopup();
+                })
+                geo_json_c290473981982da438f2f88a627ece5csearchControl.on('search:collapsed', function(e) {
+                        geo_json_c290473981982da438f2f88a627ece5c.setStyle(function(feature){
+                            return feature.properties.style
+                    });
+                });
+            map_a1ca607f588fafc53f8179f5a3408ac0.addControl( geo_json_c290473981982da438f2f88a627ece5csearchControl );
+
+        
+    
+            var layer_control_c10734aaf5534299598ee1bf24c72931_layers = {
+                base_layers : {
+                    "Satellite" : tile_layer_37c196341bd58cffcb3fd35f4409f6b2,
+                    "Street map" : tile_layer_5f846d986997f891be66f5b1730b8ef0,
+                },
+                overlays :  {
+                    "Hail \u2013 0 ground reports 2in+ \u00b7 0 MESH 2in+ swaths (St. Lawrence Co. NY artifact excluded) \u2013 0 bldgs" : feature_group_68e7f42c19634031d35953c77264fb5d,
+                    "Wind \u2013 5 gust sites 68 mph+ (thunderstorm 0 / non-thunderstorm 5; Montana Rocky Mountain Front, Block Island RI (late-filed), Mount Washington NH; 0 solicitable bldgs, 13 no-license bldgs)" : feature_group_eb492f372f3ca7fcf4baa47882a0b820,
+                    "Rain \u2013 0 gauges over 2in within 180 miles of Omaha (max 0.21in) \u2013 0 bldgs; MRMS QPE 0 cells 2in+" : feature_group_979dbd37012ea910ecfdd23ab74b9e52,
+                    "Rain search radius (180 miles of Omaha)" : feature_group_286e9f9e657accf39a35a7fdb45c003b,
+                    "Hail \u2013 no contact (orange) \u2014 0" : marker_cluster_d79c54558c4e7efbe6e10c6153728b4f,
+                    "Wind \u2013 no contact (orange) \u2014 0" : marker_cluster_a3d59e787b58de68998a91c90515bccf,
+                    "Rain \u2013 no contact (orange) \u2014 0" : marker_cluster_5ded8ea3b0d8b6a44b5b2a7004738ad1,
+                    "Hail \u2013 with contact (green) \u2014 0" : marker_cluster_0669829e6a935f8a8fe3f7669e77c09c,
+                    "Wind \u2013 with contact (green) \u2014 0" : marker_cluster_ad959a1903301dd77254ab05e398695f,
+                    "Rain \u2013 with contact (green) \u2014 0" : marker_cluster_49313715cbab63b1531cd5ea4ef04636,
+                    "\u0026#9733; Our Assets (HailTrace) \u2014 0 hit" : feature_group_e539c0a7fb0d8654eb0c75bc7698cef7,
+                    "Can solicit only (Yes/Check) \u2014 0" : feature_group_f29fd90ecec0d88840196550eb5a672e,
+                    "No-license states (not researched) \u2014 13" : feature_group_ccda406fccd457ffee446abcf9645d84,
+                    "Bid Requests (square B pins) \u2014 0" : feature_group_a0c890780e660e1559339a4cd98ee18c,
+                    "Social Media (round S pins) \u2014 0" : feature_group_a2f41f3602a1866f729f22d80dcc72fd,
+                },
+            };
+            let layer_control_c10734aaf5534299598ee1bf24c72931 = L.control.layers(
+                layer_control_c10734aaf5534299598ee1bf24c72931_layers.base_layers,
+                layer_control_c10734aaf5534299598ee1bf24c72931_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_a1ca607f588fafc53f8179f5a3408ac0);
+
+        
+</script>
+</html>
