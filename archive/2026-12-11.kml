@@ -1,0 +1,1344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Dec 11</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="25">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <Style id="8">
+                    <IconStyle id="9">
+                        <color>ff00ff00</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="10">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
+                <name>With contact</name>
+                <Placemark id="22">
+                    <name>UNION PACIFIC RAILROAD CO / C/O PROPERTY TAX DEPT (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm (measured gust) 5 E Buford WY (1304Z 12/10) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: UNION PACIFIC RAILROAD CO / C/O PROPERTY TAX DEPT
+Interstate Highway 80 Service Road, Laramie County, WY 82059 (street only, no house number - OSM Nominatim reverse geocode)
+13,114 SF footprint; built n/a in source
+1.9 mi from report
+Has contact (phone/email): Yes
+Owner contact: Union Pacific Railroad (owner-occupied rail facility on the Sherman Hill / I-80 corridor) - HQ main line, ask for Real Estate / facilities (owner mailing: C/O Property Tax Dept, 1400 Douglas Stop 1640, Omaha NE)
+Owner phone: (402) 544-5000
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 9, 2026 (prior: 2026-12-09)
+Previously contacted 2026-12-09 (re-pitch OK)
+SOS: N/A for WY SOS (re-checked 12/11) - Union Pacific Railroad Company is a Delaware corporation headquartered in Omaha NE (1400 Douglas St); Wyoming SOS (wyobiz.wyo.gov) interactive search not run
+480 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=41.101037,-105.173568</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="21">
+                        <coordinates>-105.173568,41.101037,0.0</coordinates>
+                    </Point>
+                </Placemark>
+            </Folder>
+            <Folder id="20">
+                <name>No contact</name>
+            </Folder>
+            <Placemark id="27">
+                <name>85 mph 8 SE East Glacier Park MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 85 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="26">
+                    <coordinates>-113.11,48.36,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="29">
+                <name>81 mph 6 NE Livingston MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 81 mph non-thunderstorm gust; 18 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="28">
+                    <coordinates>-110.45,45.7,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="31">
+                <name>80 mph 15 S Dupuyer MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 80 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="30">
+                    <coordinates>-112.61,47.98,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33">
+                <name>77 mph 13 SW Beckton WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 77 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="32">
+                    <coordinates>-107.31,44.61,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="35">
+                <name>76 mph 9 SE East Glacier Park MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 76 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="34">
+                    <coordinates>-113.06,48.38,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="37">
+                <name>76 mph 1 E East Glacier Park MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 76 mph non-thunderstorm gust; 3 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="36">
+                    <coordinates>-113.2,48.45,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="39">
+                <name>73 mph 1 NE Buford WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 73 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="38">
+                    <coordinates>-105.28,41.12,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="41">
+                <name>73 mph 10 E Whitlash MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 73 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="40">
+                    <coordinates>-111.04,48.85,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="43">
+                <name>72 mph 1 S Livingston MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 72 mph non-thunderstorm gust; 26 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="42">
+                    <coordinates>-110.55,45.64,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="45">
+                <name>71 mph 1 S Bordeaux WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 71 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="44">
+                    <coordinates>-104.94,41.93,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="47">
+                <name>68 mph 10 NW Natural Fort WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 68 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="46">
+                    <coordinates>-105.04,41.08,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="49">
+                <name>68 mph 5 E Buford WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 68 mph non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit) - LATE-FILED LSR</description>
+                <Point id="48">
+                    <coordinates>-105.21,41.1,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="51">
+                <name>68 mph 22 NW Augusta MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 68 mph non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="50">
+                    <coordinates>-112.6,47.77,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="23">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="24">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="52">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="53">
+            <Style id="56">
+                <IconStyle id="57">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="58">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="61">
+                <IconStyle id="62">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="63">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="66">
+                <IconStyle id="67">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="68">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="71">
+                <IconStyle id="72">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="73">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="76">
+                <IconStyle id="77">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="78">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="81">
+                <IconStyle id="82">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="83">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="86">
+                <IconStyle id="87">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="88">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="91">
+                <IconStyle id="92">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="93">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="96">
+                <IconStyle id="97">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="98">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="101">
+                <IconStyle id="102">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="103">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="106">
+                <IconStyle id="107">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="108">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="111">
+                <IconStyle id="112">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="113">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="116">
+                <IconStyle id="117">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="118">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="121">
+                <IconStyle id="122">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="123">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="126">
+                <IconStyle id="127">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="128">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="131">
+                <IconStyle id="132">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="133">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="136">
+                <IconStyle id="137">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="138">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="141">
+                <IconStyle id="142">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="143">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="146">
+                <IconStyle id="147">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="148">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="151">
+                <IconStyle id="152">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="153">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="156">
+                <IconStyle id="157">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="158">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="161">
+                <IconStyle id="162">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="163">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="166">
+                <IconStyle id="167">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="168">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="171">
+                <IconStyle id="172">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="173">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="176">
+                <IconStyle id="177">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="178">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="181">
+                <IconStyle id="182">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="183">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="186">
+                <IconStyle id="187">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="188">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="191">
+                <IconStyle id="192">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="193">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="196">
+                <IconStyle id="197">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="198">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="201">
+                <IconStyle id="202">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="203">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="206">
+                <IconStyle id="207">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="208">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="211">
+                <IconStyle id="212">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="213">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="216">
+                <IconStyle id="217">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="218">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="221">
+                <IconStyle id="222">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="223">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="226">
+                <IconStyle id="227">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="228">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="231">
+                <IconStyle id="232">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="233">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="236">
+                <IconStyle id="237">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="238">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="241">
+                <IconStyle id="242">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="243">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="246">
+                <IconStyle id="247">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="248">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="251">
+                <IconStyle id="252">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="253">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="256">
+                <IconStyle id="257">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="258">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="261">
+                <IconStyle id="262">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="263">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="266">
+                <IconStyle id="267">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="268">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="271">
+                <IconStyle id="272">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="273">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="276">
+                <IconStyle id="277">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="278">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="281">
+                <IconStyle id="282">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="283">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="286">
+                <IconStyle id="287">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="288">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="291">
+                <IconStyle id="292">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="293">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>No-license states (not researched) — 48</name>
+            <Placemark id="55">
+                <name>No-license MT: no street address in source, near 6 NE Livingston </name>
+                <description>No-license state (not researched)
+no street address in source, near 6 NE Livingston (Park Co., MT)
+MT · 11,244 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#56</styleUrl>
+                <Point id="54">
+                    <coordinates>-110.510179,45.681411,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="60">
+                <name>No-license MT: 1 Glassybaby Lane, Livingston, MT</name>
+                <description>No-license state (not researched)
+1 Glassybaby Lane, Livingston, MT
+MT · 58,411 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#61</styleUrl>
+                <Point id="59">
+                    <coordinates>-110.507245,45.688416,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="65">
+                <name>No-license MT: no street address in source, near 6 NE Livingston </name>
+                <description>No-license state (not researched)
+no street address in source, near 6 NE Livingston (Park Co., MT)
+MT · 12,424 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#66</styleUrl>
+                <Point id="64">
+                    <coordinates>-110.511905,45.679478,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="70">
+                <name>No-license MT: 21 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+21 Business Park Road, Livingston, MT
+MT · 14,483 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#71</styleUrl>
+                <Point id="69">
+                    <coordinates>-110.510415,45.681538,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="75">
+                <name>No-license MT: no street address in source, near 6 NE Livingston </name>
+                <description>No-license state (not researched)
+no street address in source, near 6 NE Livingston (Park Co., MT)
+MT · 11,147 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#76</styleUrl>
+                <Point id="74">
+                    <coordinates>-110.505949,45.691019,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="80">
+                <name>No-license MT: 21 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+21 Business Park Road, Livingston, MT
+MT · 14,011 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#81</styleUrl>
+                <Point id="79">
+                    <coordinates>-110.510519,45.681701,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="85">
+                <name>No-license MT: 11 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+11 Business Park Road, Livingston, MT
+MT · 16,802 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#86</styleUrl>
+                <Point id="84">
+                    <coordinates>-110.511327,45.682578,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="90">
+                <name>No-license MT: 29 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+29 Business Park Road, Livingston, MT
+MT · 11,952 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#91</styleUrl>
+                <Point id="89">
+                    <coordinates>-110.512844,45.680655,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="95">
+                <name>No-license MT: 47 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+47 Business Park Road, Livingston, MT
+MT · 12,424 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#96</styleUrl>
+                <Point id="94">
+                    <coordinates>-110.514242,45.678373,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="100">
+                <name>No-license MT: 7 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+7 Business Park Road, Livingston, MT
+MT · 20,386 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#101</styleUrl>
+                <Point id="99">
+                    <coordinates>-110.51208,45.683174,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="105">
+                <name>No-license MT: 33 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+33 Business Park Road, Livingston, MT
+MT · 11,219 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#106</styleUrl>
+                <Point id="104">
+                    <coordinates>-110.512433,45.679807,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="110">
+                <name>No-license MT: 3 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+3 Business Park Road, Livingston, MT
+MT · 10,060 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#111</styleUrl>
+                <Point id="109">
+                    <coordinates>-110.512103,45.683986,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="115">
+                <name>No-license MT: no street address in source, near 6 NE Livingston </name>
+                <description>No-license state (not researched)
+no street address in source, near 6 NE Livingston (Park Co., MT)
+MT · 10,087 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#116</styleUrl>
+                <Point id="114">
+                    <coordinates>-110.513394,45.680234,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="120">
+                <name>No-license MT: 29 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+29 Business Park Road, Livingston, MT
+MT · 11,952 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#121</styleUrl>
+                <Point id="119">
+                    <coordinates>-110.513036,45.680502,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="125">
+                <name>No-license MT: 6 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+6 Business Park Road, Livingston, MT
+MT · 10,777 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#126</styleUrl>
+                <Point id="124">
+                    <coordinates>-110.513367,45.683207,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="130">
+                <name>No-license MT: 6 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+6 Business Park Road, Livingston, MT
+MT · 10,232 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#131</styleUrl>
+                <Point id="129">
+                    <coordinates>-110.513272,45.683077,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="135">
+                <name>No-license MT: no street address in source, near 6 NE Livingston </name>
+                <description>No-license state (not researched)
+no street address in source, near 6 NE Livingston (Park Co., MT)
+MT · 10,898 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#136</styleUrl>
+                <Point id="134">
+                    <coordinates>-110.514888,45.680118,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="140">
+                <name>No-license MT: 320 Alpenglow Lane, Livingston, MT</name>
+                <description>No-license state (not researched)
+320 Alpenglow Lane, Livingston, MT
+MT · 66,506 SF
+81 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#141</styleUrl>
+                <Point id="139">
+                    <coordinates>-110.526747,45.675209,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="145">
+                <name>No-license MT: 46 View Vista Drive, Livingston, MT</name>
+                <description>No-license state (not researched)
+46 View Vista Drive, Livingston, MT
+MT · 16,675 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#146</styleUrl>
+                <Point id="144">
+                    <coordinates>-110.546918,45.660337,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="150">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 12,548 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#151</styleUrl>
+                <Point id="149">
+                    <coordinates>-110.547802,45.659517,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="155">
+                <name>No-license MT: 110 North N Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+110 North N Street, Livingston, MT
+MT · 13,608 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#156</styleUrl>
+                <Point id="154">
+                    <coordinates>-110.546427,45.669227,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="160">
+                <name>No-license MT: 1110 East Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1110 East Park Street, Livingston, MT
+MT · 18,128 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#161</styleUrl>
+                <Point id="159">
+                    <coordinates>-110.548788,45.668755,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="165">
+                <name>No-license MT: 107 North M Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+107 North M Street, Livingston, MT
+MT · 12,745 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#166</styleUrl>
+                <Point id="164">
+                    <coordinates>-110.548288,45.668338,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="170">
+                <name>No-license MT: 422 South Main Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+422 South Main Street, Livingston, MT
+MT · 14,985 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#171</styleUrl>
+                <Point id="169">
+                    <coordinates>-110.556452,45.657715,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="175">
+                <name>No-license MT: 924 East Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+924 East Park Street, Livingston, MT
+MT · 13,962 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#176</styleUrl>
+                <Point id="174">
+                    <coordinates>-110.550877,45.667407,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="180">
+                <name>No-license MT: 322 South Main Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+322 South Main Street, Livingston, MT
+MT · 39,779 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#181</styleUrl>
+                <Point id="179">
+                    <coordinates>-110.55777,45.658869,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="185">
+                <name>No-license MT: 704 East Gallatin Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+704 East Gallatin Street, Livingston, MT
+MT · 11,716 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#186</styleUrl>
+                <Point id="184">
+                    <coordinates>-110.558071,45.666866,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="190">
+                <name>No-license MT: 704 East Gallatin Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+704 East Gallatin Street, Livingston, MT
+MT · 39,218 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#191</styleUrl>
+                <Point id="189">
+                    <coordinates>-110.558069,45.668071,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="195">
+                <name>No-license MT: 5242 United States Highway 89 South, Livingston, M</name>
+                <description>No-license state (not researched)
+5242 United States Highway 89 South, Livingston, MT
+MT · 16,880 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#196</styleUrl>
+                <Point id="194">
+                    <coordinates>-110.575091,45.635097,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="200">
+                <name>No-license MT: 504 South 13th Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+504 South 13th Street, Livingston, MT
+MT · 34,373 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#201</styleUrl>
+                <Point id="199">
+                    <coordinates>-110.56933,45.649309,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="205">
+                <name>No-license MT: 2420 Park Street South, Livingston, MT</name>
+                <description>No-license state (not researched)
+2420 Park Street South, Livingston, MT
+MT · 45,528 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#206</styleUrl>
+                <Point id="204">
+                    <coordinates>-110.576295,45.638932,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="210">
+                <name>No-license MT: 5237 United States Highway 89 South, Livingston, M</name>
+                <description>No-license state (not researched)
+5237 United States Highway 89 South, Livingston, MT
+MT · 11,637 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#211</styleUrl>
+                <Point id="209">
+                    <coordinates>-110.576765,45.63447,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="215">
+                <name>No-license MT: 1415 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1415 West Park Street, Livingston, MT
+MT · 13,223 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#216</styleUrl>
+                <Point id="214">
+                    <coordinates>-110.571542,45.649377,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="220">
+                <name>No-license MT: 5237 United States Highway 89 South, Livingston, M</name>
+                <description>No-license state (not researched)
+5237 United States Highway 89 South, Livingston, MT
+MT · 15,512 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#221</styleUrl>
+                <Point id="219">
+                    <coordinates>-110.576804,45.633726,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="225">
+                <name>No-license MT: 1409 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1409 West Park Street, Livingston, MT
+MT · 15,500 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#226</styleUrl>
+                <Point id="224">
+                    <coordinates>-110.571593,45.649779,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="230">
+                <name>No-license MT: 2221 Willow Drive, Livingston, MT</name>
+                <description>No-license state (not researched)
+2221 Willow Drive, Livingston, MT
+MT · 16,151 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#231</styleUrl>
+                <Point id="229">
+                    <coordinates>-110.576982,45.641882,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="235">
+                <name>No-license MT: 1217 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1217 West Park Street, Livingston, MT
+MT · 46,603 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#236</styleUrl>
+                <Point id="234">
+                    <coordinates>-110.570828,45.652391,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="240">
+                <name>No-license MT: 2120 Park Street South, Livingston, MT</name>
+                <description>No-license state (not researched)
+2120 Park Street South, Livingston, MT
+MT · 47,526 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#241</styleUrl>
+                <Point id="239">
+                    <coordinates>-110.575782,45.642286,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="245">
+                <name>No-license MT: 1313 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1313 West Park Street, Livingston, MT
+MT · 29,268 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#246</styleUrl>
+                <Point id="244">
+                    <coordinates>-110.571405,45.651243,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="250">
+                <name>No-license MT: 2222 Willow Drive, Livingston, MT</name>
+                <description>No-license state (not researched)
+2222 Willow Drive, Livingston, MT
+MT · 16,811 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#251</styleUrl>
+                <Point id="249">
+                    <coordinates>-110.578652,45.641889,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="255">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 11,837 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#256</styleUrl>
+                <Point id="254">
+                    <coordinates>-110.572106,45.656015,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="260">
+                <name>No-license MT: 1106 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1106 West Park Street, Livingston, MT
+MT · 52,873 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#261</styleUrl>
+                <Point id="259">
+                    <coordinates>-110.572886,45.654789,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="265">
+                <name>No-license MT: 100 Pfl Way, Livingston, MT</name>
+                <description>No-license state (not researched)
+100 Pfl Way, Livingston, MT
+MT · 93,477 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#266</styleUrl>
+                <Point id="264">
+                    <coordinates>-110.60621,45.652084,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="270">
+                <name>No-license MT: 207 Antelope Drive, Livingston, MT</name>
+                <description>No-license state (not researched)
+207 Antelope Drive, Livingston, MT
+MT · 23,686 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#271</styleUrl>
+                <Point id="269">
+                    <coordinates>-110.608622,45.652179,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="275">
+                <name>No-license MT: no street address in source, near 22 NW Augusta (T</name>
+                <description>No-license state (not researched)
+no street address in source, near 22 NW Augusta (Teton Co., MT)
+MT · 11,119 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#276</styleUrl>
+                <Point id="274">
+                    <coordinates>-112.682519,47.79955,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="280">
+                <name>No-license MT: 310 United States Highway 2, East Glacier Park, MT</name>
+                <description>No-license state (not researched)
+310 United States Highway 2, East Glacier Park, MT
+MT · 14,816 SF
+76 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#281</styleUrl>
+                <Point id="279">
+                    <coordinates>-113.218161,48.441416,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="285">
+                <name>No-license MT: no street address in source, near 1 E East Glacier</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 E East Glacier Park (Glacier Co., MT)
+MT · 64,319 SF
+76 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#286</styleUrl>
+                <Point id="284">
+                    <coordinates>-113.222734,48.442533,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="290">
+                <name>No-license MT: 800 Unknown, East Glacier Park, MT</name>
+                <description>No-license state (not researched)
+800 Unknown, East Glacier Park, MT
+MT · 13,774 SF
+76 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#291</styleUrl>
+                <Point id="289">
+                    <coordinates>-113.221075,48.446097,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="294">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="295">
+            <name>Social Media — 0 (0 with phone/email)</name>
+        </Folder>
+    </Document>
+</kml>
