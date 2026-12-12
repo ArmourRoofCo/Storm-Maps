@@ -1,0 +1,3658 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Dec 12</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="31">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <Style id="8">
+                    <IconStyle id="9">
+                        <color>ff00ff00</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="10">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
+                <name>With contact</name>
+                <Placemark id="22">
+                    <name>Monarch Mountain Lodge (hotel) (wind)</name>
+                    <description>Wind 69 mph Non-thunderstorm (measured gust) Monarch Pass (KMYP) CO (0655Z 12/12) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: HOTEL FINANCE PARTNERS INC
+22720 W US Hwy 50, Garfield (Salida), CO 81201
+18,966 SF footprint; built n/a in source
+4.87 mi from report
+Has contact (phone/email): Yes
+Owner contact: Front desk / management
+Owner phone: (719) 539-2800
+Owner email: info@monarchmountainlodge.com
+Operator / Tenant: Monarch Mountain Lodge (hotel)
+Op contact: -
+Op phone: (719) 539-2581
+Op email: info@monarchmountainlodge.com
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: MATCH - Colorado SOS (data.colorado.gov business entities): Hotel Finance Partners Inc, ID 20141690532, foreign corp (TX), Good Standing, principal 1773 Westborough Dr Ste 500 Katy TX, registered agent Colorado Registered Agents Inc (1500 N Grant St Ste R, Denver); TX SOS file 0802096101 active. Assessor owner name = SOS entity name.
+580 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=38.552254,-106.294564</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="21">
+                        <coordinates>-106.294564,38.552254,0.0</coordinates>
+                    </Point>
+                </Placemark>
+            </Folder>
+            <Folder id="20">
+                <Style id="2">
+                    <IconStyle id="3">
+                        <color>ff0080ff</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="4">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
+                <name>No contact</name>
+                <Placemark id="24">
+                    <name>RICHARDSON FAM EQUESTRIAN CNTR LLC (wind)</name>
+                    <description>Wind 70 mph Non-thunderstorm (measured gust) 8 S Federal WY (0232Z 12/12) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: RICHARDSON FAM EQUESTRIAN CNTR LLC
+Happy Jack Road, Laramie County, WY 82059 (street only, no house number - OSM Nominatim reverse geocode)
+35,305 SF footprint; built n/a in source
+4.15 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 9, 2026 (prior: 2026-12-09)
+SOS: Not checked - Wyoming SOS business search (wyobiz.wyo.gov) returned a CAPTCHA page on 12/12 (not automated); owner name from Laramie County parcels
+478 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=41.172285,-105.129789</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="23">
+                        <coordinates>-105.129789,41.172285,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="26">
+                    <name>ROSS, JACK REV TR ET AL (wind)</name>
+                    <description>Wind 70 mph Non-thunderstorm (measured gust) 8 S Federal WY (0232Z 12/12) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: ROSS, JACK REV TR ET AL
+1027 St James Rd, Cheyenne, WY
+22,793 SF footprint; built n/a in source
+2.63 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 9, 2026 (prior: 2026-12-09)
+SOS: N/A - individual/revocable trust owner (no SOS entity expected)
+476 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=41.149224,-105.092386</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="25">
+                        <coordinates>-105.092386,41.149224,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="28">
+                    <name>RICHARDSON FAM EQUESTRIAN CNTR LLC (wind)</name>
+                    <description>Wind 70 mph Non-thunderstorm (measured gust) 8 S Federal WY (0232Z 12/12) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: RICHARDSON FAM EQUESTRIAN CNTR LLC
+825 Happy Jack Road, Laramie County, WY 82009 (approx. - OSM Nominatim reverse geocode)
+10,529 SF footprint; built n/a in source
+4.19 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 9, 2026 (prior: 2026-12-09)
+SOS: Not checked - Wyoming SOS business search (wyobiz.wyo.gov) returned a CAPTCHA page on 12/12 (not automated); owner name from Laramie County parcels
+478 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=41.172839,-105.130408</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="27">
+                        <coordinates>-105.130408,41.172839,0.0</coordinates>
+                    </Point>
+                </Placemark>
+            </Folder>
+            <Placemark id="33">
+                <name>108 mph 1 E Mount Rose Summit NV - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 108 mph non-thunderstorm gust; 7 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); NV: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="32">
+                    <coordinates>-119.88,39.31,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="35">
+                <name>87 mph 1 S Mammoth Mountain Ski Area CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 87 mph non-thunderstorm gust; 23 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="34">
+                    <coordinates>-119.04,37.64,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="37">
+                <name>77 mph 2 E Diamond Peak Ski Base NV - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 77 mph non-thunderstorm gust; 34 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); NV: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="36">
+                    <coordinates>-119.88,39.24,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="39">
+                <name>74 mph Mammoth Mountain Ski Summit CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 74 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="38">
+                    <coordinates>-119.03,37.63,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="41">
+                <name>73 mph 7 S Big Sky MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 73 mph non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="40">
+                    <coordinates>-111.36,45.17,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="43">
+                <name>73 mph 8 SW Nixon NV - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 73 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); NV: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="42">
+                    <coordinates>-119.46,39.75,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="45">
+                <name>72 mph 4 NE Twin Lakes CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 72 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="44">
+                    <coordinates>-119.32,38.2,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="47">
+                <name>72 mph 7 NE Boardman WA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 72 mph non-thunderstorm gust; 2 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); WA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="46">
+                    <coordinates>-119.62,45.93,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="49">
+                <name>71 mph 1 N Raton Crews Airport NM - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 71 mph non-thunderstorm gust; 6 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); NM: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="48">
+                    <coordinates>-104.5,36.74,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="51">
+                <name>71 mph 1 NE Geyser MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 71 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="50">
+                    <coordinates>-110.48,47.29,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="53">
+                <name>70 mph 8 S Federal WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 70 mph non-thunderstorm gust; 3 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); WY: Armour licensed/registered or no state license (can solicit)</description>
+                <Point id="52">
+                    <coordinates>-105.05,41.17,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="55">
+                <name>70 mph Lee Vining CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 70 mph non-thunderstorm gust; 2 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="54">
+                    <coordinates>-119.12,37.96,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="57">
+                <name>70 mph 3 SE Lee Vining CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 70 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="56">
+                    <coordinates>-119.09,37.92,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="59">
+                <name>70 mph 4 S Conway Summit CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 70 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="58">
+                    <coordinates>-119.17,38.04,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="61">
+                <name>69 mph Monarch Pass (KMYP) CO - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 69 mph non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CO: Armour licensed/registered or no state license (can solicit)</description>
+                <Point id="60">
+                    <coordinates>-106.31683,38.484,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="63">
+                <name>69 mph 1 NE Mammoth Mountain Ski Area CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 69 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="62">
+                    <coordinates>-119.02,37.64,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="65">
+                <name>69 mph 1 S Lee Vining CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 69 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="64">
+                    <coordinates>-119.13,37.94,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="67">
+                <name>69 mph 19 N West Richland WA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 69 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); WA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="66">
+                    <coordinates>-119.46,46.6,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="69">
+                <name>68 mph 5 N June Mountain Ski Base CA - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 68 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); CA: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="68">
+                    <coordinates>-119.08,37.84,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="71">
+                <name>105 mph 2 NW Grover NC - Thunderstorm (EF1 tornado, survey-estimated 105 mph)</name>
+                <description>Basis: Confirmed: spotter/public report
+QUALIFIES - 105 mph EF1 tornado (survey estimate); 62 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest event within 5 mi); NC/SC: state license required above thresholds (NC $40k+, SC $10k+), not held - missed opportunity - LATE-FILED LSR</description>
+                <Point id="70">
+                    <coordinates>-81.48,35.18,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="29">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="30">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="72">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="73">
+            <Style id="76">
+                <IconStyle id="77">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="78">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="81">
+                <IconStyle id="82">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="83">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="86">
+                <IconStyle id="87">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="88">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="91">
+                <IconStyle id="92">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="93">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="96">
+                <IconStyle id="97">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="98">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="101">
+                <IconStyle id="102">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="103">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="106">
+                <IconStyle id="107">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="108">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="111">
+                <IconStyle id="112">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="113">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="116">
+                <IconStyle id="117">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="118">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="121">
+                <IconStyle id="122">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="123">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="126">
+                <IconStyle id="127">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="128">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="131">
+                <IconStyle id="132">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="133">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="136">
+                <IconStyle id="137">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="138">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="141">
+                <IconStyle id="142">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="143">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="146">
+                <IconStyle id="147">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="148">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="151">
+                <IconStyle id="152">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="153">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="156">
+                <IconStyle id="157">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="158">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="161">
+                <IconStyle id="162">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="163">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="166">
+                <IconStyle id="167">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="168">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="171">
+                <IconStyle id="172">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="173">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="176">
+                <IconStyle id="177">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="178">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="181">
+                <IconStyle id="182">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="183">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="186">
+                <IconStyle id="187">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="188">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="191">
+                <IconStyle id="192">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="193">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="196">
+                <IconStyle id="197">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="198">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="201">
+                <IconStyle id="202">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="203">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="206">
+                <IconStyle id="207">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="208">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="211">
+                <IconStyle id="212">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="213">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="216">
+                <IconStyle id="217">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="218">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="221">
+                <IconStyle id="222">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="223">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="226">
+                <IconStyle id="227">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="228">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="231">
+                <IconStyle id="232">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="233">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="236">
+                <IconStyle id="237">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="238">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="241">
+                <IconStyle id="242">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="243">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="246">
+                <IconStyle id="247">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="248">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="251">
+                <IconStyle id="252">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="253">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="256">
+                <IconStyle id="257">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="258">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="261">
+                <IconStyle id="262">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="263">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="266">
+                <IconStyle id="267">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="268">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="271">
+                <IconStyle id="272">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="273">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="276">
+                <IconStyle id="277">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="278">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="281">
+                <IconStyle id="282">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="283">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="286">
+                <IconStyle id="287">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="288">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="291">
+                <IconStyle id="292">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="293">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="296">
+                <IconStyle id="297">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="298">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="301">
+                <IconStyle id="302">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="303">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="306">
+                <IconStyle id="307">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="308">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="311">
+                <IconStyle id="312">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="313">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="316">
+                <IconStyle id="317">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="318">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="321">
+                <IconStyle id="322">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="323">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="326">
+                <IconStyle id="327">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="328">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="331">
+                <IconStyle id="332">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="333">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="336">
+                <IconStyle id="337">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="338">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="341">
+                <IconStyle id="342">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="343">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="346">
+                <IconStyle id="347">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="348">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="351">
+                <IconStyle id="352">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="353">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="356">
+                <IconStyle id="357">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="358">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="361">
+                <IconStyle id="362">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="363">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="366">
+                <IconStyle id="367">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="368">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="371">
+                <IconStyle id="372">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="373">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="376">
+                <IconStyle id="377">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="378">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="381">
+                <IconStyle id="382">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="383">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="386">
+                <IconStyle id="387">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="388">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="391">
+                <IconStyle id="392">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="393">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="396">
+                <IconStyle id="397">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="398">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="401">
+                <IconStyle id="402">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="403">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="406">
+                <IconStyle id="407">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="408">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="411">
+                <IconStyle id="412">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="413">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="416">
+                <IconStyle id="417">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="418">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="421">
+                <IconStyle id="422">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="423">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="426">
+                <IconStyle id="427">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="428">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="431">
+                <IconStyle id="432">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="433">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="436">
+                <IconStyle id="437">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="438">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="441">
+                <IconStyle id="442">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="443">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="446">
+                <IconStyle id="447">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="448">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="451">
+                <IconStyle id="452">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="453">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="456">
+                <IconStyle id="457">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="458">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="461">
+                <IconStyle id="462">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="463">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="466">
+                <IconStyle id="467">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="468">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="471">
+                <IconStyle id="472">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="473">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="476">
+                <IconStyle id="477">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="478">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="481">
+                <IconStyle id="482">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="483">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="486">
+                <IconStyle id="487">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="488">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="491">
+                <IconStyle id="492">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="493">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="496">
+                <IconStyle id="497">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="498">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="501">
+                <IconStyle id="502">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="503">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="506">
+                <IconStyle id="507">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="508">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="511">
+                <IconStyle id="512">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="513">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="516">
+                <IconStyle id="517">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="518">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="521">
+                <IconStyle id="522">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="523">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="526">
+                <IconStyle id="527">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="528">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="531">
+                <IconStyle id="532">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="533">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="536">
+                <IconStyle id="537">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="538">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="541">
+                <IconStyle id="542">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="543">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="546">
+                <IconStyle id="547">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="548">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="551">
+                <IconStyle id="552">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="553">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="556">
+                <IconStyle id="557">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="558">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="561">
+                <IconStyle id="562">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="563">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="566">
+                <IconStyle id="567">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="568">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="571">
+                <IconStyle id="572">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="573">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="576">
+                <IconStyle id="577">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="578">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="581">
+                <IconStyle id="582">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="583">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="586">
+                <IconStyle id="587">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="588">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="591">
+                <IconStyle id="592">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="593">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="596">
+                <IconStyle id="597">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="598">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="601">
+                <IconStyle id="602">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="603">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="606">
+                <IconStyle id="607">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="608">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="611">
+                <IconStyle id="612">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="613">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="616">
+                <IconStyle id="617">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="618">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="621">
+                <IconStyle id="622">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="623">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="626">
+                <IconStyle id="627">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="628">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="631">
+                <IconStyle id="632">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="633">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="636">
+                <IconStyle id="637">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="638">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="641">
+                <IconStyle id="642">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="643">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="646">
+                <IconStyle id="647">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="648">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="651">
+                <IconStyle id="652">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="653">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="656">
+                <IconStyle id="657">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="658">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="661">
+                <IconStyle id="662">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="663">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="666">
+                <IconStyle id="667">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="668">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="671">
+                <IconStyle id="672">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="673">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="676">
+                <IconStyle id="677">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="678">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="681">
+                <IconStyle id="682">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="683">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="686">
+                <IconStyle id="687">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="688">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="691">
+                <IconStyle id="692">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="693">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="696">
+                <IconStyle id="697">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="698">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="701">
+                <IconStyle id="702">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="703">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="706">
+                <IconStyle id="707">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="708">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="711">
+                <IconStyle id="712">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="713">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="716">
+                <IconStyle id="717">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="718">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="721">
+                <IconStyle id="722">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="723">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="726">
+                <IconStyle id="727">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="728">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="731">
+                <IconStyle id="732">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="733">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="736">
+                <IconStyle id="737">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="738">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="741">
+                <IconStyle id="742">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="743">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="746">
+                <IconStyle id="747">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="748">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="751">
+                <IconStyle id="752">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="753">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="756">
+                <IconStyle id="757">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="758">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>No-license states (not researched) — 137</name>
+            <Placemark id="75">
+                <name>No-license NM: 22 Road A, Raton, NM</name>
+                <description>No-license state (not researched)
+22 Road A, Raton, NM
+NM · 16,909 SF
+71 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (general info, not legal advice)</description>
+                <styleUrl>#76</styleUrl>
+                <Point id="74">
+                    <coordinates>-104.485943,36.773591,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="80">
+                <name>No-license NM: 11 Road D, Raton, NM</name>
+                <description>No-license state (not researched)
+11 Road D, Raton, NM
+NM · 10,111 SF
+71 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (general info, not legal advice)</description>
+                <styleUrl>#81</styleUrl>
+                <Point id="79">
+                    <coordinates>-104.507715,36.789616,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="85">
+                <name>No-license NM: no street address in source, near 1 N Raton Crews </name>
+                <description>No-license state (not researched)
+no street address in source, near 1 N Raton Crews Airport (Colfax Co., NM)
+NM · 15,388 SF
+71 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (general info, not legal advice)</description>
+                <styleUrl>#86</styleUrl>
+                <Point id="84">
+                    <coordinates>-104.544429,36.789266,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="90">
+                <name>No-license NM: no street address in source, near 1 N Raton Crews </name>
+                <description>No-license state (not researched)
+no street address in source, near 1 N Raton Crews Airport (Colfax Co., NM)
+NM · 14,707 SF
+71 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (general info, not legal advice)</description>
+                <styleUrl>#91</styleUrl>
+                <Point id="89">
+                    <coordinates>-104.544478,36.789434,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="95">
+                <name>No-license NM: 33808 Us Highway 64, Raton, NM</name>
+                <description>No-license state (not researched)
+33808 Us Highway 64, Raton, NM
+NM · 18,188 SF
+71 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (general info, not legal advice)</description>
+                <styleUrl>#96</styleUrl>
+                <Point id="94">
+                    <coordinates>-104.507257,36.748555,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="100">
+                <name>No-license NM: 274 Road C, Raton, NM</name>
+                <description>No-license state (not researched)
+274 Road C, Raton, NM
+NM · 16,396 SF
+71 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (general info, not legal advice)</description>
+                <styleUrl>#101</styleUrl>
+                <Point id="99">
+                    <coordinates>-104.557528,36.789056,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="105">
+                <name>No-license MT: 215 Eglise Mountain Road, Big Sky, MT</name>
+                <description>No-license state (not researched)
+215 Eglise Mountain Road, Big Sky, MT
+MT · 12,049 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#106</styleUrl>
+                <Point id="104">
+                    <coordinates>-111.417999,45.218923,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="110">
+                <name>No-license NC: 2409 South Post Road, Shelby, NC</name>
+                <description>No-license state (not researched)
+2409 South Post Road, Shelby, NC
+NC · 11,231 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#111</styleUrl>
+                <Point id="109">
+                    <coordinates>-81.534987,35.218932,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="115">
+                <name>No-license NC: 1502 South Post Road, Shelby, NC</name>
+                <description>No-license state (not researched)
+1502 South Post Road, Shelby, NC
+NC · 10,323 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#116</styleUrl>
+                <Point id="114">
+                    <coordinates>-81.510286,35.246357,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="120">
+                <name>No-license NC: 1916 Sulphur Springs Road, Grover, NC</name>
+                <description>No-license state (not researched)
+1916 Sulphur Springs Road, Grover, NC
+NC · 36,504 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#121</styleUrl>
+                <Point id="119">
+                    <coordinates>-81.527384,35.224074,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="125">
+                <name>No-license NC: 1901 South Post Road, Grover, NC</name>
+                <description>No-license state (not researched)
+1901 South Post Road, Grover, NC
+NC · 10,008 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#126</styleUrl>
+                <Point id="124">
+                    <coordinates>-81.515348,35.232761,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="130">
+                <name>No-license NC: 2520 Blacksburg Road, Grover, NC</name>
+                <description>No-license state (not researched)
+2520 Blacksburg Road, Grover, NC
+NC · 53,935 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#131</styleUrl>
+                <Point id="129">
+                    <coordinates>-81.531267,35.210791,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="135">
+                <name>No-license NC: 2526 Blacksburg Road, Grover, NC</name>
+                <description>No-license state (not researched)
+2526 Blacksburg Road, Grover, NC
+NC · 10,917 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#136</styleUrl>
+                <Point id="134">
+                    <coordinates>-81.53132,35.209636,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="140">
+                <name>No-license NC: 2550 Blacksburg Road, Grover, NC</name>
+                <description>No-license state (not researched)
+2550 Blacksburg Road, Grover, NC
+NC · 11,189 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#141</styleUrl>
+                <Point id="139">
+                    <coordinates>-81.532229,35.206652,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="145">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 134,136 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#146</styleUrl>
+                <Point id="144">
+                    <coordinates>-81.528355,35.213205,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="150">
+                <name>No-license NC: 2525 Blacksburg Road, Grover, NC</name>
+                <description>No-license state (not researched)
+2525 Blacksburg Road, Grover, NC
+NC · 714,714 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#151</styleUrl>
+                <Point id="149">
+                    <coordinates>-81.527348,35.209703,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="155">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 24,279 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#156</styleUrl>
+                <Point id="154">
+                    <coordinates>-81.526125,35.211119,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="160">
+                <name>No-license NC: 2525 Blacksburg Road, Grover, NC</name>
+                <description>No-license state (not researched)
+2525 Blacksburg Road, Grover, NC
+NC · 21,397 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#161</styleUrl>
+                <Point id="159">
+                    <coordinates>-81.529601,35.208678,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="165">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 14,677 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#166</styleUrl>
+                <Point id="164">
+                    <coordinates>-81.525675,35.212229,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="170">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 18,116 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#171</styleUrl>
+                <Point id="169">
+                    <coordinates>-81.524931,35.210483,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="175">
+                <name>No-license NC: 2525 Blacksburg Road, Grover, NC</name>
+                <description>No-license state (not researched)
+2525 Blacksburg Road, Grover, NC
+NC · 61,679 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#176</styleUrl>
+                <Point id="174">
+                    <coordinates>-81.527384,35.207801,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="180">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 14,610 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#181</styleUrl>
+                <Point id="179">
+                    <coordinates>-81.525587,35.210874,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="185">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 86,407 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#186</styleUrl>
+                <Point id="184">
+                    <coordinates>-81.525162,35.209676,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="190">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 10,232 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#191</styleUrl>
+                <Point id="189">
+                    <coordinates>-81.5247,35.208075,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="195">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 15,664 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#196</styleUrl>
+                <Point id="194">
+                    <coordinates>-81.526373,35.207567,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="200">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 63,617 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#201</styleUrl>
+                <Point id="199">
+                    <coordinates>-81.525709,35.20825,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="205">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 13,414 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#206</styleUrl>
+                <Point id="204">
+                    <coordinates>-81.511192,35.212054,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="210">
+                <name>No-license NC: 206 Runyan Road, Grover, NC</name>
+                <description>No-license state (not researched)
+206 Runyan Road, Grover, NC
+NC · 25,224 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#211</styleUrl>
+                <Point id="209">
+                    <coordinates>-81.510789,35.211393,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="215">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 19,991 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#216</styleUrl>
+                <Point id="214">
+                    <coordinates>-81.527431,35.131171,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="220">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 12,356 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#221</styleUrl>
+                <Point id="219">
+                    <coordinates>-81.510304,35.14243,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="225">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 17,771 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#226</styleUrl>
+                <Point id="224">
+                    <coordinates>-81.509615,35.142247,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="230">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 10,074 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#231</styleUrl>
+                <Point id="229">
+                    <coordinates>-81.523804,35.117932,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="235">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 10,650 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#236</styleUrl>
+                <Point id="234">
+                    <coordinates>-81.508091,35.138367,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="240">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 15,073 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#241</styleUrl>
+                <Point id="239">
+                    <coordinates>-81.520466,35.119939,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="245">
+                <name>No-license NC: 1120 Long Branch Road, Grover, NC</name>
+                <description>No-license state (not researched)
+1120 Long Branch Road, Grover, NC
+NC · 14,175 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#246</styleUrl>
+                <Point id="244">
+                    <coordinates>-81.452303,35.204985,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="250">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 18,999 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#251</styleUrl>
+                <Point id="249">
+                    <coordinates>-81.516281,35.12145,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="255">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 32,593 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#256</styleUrl>
+                <Point id="254">
+                    <coordinates>-81.519376,35.118695,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="260">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 10,663 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#261</styleUrl>
+                <Point id="259">
+                    <coordinates>-81.517583,35.117623,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="265">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 37,505 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#266</styleUrl>
+                <Point id="264">
+                    <coordinates>-81.482481,35.154571,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="270">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 34,040 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#271</styleUrl>
+                <Point id="269">
+                    <coordinates>-81.478209,35.159307,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="275">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 13,937 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#276</styleUrl>
+                <Point id="274">
+                    <coordinates>-81.478459,35.156909,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="280">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 28,606 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#281</styleUrl>
+                <Point id="279">
+                    <coordinates>-81.502183,35.12459,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="285">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 119,464 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#286</styleUrl>
+                <Point id="284">
+                    <coordinates>-81.499651,35.125741,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="290">
+                <name>No-license NC: 215 Laurel Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+215 Laurel Avenue, Grover, NC
+NC · 105,406 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#291</styleUrl>
+                <Point id="289">
+                    <coordinates>-81.452255,35.170898,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="295">
+                <name>No-license NC: 206 Laurel Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+206 Laurel Avenue, Grover, NC
+NC · 201,306 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#296</styleUrl>
+                <Point id="294">
+                    <coordinates>-81.452361,35.172346,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="300">
+                <name>No-license NC: 1418 Longbranch Rd, Grover, NC</name>
+                <description>No-license state (not researched)
+1418 Longbranch Rd, Grover, NC
+NC · 10,508 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#301</styleUrl>
+                <Point id="299">
+                    <coordinates>-81.438807,35.188568,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="305">
+                <name>No-license NC: 213 Laurel Lane, Grover, NC</name>
+                <description>No-license state (not researched)
+213 Laurel Lane, Grover, NC
+NC · 16,193 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#306</styleUrl>
+                <Point id="304">
+                    <coordinates>-81.450894,35.171185,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="310">
+                <name>No-license NC: 126 South Main Street, Grover, NC</name>
+                <description>No-license state (not researched)
+126 South Main Street, Grover, NC
+NC · 31,085 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#311</styleUrl>
+                <Point id="309">
+                    <coordinates>-81.448794,35.170039,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="315">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 117,486 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#316</styleUrl>
+                <Point id="314">
+                    <coordinates>-81.48552,35.119943,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="320">
+                <name>No-license SC: no street address in source, near 2 NW Grover (Che</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cherokee Co., SC)
+SC · 18,778 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Over $10,000 total cost (since May 2023) (general info, not legal advice)</description>
+                <styleUrl>#321</styleUrl>
+                <Point id="319">
+                    <coordinates>-81.48468,35.117357,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="325">
+                <name>No-license NC: 629 South Battleground Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+629 South Battleground Avenue, Grover, NC
+NC · 189,167 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#326</styleUrl>
+                <Point id="324">
+                    <coordinates>-81.434243,35.176821,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="330">
+                <name>No-license NC: 703 South Battleground Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+703 South Battleground Avenue, Grover, NC
+NC · 23,990 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#331</styleUrl>
+                <Point id="329">
+                    <coordinates>-81.430411,35.177617,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="335">
+                <name>No-license NC: 701 South Battleground Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+701 South Battleground Avenue, Grover, NC
+NC · 45,636 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#336</styleUrl>
+                <Point id="334">
+                    <coordinates>-81.431452,35.177427,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="340">
+                <name>No-license NC: 700 South Battleground Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+700 South Battleground Avenue, Grover, NC
+NC · 353,400 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#341</styleUrl>
+                <Point id="339">
+                    <coordinates>-81.430045,35.173607,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="345">
+                <name>No-license NC: 1622 Long Branch Road, Grover, NC</name>
+                <description>No-license state (not researched)
+1622 Long Branch Road, Grover, NC
+NC · 24,190 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#346</styleUrl>
+                <Point id="344">
+                    <coordinates>-81.4225,35.183237,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="350">
+                <name>No-license NC: 1622 Long Branch Road, Grover, NC</name>
+                <description>No-license state (not researched)
+1622 Long Branch Road, Grover, NC
+NC · 18,215 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#351</styleUrl>
+                <Point id="349">
+                    <coordinates>-81.421659,35.183512,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="355">
+                <name>No-license NC: 1622 Long Branch Road, Grover, NC</name>
+                <description>No-license state (not researched)
+1622 Long Branch Road, Grover, NC
+NC · 66,475 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#356</styleUrl>
+                <Point id="354">
+                    <coordinates>-81.42255,35.182105,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="360">
+                <name>No-license NC: 1622 Long Branch Road, Grover, NC</name>
+                <description>No-license state (not researched)
+1622 Long Branch Road, Grover, NC
+NC · 20,440 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#361</styleUrl>
+                <Point id="359">
+                    <coordinates>-81.420958,35.183777,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="365">
+                <name>No-license NC: 744 South Battleground Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+744 South Battleground Avenue, Grover, NC
+NC · 313,054 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#366</styleUrl>
+                <Point id="364">
+                    <coordinates>-81.424665,35.177782,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="370">
+                <name>No-license NC: 1622 Long Branch Road, Grover, NC</name>
+                <description>No-license state (not researched)
+1622 Long Branch Road, Grover, NC
+NC · 96,837 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#371</styleUrl>
+                <Point id="369">
+                    <coordinates>-81.421597,35.182739,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="375">
+                <name>No-license NC: 744 South Battleground Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+744 South Battleground Avenue, Grover, NC
+NC · 14,296 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#376</styleUrl>
+                <Point id="374">
+                    <coordinates>-81.422771,35.177546,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="380">
+                <name>No-license NC: 420 Dixon Dairy Road, Kings Mountain, NC</name>
+                <description>No-license state (not researched)
+420 Dixon Dairy Road, Kings Mountain, NC
+NC · 25,712 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#381</styleUrl>
+                <Point id="379">
+                    <coordinates>-81.413653,35.186419,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="385">
+                <name>No-license NC: 420 Dixon Dairy Rd, Kings Mountain, NC</name>
+                <description>No-license state (not researched)
+420 Dixon Dairy Rd, Kings Mountain, NC
+NC · 27,735 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#386</styleUrl>
+                <Point id="384">
+                    <coordinates>-81.414119,35.186822,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="390">
+                <name>No-license NC: 790 South Battleground Avenue, Grover, NC</name>
+                <description>No-license state (not researched)
+790 South Battleground Avenue, Grover, NC
+NC · 61,996 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#391</styleUrl>
+                <Point id="389">
+                    <coordinates>-81.418717,35.181222,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="395">
+                <name>No-license NC: 114 Norick Drive, Kings Mountain, NC</name>
+                <description>No-license state (not researched)
+114 Norick Drive, Kings Mountain, NC
+NC · 79,473 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#396</styleUrl>
+                <Point id="394">
+                    <coordinates>-81.406351,35.193709,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="400">
+                <name>No-license NC: 116 Battleground Road, Grover, NC</name>
+                <description>No-license state (not researched)
+116 Battleground Road, Grover, NC
+NC · 45,548 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#401</styleUrl>
+                <Point id="399">
+                    <coordinates>-81.417119,35.180472,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="405">
+                <name>No-license NC: 1755 South Battleground Avenue, Kings Mountain, NC</name>
+                <description>No-license state (not researched)
+1755 South Battleground Avenue, Kings Mountain, NC
+NC · 124,110 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#406</styleUrl>
+                <Point id="404">
+                    <coordinates>-81.409403,35.187387,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="410">
+                <name>No-license NC: 129 Battleground Road, Kings Mountain, NC</name>
+                <description>No-license state (not researched)
+129 Battleground Road, Kings Mountain, NC
+NC · 42,159 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#411</styleUrl>
+                <Point id="409">
+                    <coordinates>-81.414026,35.181065,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="415">
+                <name>No-license NC: no street address in source, near 2 NW Grover (Cle</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 NW Grover (Cleveland Co., NC)
+NC · 13,874 SF
+105 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $40,000+ cost of the undertaking (general info, not legal advice)</description>
+                <styleUrl>#416</styleUrl>
+                <Point id="414">
+                    <coordinates>-81.418072,35.170095,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="420">
+                <name>No-license OR: no street address in source, near 7 NE Boardman (M</name>
+                <description>No-license state (not researched)
+no street address in source, near 7 NE Boardman (Morrow Co., OR)
+OR · 29,644 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#421</styleUrl>
+                <Point id="419">
+                    <coordinates>-119.569642,45.877764,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="425">
+                <name>No-license OR: no street address in source, near 7 NE Boardman (M</name>
+                <description>No-license state (not researched)
+no street address in source, near 7 NE Boardman (Morrow Co., OR)
+OR · 11,988 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#426</styleUrl>
+                <Point id="424">
+                    <coordinates>-119.569844,45.87855,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="430">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 15,694 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#431</styleUrl>
+                <Point id="429">
+                    <coordinates>-118.94901,37.642228,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="435">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 10,765 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#436</styleUrl>
+                <Point id="434">
+                    <coordinates>-118.95091,37.642018,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="440">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 13,787 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#441</styleUrl>
+                <Point id="439">
+                    <coordinates>-118.949576,37.642263,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="445">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 11,116 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#446</styleUrl>
+                <Point id="444">
+                    <coordinates>-118.950327,37.641786,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="450">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 16,711 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#451</styleUrl>
+                <Point id="449">
+                    <coordinates>-118.950278,37.64126,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="455">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 11,395 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#456</styleUrl>
+                <Point id="454">
+                    <coordinates>-118.952074,37.643734,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="460">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 16,868 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#461</styleUrl>
+                <Point id="459">
+                    <coordinates>-118.954047,37.642639,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="465">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 77,748 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#466</styleUrl>
+                <Point id="464">
+                    <coordinates>-118.962653,37.643873,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="470">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 22,729 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#471</styleUrl>
+                <Point id="469">
+                    <coordinates>-118.965783,37.645627,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="475">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 14,767 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#476</styleUrl>
+                <Point id="474">
+                    <coordinates>-118.965084,37.645194,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="480">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 22,717 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#481</styleUrl>
+                <Point id="479">
+                    <coordinates>-118.964473,37.644187,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="485">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 11,171 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#486</styleUrl>
+                <Point id="484">
+                    <coordinates>-118.967216,37.644275,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="490">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 11,443 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#491</styleUrl>
+                <Point id="489">
+                    <coordinates>-118.966788,37.643961,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="495">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 52,179 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#496</styleUrl>
+                <Point id="494">
+                    <coordinates>-118.967125,37.645801,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="500">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 14,107 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#501</styleUrl>
+                <Point id="499">
+                    <coordinates>-118.96694,37.646661,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="505">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 12,094 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#506</styleUrl>
+                <Point id="504">
+                    <coordinates>-118.964408,37.641472,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="510">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 13,896 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#511</styleUrl>
+                <Point id="509">
+                    <coordinates>-118.965376,37.641547,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="515">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 20,628 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#516</styleUrl>
+                <Point id="514">
+                    <coordinates>-118.964919,37.63663,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="520">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 13,287 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#521</styleUrl>
+                <Point id="519">
+                    <coordinates>-118.966069,37.638061,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="525">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 35,785 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#526</styleUrl>
+                <Point id="524">
+                    <coordinates>-118.971737,37.647509,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="530">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 61,479 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#531</styleUrl>
+                <Point id="529">
+                    <coordinates>-118.96742,37.639511,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="535">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 18,157 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#536</styleUrl>
+                <Point id="534">
+                    <coordinates>-118.972861,37.647605,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="540">
+                <name>No-license CA: no street address in source, near 1 S Mammoth Moun</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Mammoth Mountain Ski Area (Mono Co., CA)
+CA · 50,430 SF
+87 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#541</styleUrl>
+                <Point id="539">
+                    <coordinates>-118.984324,37.649514,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="545">
+                <name>No-license CA: no street address in source, near Lee Vining (Mono</name>
+                <description>No-license state (not researched)
+no street address in source, near Lee Vining (Mono Co., CA)
+CA · 14,471 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#546</styleUrl>
+                <Point id="544">
+                    <coordinates>-119.114899,37.952634,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="550">
+                <name>No-license CA: no street address in source, near Lee Vining (Mono</name>
+                <description>No-license state (not researched)
+no street address in source, near Lee Vining (Mono Co., CA)
+CA · 10,578 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#551</styleUrl>
+                <Point id="549">
+                    <coordinates>-119.11371,37.947317,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="555">
+                <name>No-license NV: no street address in source, near 1 E Mount Rose S</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 E Mount Rose Summit (Washoe Co., NV)
+NV · 11,698 SF
+108 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#556</styleUrl>
+                <Point id="554">
+                    <coordinates>-119.806221,39.328843,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="560">
+                <name>No-license NV: no street address in source, near 1 E Mount Rose S</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 E Mount Rose Summit (Washoe Co., NV)
+NV · 10,789 SF
+108 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#561</styleUrl>
+                <Point id="559">
+                    <coordinates>-119.807173,39.329184,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="565">
+                <name>No-license NV: no street address in source, near 1 E Mount Rose S</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 E Mount Rose Summit (Washoe Co., NV)
+NV · 10,898 SF
+108 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#566</styleUrl>
+                <Point id="564">
+                    <coordinates>-119.807415,39.329241,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="570">
+                <name>No-license NV: no street address in source, near 1 E Mount Rose S</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 E Mount Rose Summit (Washoe Co., NV)
+NV · 30,031 SF
+108 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#571</styleUrl>
+                <Point id="569">
+                    <coordinates>-119.808468,39.327171,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="575">
+                <name>No-license NV: no street address in source, near 1 E Mount Rose S</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 E Mount Rose Summit (Washoe Co., NV)
+NV · 12,896 SF
+108 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#576</styleUrl>
+                <Point id="574">
+                    <coordinates>-119.842355,39.373512,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="580">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 19,245 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#581</styleUrl>
+                <Point id="579">
+                    <coordinates>-119.829839,39.240716,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="585">
+                <name>No-license NV: no street address in source, near 1 E Mount Rose S</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 E Mount Rose Summit (Washoe Co., NV)
+NV · 25,284 SF
+108 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#586</styleUrl>
+                <Point id="584">
+                    <coordinates>-119.885421,39.328416,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="590">
+                <name>No-license NV: no street address in source, near 1 E Mount Rose S</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 E Mount Rose Summit (Washoe Co., NV)
+NV · 12,297 SF
+108 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#591</styleUrl>
+                <Point id="589">
+                    <coordinates>-119.923803,39.253775,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="595">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 21,570 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#596</styleUrl>
+                <Point id="594">
+                    <coordinates>-119.924691,39.238484,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="600">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 12,333 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#601</styleUrl>
+                <Point id="599">
+                    <coordinates>-119.929304,39.241092,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="605">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 22,827 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#606</styleUrl>
+                <Point id="604">
+                    <coordinates>-119.928155,39.237486,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="610">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 12,609 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#611</styleUrl>
+                <Point id="609">
+                    <coordinates>-119.927583,39.239939,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="615">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 20,501 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#616</styleUrl>
+                <Point id="614">
+                    <coordinates>-119.92778,39.237417,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="620">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 10,656 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#621</styleUrl>
+                <Point id="619">
+                    <coordinates>-119.932949,39.248726,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="625">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 10,808 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#626</styleUrl>
+                <Point id="624">
+                    <coordinates>-119.929466,39.241221,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="630">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 13,018 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#631</styleUrl>
+                <Point id="629">
+                    <coordinates>-119.929673,39.241335,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="635">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 11,940 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#636</styleUrl>
+                <Point id="634">
+                    <coordinates>-119.929252,39.240381,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="640">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 11,837 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#641</styleUrl>
+                <Point id="639">
+                    <coordinates>-119.92944,39.240565,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="645">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 17,852 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#646</styleUrl>
+                <Point id="644">
+                    <coordinates>-119.930607,39.241695,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="650">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 25,452 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#651</styleUrl>
+                <Point id="649">
+                    <coordinates>-119.939595,39.245705,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="655">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 15,742 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#656</styleUrl>
+                <Point id="654">
+                    <coordinates>-119.939894,39.246174,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="660">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 17,101 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#661</styleUrl>
+                <Point id="659">
+                    <coordinates>-119.943715,39.253606,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="665">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 10,198 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#666</styleUrl>
+                <Point id="664">
+                    <coordinates>-119.943976,39.245905,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="670">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 112,212 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#671</styleUrl>
+                <Point id="669">
+                    <coordinates>-119.943242,39.240293,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="675">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 11,322 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#676</styleUrl>
+                <Point id="674">
+                    <coordinates>-119.948471,39.248264,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="680">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 16,887 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#681</styleUrl>
+                <Point id="679">
+                    <coordinates>-119.944134,39.23785,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="685">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 72,124 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#686</styleUrl>
+                <Point id="684">
+                    <coordinates>-119.949813,39.250832,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="690">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 11,238 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#691</styleUrl>
+                <Point id="689">
+                    <coordinates>-119.950781,39.249074,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="695">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 20,719 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#696</styleUrl>
+                <Point id="694">
+                    <coordinates>-119.949126,39.247028,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="700">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 11,056 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#701</styleUrl>
+                <Point id="699">
+                    <coordinates>-119.950372,39.249997,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="705">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 10,517 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#706</styleUrl>
+                <Point id="704">
+                    <coordinates>-119.950052,39.249044,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="710">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 26,386 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#711</styleUrl>
+                <Point id="709">
+                    <coordinates>-119.951608,39.25088,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="715">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 14,773 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#716</styleUrl>
+                <Point id="714">
+                    <coordinates>-119.952197,39.249002,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="720">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 10,295 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#721</styleUrl>
+                <Point id="719">
+                    <coordinates>-119.954532,39.25024,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="725">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 20,053 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#726</styleUrl>
+                <Point id="724">
+                    <coordinates>-119.954428,39.251545,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="730">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 22,499 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#731</styleUrl>
+                <Point id="729">
+                    <coordinates>-119.954494,39.247205,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="735">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 11,946 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#736</styleUrl>
+                <Point id="734">
+                    <coordinates>-119.95664,39.247838,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="740">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 10,735 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#741</styleUrl>
+                <Point id="739">
+                    <coordinates>-119.963259,39.247339,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="745">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 26,380 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#746</styleUrl>
+                <Point id="744">
+                    <coordinates>-119.963217,39.24798,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="750">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 10,723 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#751</styleUrl>
+                <Point id="749">
+                    <coordinates>-119.962384,39.247884,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="755">
+                <name>No-license NV: no street address in source, near 2 E Diamond Peak</name>
+                <description>No-license state (not researched)
+no street address in source, near 2 E Diamond Peak Ski Base (Washoe Co., NV)
+NV · 10,002 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (narrow exemptions in NRS 624.031) (general info, not legal advice)</description>
+                <styleUrl>#756</styleUrl>
+                <Point id="754">
+                    <coordinates>-119.962733,39.247227,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="759">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="760">
+            <Style id="763">
+                <IconStyle id="764">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="765">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Social Media — 1 (1 with phone/email)</name>
+            <Placemark id="762">
+                <name>Marietta Public Schools (Marietta ISD) - district buildings (Marietta, OK)</name>
+                <description>Social Media | has contact: Yes
+NEW this report
+storm damage |  | 2026-12-11 (Marietta Monitor online, "Dec 11, 2026"; exact posting time unconfirmed - not in history and not found in the 12/11 7 AM run)
+Saturday (12/5-12/6) storms damaged several HVAC units, roofs and awnings across Marietta Public Schools buildings; maintenance staff and roofers on site for scheduled repairs found damaged/displaced rooftop AC units. School board approved emergency action so the superintendent can work with the insurance adjuster on restoration. (Roofing workers already on site for scheduled repairs - competition likely.)
+Contact: Brandi Naylor, Superintendent (district office)
+Phone: (580) 276-9444
+Email: contactus@mariettaisd.org
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (general info, not legal advice)
+Website: https://www.mariettaisd.org/page/contact-us/
+Confidence: Medium (district office line/email; superintendent named in article)
+Source: https://www.mariettamonitor.com/news/storm-damages-ac-units-roofs/article_50ef3bdc-a2f7-4ae7-9f14-a9b63078ca51.html
+~510 mi from Omaha</description>
+                <styleUrl>#763</styleUrl>
+                <Point id="761">
+                    <coordinates>-97.1167,33.9373,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
