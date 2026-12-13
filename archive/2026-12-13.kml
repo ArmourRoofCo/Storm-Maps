@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Dec 13</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="23">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="20">
+                <name>No contact</name>
+            </Folder>
+            <Placemark id="25">
+                <name>83 mph 8 SE East Glacier Park MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 83 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="24">
+                    <coordinates>-113.11,48.36,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="27">
+                <name>75 mph 9 SE East Glacier Park MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 75 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="26">
+                    <coordinates>-113.06,48.38,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="29">
+                <name>72 mph Pine Springs TX - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 72 mph non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures); TX: no state license / licensed (can solicit) - LATE-FILED LSR</description>
+                <Point id="28">
+                    <coordinates>-104.81,31.89,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="21">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="22">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="30">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="31">
+            <name>No-license states (not researched) — 0</name>
+        </Folder>
+        <Folder id="32">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="33">
+            <name>Social Media — 0 (0 with phone/email)</name>
+        </Folder>
+    </Document>
+</kml>
