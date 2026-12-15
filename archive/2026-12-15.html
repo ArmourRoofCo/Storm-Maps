@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <base href="../"><!-- SM-ARCHIVE-BASE: lets callstatus.js and called.json resolve from the site root -->
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ceac39e1185668a6fe5b3873e7422a8c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    
+                    <style>
+                        .foliumpopup {
+                            margin: auto;
+                        }
+                       .foliumpopup table{
+                            margin: auto;
+                        }
+                        .foliumpopup tr{
+                            text-align: left;
+                        }
+                        .foliumpopup th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.css"/>
+</head>
+<body>
+    
+    <div style="position:fixed;bottom:30px;left:30px;z-index:9999;background:white;padding:8px;border:1px solid #888;font-size:13px;max-width:330px"><b>Storm leads Dec 15 (68 mph)</b><br><span style="color:#00b300">&#9679;</span> Building – has contact (phone and/or email)<br><span style="color:#ff8c00">&#9679;</span> Building – no phone or email found<br><span style="color:red">&#9679;</span> 2in+ hail ground report · <span style="color:red">&#9711;</span> 5-mile lead radius (report-based)<br><span style="color:#6a1b9a">&#9679;</span> 68+ mph wind gust report<br><span style="color:#1565c0">&#9679;</span> rain report/gauge over 2in · <span style="color:#1565c0">&#9711;</span> 2-mile lead radius · dashed blue = MRMS QPE 2in+ radar estimate (unconfirmed)<br><span style="display:inline-block;width:14px;height:9px;background:rgba(128,0,128,.15);border:1.5px dashed purple"></span> 2in+ radar hail swath (MRMS MESH) – Radar estimate (unconfirmed)<br><b>Report basis</b> <small>(confirmed always rank first)</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#555;border:2px solid #555"></span> Solid = confirmed ground report (measured, or spotter/public)<br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:rgba(85,85,85,.3);border:2px dashed #555"></span> <span style="display:inline-block;width:14px;height:9px;background:rgba(128,0,128,.15);border:1.5px dashed purple"></span> Light / dashed = Radar estimate (unconfirmed)<br><b>Can solicit?</b> <small>(state license — general info, not legal advice)</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#00b300;border:3px solid #c62828"></span> <span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#ff8c00;border:3px solid #c62828"></span> Red ring = do not solicit (state license required / pending)<br><small>Fill color still means contact: <span style="color:#00b300">green</span> = has phone/email · <span style="color:#ff8c00">orange</span> = none. Use the “Can solicit only” layer to hide No pins.</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#bdbdbd;border:2px solid #9e9e9e"></span> No-license states (not researched) — counts only, layer off by default<br><span style="color:#d4a017;font-size:15px;text-shadow:0 0 1px #000">&#9733;</span> Our Assets (HailTrace prior lead/customer/bid) <small>– dashed ring = low-precision location</small><br><span style="display:inline-block;width:11px;height:11px;background:#1a3d8f;border:2px solid #00b300;border-radius:2px"></span> <span style="display:inline-block;width:11px;height:11px;background:#1a3d8f;border:2px solid #ff8c00;border-radius:2px"></span> Bid Requests (square “B”)<br><span style="display:inline-block;width:11px;height:11px;background:#7b2cbf;border:2px solid #00b300;border-radius:50%"></span> <span style="display:inline-block;width:11px;height:11px;background:#7b2cbf;border:2px solid #ff8c00;border-radius:50%"></span> Social Media (round “S”)<br><small>Ring/pin color: <span style="color:#00b300">green</span> = has phone and/or email · <span style="color:#ff8c00">orange</span> = no phone or email</small><br><b>Assets hit:</b> 0 (HailTrace)<br><b>This report:</b> 0 solicitable storm buildings; 5 no-license (layer off by default); hail 0 reports 2in+ + 5 MESH swaths; wind 4 gust sites (thunderstorm 0 / non-thunderstorm 4); rain 0 over 2in within 180 miles<br>Rain check: within 180 miles of Omaha<br><i>Contacts only: untick the 'no contact' layers. Solicit only: enable 'Can solicit only'. Grey layer: no-license states not researched.</i></div>
+    <script src="callstatus.js"></script>
+    
+            <div class="folium-map" id="map_ceac39e1185668a6fe5b3873e7422a8c" ></div>
+        
+<!-- SM-DATEPICKER:BEGIN -->
+<div id="sm-datepick" style="position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:10000;background:#fff;border:1px solid #888;border-radius:4px;padding:4px 8px;font:13px sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.3);max-width:92vw">
+ <label for="sm-date-sel"><b>Report date:</b></label>
+ <select id="sm-date-sel" style="font:13px sans-serif;max-width:60vw"></select>
+ <span id="sm-date-note" style="color:#b3261e;margin-left:4px"></span>
+</div>
+<script>
+(function(){
+  var C={"date": "2026-12-15", "key": "2026-12-15", "label": "Tue 12/15/2026", "live": "https://armourroofco.github.io/Storm-Maps/"};
+  var sel=document.getElementById('sm-date-sel'), note=document.getElementById('sm-date-note');
+  function opt(v,t,s){var o=document.createElement('option');o.value=v;o.textContent=t;if(s)o.selected=true;sel.appendChild(o);}
+  function only(){sel.innerHTML='';opt('',C.label,true);sel.disabled=true;note.innerHTML=' <a href="'+C.live+'" target="_blank">open live map for other dates</a>';}
+  function build(j,base){
+    var L=j.dates||[];if(!L.length){only();return;}
+    sel.innerHTML='';sel.disabled=false;note.innerHTML='';var have=false;
+    L.forEach(function(e){var t=e.label+(e.key===j.latest?' \u2014 latest':'')+(e.summary?' \u00b7 '+e.summary:'');
+      var s=e.key===C.key;have=have||s;opt(e.key,t,s);});
+    if(!have)opt(C.key,C.label+' (this file)',true);
+    sel.onchange=function(){var k=sel.value;var e=L.filter(function(x){return x.key===k;})[0];if(!e)return;
+      window.location.href=(k===j.latest)?(base||'./'):(base+e.file);};
+    if(C.key!==j.latest){note.innerHTML=' archived report \u00b7 <a href="'+(base||'./')+'">back to latest</a>';}
+    // ?date=YYYY-MM-DD on the live root jumps to that archived day
+    var q=(location.search.match(/[?&]date=([0-9A-Za-z-]+)/)||[])[1];
+    if(q&&q!==C.key){var e=L.filter(function(x){return x.key===q;})[0];if(e&&q!==j.latest)location.replace(base+e.file);}
+  }
+  function get(u){return fetch(u+(u.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json();});}
+  var onLive=/^https?:$/.test(location.protocol);
+  only();
+  (onLive?get('archive/index.json').then(function(j){build(j,'');}):Promise.reject())
+   .catch(function(){return get(C.live+'archive/index.json').then(function(j){build(j,C.live);});})
+   .catch(function(){only();});
+})();
+</script>
+<!-- SM-DATEPICKER:END -->
+<!-- SM-COLLAPSE:BEGIN -->
+<style id="sm-collapse-css">
+.sm-fold-btn{display:block;width:100%;box-sizing:border-box;margin:0;font:bold 13px/1.2 sans-serif;color:#fff;background:#1a3d8f;border:0;border-radius:3px;padding:7px 10px;min-height:32px;cursor:pointer;text-align:left;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.sm-fold-btn:focus-visible{outline:2px solid #ff8c00;outline-offset:1px}
+.leaflet-control-layers.sm-fold-host{padding:4px}
+.leaflet-control-layers.sm-fold-host .sm-fold-btn{margin-bottom:4px}
+.leaflet-control-layers.sm-folded>:not(.sm-fold-btn){display:none!important}
+.leaflet-control-layers.sm-folded .sm-fold-btn{margin-bottom:0}
+.sm-legend-host .sm-fold-btn{margin:-4px -4px 6px -4px;width:calc(100% + 8px)}
+.sm-legend-host.sm-folded{padding:4px!important;max-width:none!important;width:auto!important}
+.sm-legend-host.sm-folded .sm-fold-btn{margin:0;width:auto}
+.sm-legend-host.sm-folded>.sm-fold-body{display:none!important}
+@media (max-width:767px){
+ .leaflet-control-layers.sm-fold-host .leaflet-control-layers-list{max-height:55vh;overflow-y:auto}
+ .sm-legend-host{left:10px!important;bottom:20px!important;max-width:calc(100vw - 20px)!important;box-sizing:border-box}
+ .sm-legend-host>.sm-fold-body{max-height:45vh;overflow-y:auto}
+}
+</style>
+<script>
+(function(){
+  var NARROW=768, K_F='sm.filters.open', K_L='sm.legend.open';
+  function get(k){try{var v=localStorage.getItem(k);return v===null?null:v==='1';}catch(e){return null;}}
+  function put(k,v){try{localStorage.setItem(k,v?'1':'0');}catch(e){}}
+  function dflt(k){var v=get(k);return v===null?window.innerWidth>=NARROW:v;}
+  function makeBtn(name,key,hosts){
+    var b=document.createElement('button');b.type='button';b.className='sm-fold-btn';
+    function set(open,save){
+      hosts.forEach(function(h){h.classList.toggle('sm-folded',!open);});
+      b.textContent=name+(open?' \u25BE':' \u25B8');b.setAttribute('aria-expanded',open?'true':'false');
+      b.title=(open?'Hide ':'Show ')+name.toLowerCase();
+      if(save)put(key,open);
+      clearPicker();
+    }
+    b.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();
+      set(hosts[0].classList.contains('sm-folded'),true);});
+    b._smSet=set;return b;
+  }
+  function stopMap(el){if(window.L&&L.DomEvent){L.DomEvent.disableClickPropagation(el);L.DomEvent.disableScrollPropagation(el);}}
+  function setupFilters(){
+    var cs=[].slice.call(document.querySelectorAll('.leaflet-control-layers')).filter(function(c){return !c.classList.contains('sm-fold-host');});
+    if(!cs.length)return false;
+    cs.forEach(function(c,i){
+      c.classList.add('sm-fold-host');
+      var b=makeBtn(cs.length>1?'Filters '+(i+1):'Filters',K_F,[c]);
+      b.id=i?'sm-filters-btn-'+(i+1):'sm-filters-btn';
+      c.insertBefore(b,c.firstChild);b._smSet(dflt(K_F),false);
+    });
+    return true;
+  }
+  function setupLegends(){
+    var ds=[].slice.call(document.querySelectorAll('div[style]')).filter(function(d){
+      var s=(d.getAttribute('style')||'').replace(/\s+/g,'').toLowerCase();
+      return s.indexOf('position:fixed')>=0 && !d.closest('#sm-datepick') && d.id!=='sm-datepick' &&
+             !d.classList.contains('sm-legend-host') && !d.closest('.leaflet-container') && d.title!=='Gray markers have been called';
+    });
+    ds.forEach(function(d,i){
+      d.classList.add('sm-legend-host');
+      var body=document.createElement('div');body.className='sm-fold-body';
+      while(d.firstChild)body.appendChild(d.firstChild);
+      var b=makeBtn(ds.length>1?'Legend '+(i+1):'Legend',K_L,[d]);
+      b.id=i?'sm-legend-btn-'+(i+1):'sm-legend-btn';
+      d.appendChild(b);d.appendChild(body);stopMap(d);b._smSet(dflt(K_L),false);
+    });
+    return ds.length>0;
+  }
+  // keep the top map controls (Filters, zoom, search) clear of the centred date picker when they would overlap
+  function clearPicker(){
+    var p=document.getElementById('sm-datepick'),tops=document.querySelectorAll('.leaflet-top');
+    for(var i=0;i<tops.length;i++)tops[i].style.top='';
+    if(!p)return;var r=p.getBoundingClientRect();if(!r.height)return;
+    var narrow=window.innerWidth<NARROW,hits=[];
+    for(i=0;i<tops.length;i++){var hit=false;
+      [].slice.call(tops[i].children).forEach(function(c){var q=c.getBoundingClientRect();
+        if(q.width&&q.left<r.right&&q.right>r.left&&q.top<r.bottom)hit=true;});
+      hits.push(hit);}
+    var any=hits.some(function(h){return h;});
+    // on phones shift both top corners together so the right column never lands on the left search box
+    for(i=0;i<tops.length;i++)if(hits[i]||(narrow&&any))tops[i].style.top=Math.ceil(r.bottom+4-tops[i].getBoundingClientRect().top)+'px';
+  }
+  var tries=0,fOK=false,lDone=false;
+  function run(){
+    if(!lDone){lDone=true;setupLegends();}  // static legend HTML only (one pass; never the called-counter)
+    if(!fOK)fOK=setupFilters();
+    clearPicker();
+    if(!fOK&&++tries<40)setTimeout(run,250);
+  }
+  window.addEventListener('resize',clearPicker);
+  if(window.MutationObserver){var p=document.getElementById('sm-datepick');if(p)new MutationObserver(clearPicker).observe(p,{childList:true,subtree:true,characterData:true});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>
+<!-- SM-COLLAPSE:END -->
+</body>
+<script>
+    
+    
+            var map_ceac39e1185668a6fe5b3873e7422a8c = L.map(
+                "map_ceac39e1185668a6fe5b3873e7422a8c",
+                {
+                    center: [41.2565, -95.9345],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_57c2f768810bc7a48110d3847ac95c91 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri World Imagery",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_57c2f768810bc7a48110d3847ac95c91.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var tile_layer_b047d333de1a60fcf462b90e1fc15f65 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b047d333de1a60fcf462b90e1fc15f65.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var feature_group_1fa86794bbb06b4676d2560adcdc3554 = L.featureGroup(
+                {
+}
+            );
+        
+    
+        function geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "purple", "dashArray": "6,4", "fillColor": "purple", "fillOpacity": 0.15, "opacity": 0.7, "weight": 1.5};
+            }
+        }
+
+        function geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a = L.geoJson(null, {
+                onEachFeature: geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a_onEachFeature,
+            
+                style: geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a_styler,
+            ...{
+}
+        });
+
+        function geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a_add (data) {
+            geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a
+                .addData(data);
+        }
+            geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a_add({"features": [{"geometry": {"coordinates": [[[-77.33000150481723, 42.220100000002546], [-77.3299917031032, 42.22009951847521], [-77.32998199578503, 42.22009807853058], [-77.32997247634951, 42.22009569403612], [-77.329963236474, 42.220092387955795], [-77.32995436514355, 42.220088192128976], [-77.32994594779393, 42.22008314696377], [-77.32993806548882, 42.22007730104788], [-77.32993079413912, 42.22007071068066], [-77.3299242037719, 42.22006343933096], [-77.329918357856, 42.220055557025844], [-77.32991331269079, 42.220047139676225], [-77.32990911686399, 42.22003826834578], [-77.32990581078366, 42.220029028470265], [-77.32990342628919, 42.22001950903474], [-77.32990198634457, 42.22000980171658], [-77.32990150481723, 42.22000000000254], [-77.32990150481723, 42.21000000000254], [-77.32990198634457, 42.2099901982885], [-77.32990342628919, 42.20998049097034], [-77.32990581078366, 42.209970971534815], [-77.32990911686399, 42.2099617316593], [-77.32991331269079, 42.209952860328855], [-77.329918357856, 42.209944442979236], [-77.3299242037719, 42.20993656067412], [-77.32993079413912, 42.20992928932442], [-77.32993806548882, 42.2099226989572], [-77.32994594779393, 42.20991685304131], [-77.32995436514355, 42.209911807876104], [-77.329963236474, 42.209907612049285], [-77.32997247634951, 42.20990430596896], [-77.32998199578503, 42.2099019214745], [-77.3299917031032, 42.20990048152987], [-77.33000150481723, 42.209900000002534], [-77.35000150453146, 42.209900000002534], [-77.35001130624549, 42.20990048152987], [-77.35002101356366, 42.2099019214745], [-77.35003053299918, 42.20990430596896], [-77.3500397728747, 42.209907612049285], [-77.35004864420515, 42.209911807876104], [-77.35005706155476, 42.20991685304131], [-77.35006494385988, 42.2099226989572], [-77.35007221520958, 42.20992928932442], [-77.3500788055768, 42.20993656067412], [-77.3500846514927, 42.209944442979236], [-77.3500896966579, 42.209952860328855], [-77.35009389248471, 42.2099617316593], [-77.35009719856504, 42.209970971534815], [-77.3500995830595, 42.20998049097034], [-77.35010102300413, 42.2099901982885], [-77.35010150453147, 42.21000000000254], [-77.35010150453147, 42.22000000000254], [-77.35010102300413, 42.22000980171658], [-77.3500995830595, 42.22001950903474], [-77.35009719856504, 42.220029028470265], [-77.35009389248471, 42.22003826834578], [-77.3500896966579, 42.220047139676225], [-77.3500846514927, 42.220055557025844], [-77.3500788055768, 42.22006343933096], [-77.35007221520958, 42.22007071068066], [-77.35006494385988, 42.22007730104788], [-77.35005706155476, 42.22008314696377], [-77.35004864420515, 42.220088192128976], [-77.3500397728747, 42.220092387955795], [-77.35003053299918, 42.22009569403612], [-77.35002101356366, 42.22009807853058], [-77.35001130624549, 42.22009951847521], [-77.35000150453146, 42.220100000002546], [-77.33000150481723, 42.220100000002546]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a.bindTooltip(
+                `<div>
+                     Radar estimate (unconfirmed): MESH 2.32in – Radar estimate (unconfirmed) – 0 bldgs inside. NY (Steuben C
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_cf6b269153f2523211e38426be9945de = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_8ca31eb0a7395d150272ba3f409b8477 = $(`<div id="html_8ca31eb0a7395d150272ba3f409b8477" style="width: 100.0%; height: 100.0%;"><b>Radar estimate (unconfirmed)</b><br>MRMS MESH max 2.32&quot; &ndash; radar-only, no 2&quot; ground report<br>Basis: Radar estimate (MESH) (rank 3 &ndash; sorts below confirmed reports)<br>Radar estimate (unconfirmed) – 0 bldgs inside. NY (Steuben Co.): radar-only MESH swath (2 cell(s) &gt;=2&quot;, max 2.32&quot;, hour ending 05Z 12/15); no hail ground report anywhere in the window; 0 C/I buildings &gt;=10k SF inside, 0 within ~1.4 mi of the edge (none - not added as leads; radar-only)</div>`)[0];
+                popup_cf6b269153f2523211e38426be9945de.setContent(html_8ca31eb0a7395d150272ba3f409b8477);
+            
+        
+
+        geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a.bindPopup(popup_cf6b269153f2523211e38426be9945de)
+        ;
+
+        
+    
+    
+            geo_json_6e89e32d9f95b2fdf3e6a74ef7323c8a.addTo(feature_group_1fa86794bbb06b4676d2560adcdc3554);
+        
+    
+        function geo_json_dd351d5ffa3e3876856f92321a287991_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "purple", "dashArray": "6,4", "fillColor": "purple", "fillOpacity": 0.15, "opacity": 0.7, "weight": 1.5};
+            }
+        }
+
+        function geo_json_dd351d5ffa3e3876856f92321a287991_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_dd351d5ffa3e3876856f92321a287991 = L.geoJson(null, {
+                onEachFeature: geo_json_dd351d5ffa3e3876856f92321a287991_onEachFeature,
+            
+                style: geo_json_dd351d5ffa3e3876856f92321a287991_styler,
+            ...{
+}
+        });
+
+        function geo_json_dd351d5ffa3e3876856f92321a287991_add (data) {
+            geo_json_dd351d5ffa3e3876856f92321a287991
+                .addData(data);
+        }
+            geo_json_dd351d5ffa3e3876856f92321a287991_add({"features": [{"geometry": {"coordinates": [[[-101.65990080956081, 36.52000000000367], [-101.65990129108815, 36.519990198289634], [-101.65990273103277, 36.51998049097147], [-101.65990511552724, 36.51997097153595], [-101.65990842160757, 36.51996173166043], [-101.65991261743437, 36.51995286032999], [-101.65991766259958, 36.51994444298037], [-101.65992350851548, 36.519936560675255], [-101.6599300988827, 36.51992928932555], [-101.6599373702324, 36.51992269895833], [-101.65994525253751, 36.51991685304244], [-101.65995366988713, 36.519911807877236], [-101.65996254121758, 36.51990761205042], [-101.65997178109309, 36.519904305970094], [-101.65998130052861, 36.51990192147563], [-101.65999100784678, 36.519900481531], [-101.66000080956081, 36.519900000003666], [-101.6700008095608, 36.519900000003666], [-101.67001061127483, 36.519900481531], [-101.670020318593, 36.51990192147563], [-101.67002983802853, 36.519904305970094], [-101.67003907790404, 36.51990761205042], [-101.67004794923449, 36.519911807877236], [-101.6700563665841, 36.51991685304244], [-101.67006424888922, 36.51992269895833], [-101.67007152023892, 36.51992928932555], [-101.67007811060614, 36.519936560675255], [-101.67008395652203, 36.51994444298037], [-101.67008900168724, 36.51995286032999], [-101.67009319751405, 36.51996173166043], [-101.67009650359438, 36.51997097153595], [-101.67009888808884, 36.51998049097147], [-101.67010032803347, 36.519990198289634], [-101.67010080956081, 36.52000000000367], [-101.67010080956081, 36.529900000003664], [-101.68000080927504, 36.529900000003664], [-101.68001061098907, 36.529900481531], [-101.68002031830724, 36.52990192147563], [-101.68002983774277, 36.52990430597009], [-101.68003907761828, 36.529907612050415], [-101.68004794894873, 36.529911807877234], [-101.68005636629834, 36.52991685304244], [-101.68006424860346, 36.52992269895833], [-101.68007151995316, 36.52992928932555], [-101.68007811032038, 36.52993656067525], [-101.68008395623627, 36.529944442980366], [-101.68008900140148, 36.529952860329985], [-101.68009319722829, 36.52996173166043], [-101.68009650330862, 36.529970971535946], [-101.68009888780308, 36.52998049097147], [-101.68010032774771, 36.52999019828963], [-101.68010080927505, 36.53000000000367], [-101.68010080927505, 36.53990000000366], [-101.69000080898928, 36.53990000000366], [-101.69001061070331, 36.539900481531], [-101.69002031802148, 36.539901921475625], [-101.690029837457, 36.53990430597009], [-101.69003907733251, 36.53990761205041], [-101.69004794866296, 36.53991180787723], [-101.69005636601258, 36.539916853042435], [-101.6900642483177, 36.53992269895833], [-101.6900715196674, 36.53992928932555], [-101.69007811003462, 36.53993656067525], [-101.69008395595051, 36.539944442980364], [-101.69008900111572, 36.53995286032998], [-101.69009319694253, 36.539961731660426], [-101.69009650302286, 36.53997097153594], [-101.69009888751732, 36.539980490971466], [-101.69010032746195, 36.53999019828963], [-101.69010080898929, 36.540000000003666], [-101.69010080898929, 36.55000000000367], [-101.69010032746195, 36.55000980171771], [-101.69009888751732, 36.55001950903587], [-101.69009650302286, 36.55002902847139], [-101.69009319694253, 36.55003826834691], [-101.69008900111572, 36.55004713967735], [-101.69008395595051, 36.55005555702697], [-101.69007811003462, 36.550063439332085], [-101.6900715196674, 36.55007071068179], [-101.6900642483177, 36.55007730104901], [-101.69005636601258, 36.5500831469649], [-101.69004794866296, 36.550088192130104], [-101.69003907733251, 36.55009238795692], [-101.690029837457, 36.550095694037246], [-101.69002031802148, 36.55009807853171], [-101.69001061070331, 36.55009951847634], [-101.69000080898928, 36.550100000003674], [-101.68000080898929, 36.550100000003674], [-101.67999100727526, 36.55009951847634], [-101.67998129995709, 36.55009807853171], [-101.67997178052157, 36.550095694037246], [-101.67996254064606, 36.55009238795692], [-101.67995366931561, 36.550088192130104], [-101.67994525196599, 36.5500831469649], [-101.67993736966088, 36.55007730104901], [-101.67993009831117, 36.55007071068179], [-101.67992350794395, 36.550063439332085], [-101.67991766202806, 36.55005555702697], [-101.67991261686285, 36.55004713967735], [-101.67990842103605, 36.55003826834691], [-101.67990511495572, 36.55002902847139], [-101.67990273046125, 36.55001950903587], [-101.67990129051663, 36.55000980171771], [-101.67990080898929, 36.55000000000367], [-101.67990080898929, 36.540100000003676], [-101.66000080956081, 36.540100000003676], [-101.65999100784678, 36.54009951847634], [-101.65998130052861, 36.54009807853171], [-101.65997178109309, 36.54009569403725], [-101.65996254121758, 36.540092387956925], [-101.65995366988713, 36.540088192130106], [-101.65994525253751, 36.5400831469649], [-101.6599373702324, 36.54007730104901], [-101.6599300988827, 36.54007071068179], [-101.65992350851548, 36.54006343933209], [-101.65991766259958, 36.540055557026974], [-101.65991261743437, 36.540047139677355], [-101.65990842160757, 36.54003826834691], [-101.65990511552724, 36.540029028471395], [-101.65990273103277, 36.54001950903587], [-101.65990129108815, 36.54000980171771], [-101.65990080956081, 36.54000000000367], [-101.65990080956081, 36.52000000000367]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_dd351d5ffa3e3876856f92321a287991.bindTooltip(
+                `<div>
+                     Radar estimate (unconfirmed): MESH 3.36in – Radar estimate (unconfirmed) – 0 bldgs inside. OK (Texas Co.
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_333f1892c570adc69054a181bbb6edc6 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_44de5ea349511048b23907fcab56c813 = $(`<div id="html_44de5ea349511048b23907fcab56c813" style="width: 100.0%; height: 100.0%;"><b>Radar estimate (unconfirmed)</b><br>MRMS MESH max 3.36&quot; &ndash; radar-only, no 2&quot; ground report<br>Basis: Radar estimate (MESH) (rank 3 &ndash; sorts below confirmed reports)<br>Radar estimate (unconfirmed) – 0 bldgs inside. OK (Texas Co.): radar-only MESH swath (4 cell(s) &gt;=2&quot;, max 3.36&quot;, hour ending 05Z 12/15); no hail ground report anywhere in the window; 0 C/I buildings &gt;=10k SF inside, 0 within ~1.4 mi of the edge (none - not added as leads; radar-only)</div>`)[0];
+                popup_333f1892c570adc69054a181bbb6edc6.setContent(html_44de5ea349511048b23907fcab56c813);
+            
+        
+
+        geo_json_dd351d5ffa3e3876856f92321a287991.bindPopup(popup_333f1892c570adc69054a181bbb6edc6)
+        ;
+
+        
+    
+    
+            geo_json_dd351d5ffa3e3876856f92321a287991.addTo(feature_group_1fa86794bbb06b4676d2560adcdc3554);
+        
+    
+        function geo_json_67f768fdeadbe39270710253ca5b888b_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "purple", "dashArray": "6,4", "fillColor": "purple", "fillOpacity": 0.15, "opacity": 0.7, "weight": 1.5};
+            }
+        }
+
+        function geo_json_67f768fdeadbe39270710253ca5b888b_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_67f768fdeadbe39270710253ca5b888b = L.geoJson(null, {
+                onEachFeature: geo_json_67f768fdeadbe39270710253ca5b888b_onEachFeature,
+            
+                style: geo_json_67f768fdeadbe39270710253ca5b888b_styler,
+            ...{
+}
+        });
+
+        function geo_json_67f768fdeadbe39270710253ca5b888b_add (data) {
+            geo_json_67f768fdeadbe39270710253ca5b888b
+                .addData(data);
+        }
+            geo_json_67f768fdeadbe39270710253ca5b888b_add({"features": [{"geometry": {"coordinates": [[[-98.55000089843247, 33.49010000000428], [-98.54999109671844, 33.490099518476946], [-98.54998138940027, 33.49009807853232], [-98.54997186996475, 33.490095694037855], [-98.54996263008924, 33.49009238795753], [-98.54995375875879, 33.49008819213071], [-98.54994534140917, 33.49008314696551], [-98.54993745910406, 33.49007730104962], [-98.54993018775436, 33.490070710682396], [-98.54992359738714, 33.490063439332694], [-98.54991775147124, 33.49005555702758], [-98.54991270630603, 33.49004713967796], [-98.54990851047923, 33.49003826834752], [-98.5499052043989, 33.490029028472], [-98.54990281990443, 33.49001950903648], [-98.5499013799598, 33.490009801718315], [-98.54990089843247, 33.49000000000428], [-98.54990089843247, 33.480000000004274], [-98.5499013799598, 33.47999019829024], [-98.54990281990443, 33.479980490972075], [-98.5499052043989, 33.47997097153655], [-98.54990851047923, 33.479961731661035], [-98.54991270630603, 33.47995286033059], [-98.54991775147124, 33.47994444298097], [-98.54992359738714, 33.47993656067586], [-98.54993018775436, 33.47992928932616], [-98.54993745910406, 33.47992269895894], [-98.54994534140917, 33.47991685304304], [-98.54995375875879, 33.47991180787784], [-98.54996263008924, 33.47990761205102], [-98.54997186996475, 33.4799043059707], [-98.54998138940027, 33.479901921476234], [-98.54999109671844, 33.47990048153161], [-98.55000089843247, 33.47990000000427], [-98.56000089843246, 33.47990000000427], [-98.56001070014649, 33.47990048153161], [-98.56002040746466, 33.479901921476234], [-98.56002992690019, 33.4799043059707], [-98.5600391667757, 33.47990761205102], [-98.56004803810615, 33.47991180787784], [-98.56005645545576, 33.47991685304304], [-98.56006433776088, 33.47992269895894], [-98.56007160911058, 33.47992928932616], [-98.5600781994778, 33.47993656067586], [-98.5600840453937, 33.47994444298097], [-98.5600890905589, 33.47995286033059], [-98.56009328638571, 33.479961731661035], [-98.56009659246604, 33.47997097153655], [-98.5600989769605, 33.479980490972075], [-98.56010041690513, 33.47999019829024], [-98.56010089843247, 33.480000000004274], [-98.56010089843247, 33.48990000000427], [-98.5700008981467, 33.48990000000427], [-98.57001069986073, 33.489900481531606], [-98.5700204071789, 33.48990192147623], [-98.57002992661442, 33.4899043059707], [-98.57003916648993, 33.48990761205102], [-98.57004803782038, 33.48991180787784], [-98.57005645517, 33.48991685304304], [-98.57006433747512, 33.489922698958935], [-98.57007160882482, 33.489929289326156], [-98.57007819919204, 33.48993656067586], [-98.57008404510793, 33.48994444298097], [-98.57008909027314, 33.48995286033059], [-98.57009328609995, 33.48996173166103], [-98.57009659218028, 33.48997097153655], [-98.57009897667474, 33.48998049097207], [-98.57010041661937, 33.489990198290236], [-98.5701008981467, 33.49000000000427], [-98.5701008981467, 33.50000000000428], [-98.57010041661937, 33.50000980171831], [-98.57009897667474, 33.50001950903648], [-98.57009659218028, 33.500029028472], [-98.57009328609995, 33.50003826834752], [-98.57008909027314, 33.50004713967796], [-98.57008404510793, 33.50005555702758], [-98.57007819919204, 33.50006343933269], [-98.57007160882482, 33.500070710682394], [-98.57006433747512, 33.500077301049615], [-98.57005645517, 33.50008314696551], [-98.57004803782038, 33.50008819213071], [-98.57003916648993, 33.50009238795753], [-98.57002992661442, 33.50009569403785], [-98.5700204071789, 33.50009807853232], [-98.57001069986073, 33.500099518476944], [-98.5700008981467, 33.50010000000428], [-98.56000089814671, 33.50010000000428], [-98.55999109643268, 33.500099518476944], [-98.55998138911451, 33.50009807853232], [-98.55997186967899, 33.50009569403785], [-98.55996262980348, 33.50009238795753], [-98.55995375847303, 33.50008819213071], [-98.55994534112341, 33.50008314696551], [-98.5599374588183, 33.500077301049615], [-98.5599301874686, 33.500070710682394], [-98.55992359710137, 33.50006343933269], [-98.55991775118548, 33.50005555702758], [-98.55991270602027, 33.50004713967796], [-98.55990851019347, 33.50003826834752], [-98.55990520411314, 33.500029028472], [-98.55990281961867, 33.50001950903648], [-98.55990137967405, 33.50000980171831], [-98.55990089814671, 33.50000000000428], [-98.55990089814671, 33.49010000000428], [-98.55000089843247, 33.49010000000428]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_67f768fdeadbe39270710253ca5b888b.bindTooltip(
+                `<div>
+                     Radar estimate (unconfirmed): MESH 2.54in – Radar estimate (unconfirmed) – 0 bldgs inside. TX (Archer Co
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_a1f340c56cae7a0e4d9f11e1a2b10ca7 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_a588838b85d82db9b0754544b4efc105 = $(`<div id="html_a588838b85d82db9b0754544b4efc105" style="width: 100.0%; height: 100.0%;"><b>Radar estimate (unconfirmed)</b><br>MRMS MESH max 2.54&quot; &ndash; radar-only, no 2&quot; ground report<br>Basis: Radar estimate (MESH) (rank 3 &ndash; sorts below confirmed reports)<br>Radar estimate (unconfirmed) – 0 bldgs inside. TX (Archer Co.): radar-only MESH swath (2 cell(s) &gt;=2&quot;, max 2.54&quot;, hour ending 05Z 12/15); no hail ground report anywhere in the window; 0 C/I buildings &gt;=10k SF inside, 0 within ~1.4 mi of the edge (none - not added as leads; radar-only)</div>`)[0];
+                popup_a1f340c56cae7a0e4d9f11e1a2b10ca7.setContent(html_a588838b85d82db9b0754544b4efc105);
+            
+        
+
+        geo_json_67f768fdeadbe39270710253ca5b888b.bindPopup(popup_a1f340c56cae7a0e4d9f11e1a2b10ca7)
+        ;
+
+        
+    
+    
+            geo_json_67f768fdeadbe39270710253ca5b888b.addTo(feature_group_1fa86794bbb06b4676d2560adcdc3554);
+        
+    
+        function geo_json_5a6ff172a6e68268e3d411285f9a406c_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "purple", "dashArray": "6,4", "fillColor": "purple", "fillOpacity": 0.15, "opacity": 0.7, "weight": 1.5};
+            }
+        }
+
+        function geo_json_5a6ff172a6e68268e3d411285f9a406c_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_5a6ff172a6e68268e3d411285f9a406c = L.geoJson(null, {
+                onEachFeature: geo_json_5a6ff172a6e68268e3d411285f9a406c_onEachFeature,
+            
+                style: geo_json_5a6ff172a6e68268e3d411285f9a406c_styler,
+            ...{
+}
+        });
+
+        function geo_json_5a6ff172a6e68268e3d411285f9a406c_add (data) {
+            geo_json_5a6ff172a6e68268e3d411285f9a406c
+                .addData(data);
+        }
+            geo_json_5a6ff172a6e68268e3d411285f9a406c_add({"features": [{"geometry": {"coordinates": [[[-99.43010087357126, 33.17000000000434], [-99.43010039204393, 33.17000980171838], [-99.4300989520993, 33.17001950903654], [-99.43009656760483, 33.170029028472065], [-99.4300932615245, 33.17003826834758], [-99.4300890656977, 33.170047139678026], [-99.43008402053249, 33.170055557027645], [-99.4300781746166, 33.17006343933276], [-99.43007158424938, 33.17007071068246], [-99.43006431289967, 33.17007730104968], [-99.43005643059456, 33.170083146965574], [-99.43004801324494, 33.17008819213078], [-99.43003914191449, 33.170092387957595], [-99.43002990203898, 33.17009569403792], [-99.43002038260346, 33.170098078532384], [-99.43001067528529, 33.17009951847701], [-99.43000087357126, 33.170100000004346], [-99.42010087385702, 33.170100000004346], [-99.42010087385702, 33.17990000000433], [-99.43000087357126, 33.17990000000433], [-99.43001067528529, 33.17990048153167], [-99.43002038260346, 33.179901921476294], [-99.43002990203898, 33.17990430597076], [-99.43003914191449, 33.17990761205108], [-99.43004801324494, 33.1799118078779], [-99.43005643059456, 33.1799168530431], [-99.43006431289967, 33.179922698959], [-99.43007158424938, 33.17992928932622], [-99.4300781746166, 33.17993656067592], [-99.43008402053249, 33.17994444298103], [-99.4300890656977, 33.17995286033065], [-99.4300932615245, 33.179961731661095], [-99.43009656760483, 33.17997097153661], [-99.4300989520993, 33.179980490972135], [-99.43010039204393, 33.1799901982903], [-99.43010087357126, 33.180000000004334], [-99.43010087357126, 33.20000000000434], [-99.43010039204393, 33.20000980171837], [-99.4300989520993, 33.20001950903654], [-99.43009656760483, 33.20002902847206], [-99.4300932615245, 33.200038268347576], [-99.4300890656977, 33.20004713967802], [-99.43008402053249, 33.20005555702764], [-99.4300781746166, 33.20006343933275], [-99.43007158424938, 33.20007071068245], [-99.43006431289967, 33.200077301049674], [-99.43005643059456, 33.20008314696557], [-99.43004801324494, 33.20008819213077], [-99.43003914191449, 33.20009238795759], [-99.43002990203898, 33.20009569403791], [-99.43002038260346, 33.20009807853238], [-99.43001067528529, 33.200099518477], [-99.43000087357126, 33.20010000000434], [-99.42000087357127, 33.20010000000434], [-99.41999107185724, 33.200099518477], [-99.41998136453907, 33.20009807853238], [-99.41997184510355, 33.20009569403791], [-99.41996260522804, 33.20009238795759], [-99.41995373389759, 33.20008819213077], [-99.41994531654797, 33.20008314696557], [-99.41993743424285, 33.200077301049674], [-99.41993016289315, 33.20007071068245], [-99.41992357252593, 33.20006343933275], [-99.41991772661004, 33.20005555702764], [-99.41991268144483, 33.20004713967802], [-99.41990848561802, 33.200038268347576], [-99.4199051795377, 33.20002902847206], [-99.41990279504323, 33.20001950903654], [-99.4199013550986, 33.20000980171837], [-99.41990087357127, 33.20000000000434], [-99.41990087357127, 33.19010000000434], [-99.39000087442855, 33.19010000000434], [-99.38999107271452, 33.190099518477005], [-99.38998136539635, 33.19009807853238], [-99.38997184596083, 33.190095694037915], [-99.38996260608532, 33.19009238795759], [-99.38995373475487, 33.19008819213077], [-99.38994531740525, 33.19008314696557], [-99.38993743510014, 33.190077301049676], [-99.38993016375044, 33.190070710682456], [-99.38992357338321, 33.190063439332754], [-99.38991772746732, 33.19005555702764], [-99.38991268230211, 33.19004713967802], [-99.3899084864753, 33.19003826834758], [-99.38990518039498, 33.19002902847206], [-99.38990279590051, 33.19001950903654], [-99.38990135595589, 33.190009801718375], [-99.38990087442855, 33.19000000000434], [-99.38990087442855, 33.180000000004334], [-99.38990135595589, 33.1799901982903], [-99.38990279590051, 33.179980490972135], [-99.38990518039498, 33.17997097153661], [-99.3899084864753, 33.179961731661095], [-99.38991268230211, 33.17995286033065], [-99.38991772746732, 33.17994444298103], [-99.38992357338321, 33.17993656067592], [-99.38993016375044, 33.17992928932622], [-99.38993743510014, 33.179922698959], [-99.38994531740525, 33.1799168530431], [-99.38995373475487, 33.1799118078779], [-99.38996260608532, 33.17990761205108], [-99.38997184596083, 33.17990430597076], [-99.38998136539635, 33.179901921476294], [-99.38999107271452, 33.17990048153167], [-99.39000087442855, 33.17990000000433], [-99.39990087414279, 33.17990000000433], [-99.39990087414279, 33.15000000000434], [-99.39990135567012, 33.149990198290304], [-99.39990279561475, 33.14998049097214], [-99.39990518010922, 33.14997097153662], [-99.39990848618955, 33.1499617316611], [-99.39991268201635, 33.14995286033066], [-99.39991772718156, 33.14994444298104], [-99.39992357309745, 33.149936560675926], [-99.39993016346467, 33.149929289326224], [-99.39993743481438, 33.149922698959], [-99.39994531711949, 33.14991685304311], [-99.39995373446911, 33.149911807877906], [-99.39996260579956, 33.14990761205109], [-99.39997184567507, 33.149904305970765], [-99.39998136511059, 33.1499019214763], [-99.39999107242876, 33.149900481531674], [-99.40000087414279, 33.14990000000434], [-99.43000087357126, 33.14990000000434], [-99.43001067528529, 33.149900481531674], [-99.43002038260346, 33.1499019214763], [-99.43002990203898, 33.149904305970765], [-99.43003914191449, 33.14990761205109], [-99.43004801324494, 33.149911807877906], [-99.43005643059456, 33.14991685304311], [-99.43006431289967, 33.149922698959], [-99.43007158424938, 33.149929289326224], [-99.4300781746166, 33.149936560675926], [-99.43008402053249, 33.14994444298104], [-99.4300890656977, 33.14995286033066], [-99.4300932615245, 33.1499617316611], [-99.43009656760483, 33.14997097153662], [-99.4300989520993, 33.14998049097214], [-99.43010039204393, 33.149990198290304], [-99.43010087357126, 33.15000000000434], [-99.43010087357126, 33.17000000000434]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_5a6ff172a6e68268e3d411285f9a406c.bindTooltip(
+                `<div>
+                     Radar estimate (unconfirmed): MESH 9.02in – Radar estimate (unconfirmed) – 0 bldgs inside. TX (Throckmor
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_42357cfdcd3f28a1c0655ee303f856fe = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_39b36ffa8a7d91ef6e6eed548fe16b2f = $(`<div id="html_39b36ffa8a7d91ef6e6eed548fe16b2f" style="width: 100.0%; height: 100.0%;"><b>Radar estimate (unconfirmed)</b><br>MRMS MESH max 9.02&quot; &ndash; radar-only, no 2&quot; ground report<br>Basis: Radar estimate (MESH) (rank 3 &ndash; sorts below confirmed reports)<br>Radar estimate (unconfirmed) – 0 bldgs inside. TX (Throckmorton Co.): radar-only MESH swath (13 cell(s) &gt;=2&quot;, max 9.02&quot;, hour ending 05Z 12/15); no hail ground report anywhere in the window; 0 C/I buildings &gt;=10k SF inside, 0 within ~1.4 mi of the edge (none - not added as leads; radar-only)</div>`)[0];
+                popup_42357cfdcd3f28a1c0655ee303f856fe.setContent(html_39b36ffa8a7d91ef6e6eed548fe16b2f);
+            
+        
+
+        geo_json_5a6ff172a6e68268e3d411285f9a406c.bindPopup(popup_42357cfdcd3f28a1c0655ee303f856fe)
+        ;
+
+        
+    
+    
+            geo_json_5a6ff172a6e68268e3d411285f9a406c.addTo(feature_group_1fa86794bbb06b4676d2560adcdc3554);
+        
+    
+        function geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "purple", "dashArray": "6,4", "fillColor": "purple", "fillOpacity": 0.15, "opacity": 0.7, "weight": 1.5};
+            }
+        }
+
+        function geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0 = L.geoJson(null, {
+                onEachFeature: geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0_onEachFeature,
+            
+                style: geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0_styler,
+            ...{
+}
+        });
+
+        function geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0_add (data) {
+            geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0
+                .addData(data);
+        }
+            geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0_add({"features": [{"geometry": {"coordinates": [[[-98.35000090443344, 33.04990000000436], [-98.35001070614747, 33.049900481531694], [-98.35002041346564, 33.04990192147632], [-98.35002993290117, 33.049904305970784], [-98.35003917277668, 33.04990761205111], [-98.35004804410713, 33.049911807877926], [-98.35005646145675, 33.04991685304313], [-98.35006434376186, 33.04992269895902], [-98.35007161511156, 33.04992928932624], [-98.35007820547878, 33.049936560675945], [-98.35008405139467, 33.04994444298106], [-98.35008909655988, 33.04995286033068], [-98.35009329238669, 33.04996173166112], [-98.35009659846702, 33.04997097153664], [-98.35009898296148, 33.04998049097216], [-98.35010042290611, 33.049990198290324], [-98.35010090443345, 33.05000000000436], [-98.35010090443345, 33.060000000004365], [-98.35010042290611, 33.0600098017184], [-98.35009898296148, 33.060019509036565], [-98.35009659846702, 33.06002902847209], [-98.35009329238669, 33.060038268347604], [-98.35008909655988, 33.06004713967805], [-98.35008405139467, 33.06005555702767], [-98.35007820547878, 33.06006343933278], [-98.35007161511156, 33.06007071068248], [-98.35006434376186, 33.0600773010497], [-98.35005646145675, 33.060083146965596], [-98.35004804410713, 33.0600881921308], [-98.35003917277668, 33.06009238795762], [-98.35002993290117, 33.06009569403794], [-98.35002041346564, 33.060098078532405], [-98.35001070614747, 33.06009951847703], [-98.35000090443344, 33.06010000000437], [-98.34010090471921, 33.06010000000437], [-98.34010090471921, 33.07000000000436], [-98.34010042319187, 33.0700098017184], [-98.34009898324724, 33.07001950903656], [-98.34009659875278, 33.070029028472085], [-98.34009329267245, 33.0700382683476], [-98.34008909684565, 33.070047139678046], [-98.34008405168044, 33.070055557027665], [-98.34007820576454, 33.07006343933278], [-98.34007161539732, 33.07007071068248], [-98.34006434404762, 33.0700773010497], [-98.3400564617425, 33.070083146965594], [-98.34004804439289, 33.0700881921308], [-98.34003917306244, 33.070092387957615], [-98.34002993318693, 33.07009569403794], [-98.3400204137514, 33.0700980785324], [-98.34001070643323, 33.07009951847703], [-98.3400009047192, 33.070100000004366], [-98.32000090500497, 33.070100000004366], [-98.31999110329095, 33.07009951847703], [-98.31998139597277, 33.0700980785324], [-98.31997187653725, 33.07009569403794], [-98.31996263666174, 33.070092387957615], [-98.31995376533129, 33.0700881921308], [-98.31994534798167, 33.070083146965594], [-98.31993746567656, 33.0700773010497], [-98.31993019432686, 33.07007071068248], [-98.31992360395964, 33.07006343933278], [-98.31991775804374, 33.070055557027665], [-98.31991271287853, 33.070047139678046], [-98.31990851705173, 33.0700382683476], [-98.3199052109714, 33.070029028472085], [-98.31990282647693, 33.07001950903656], [-98.31990138653231, 33.0700098017184], [-98.31990090500497, 33.07000000000436], [-98.31990090500497, 33.05000000000436], [-98.31990138653231, 33.049990198290324], [-98.31990282647693, 33.04998049097216], [-98.3199052109714, 33.04997097153664], [-98.31990851705173, 33.04996173166112], [-98.31991271287853, 33.04995286033068], [-98.31991775804374, 33.04994444298106], [-98.31992360395964, 33.049936560675945], [-98.31993019432686, 33.04992928932624], [-98.31993746567656, 33.04992269895902], [-98.31994534798167, 33.04991685304313], [-98.31995376533129, 33.049911807877926], [-98.31996263666174, 33.04990761205111], [-98.31997187653725, 33.049904305970784], [-98.31998139597277, 33.04990192147632], [-98.31999110329095, 33.049900481531694], [-98.32000090500497, 33.04990000000436], [-98.35000090443344, 33.04990000000436]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0.bindTooltip(
+                `<div>
+                     Radar estimate (unconfirmed): MESH 5.02in – Radar estimate (unconfirmed) – 0 bldgs inside. TX (Jack Co.)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        var popup_b55b439a520e95290c481ab084d142f9 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_daba499ad7d6d65efb43f95a8a2b2b60 = $(`<div id="html_daba499ad7d6d65efb43f95a8a2b2b60" style="width: 100.0%; height: 100.0%;"><b>Radar estimate (unconfirmed)</b><br>MRMS MESH max 5.02&quot; &ndash; radar-only, no 2&quot; ground report<br>Basis: Radar estimate (MESH) (rank 3 &ndash; sorts below confirmed reports)<br>Radar estimate (unconfirmed) – 0 bldgs inside. TX (Jack Co.): radar-only MESH swath (5 cell(s) &gt;=2&quot;, max 5.02&quot;, hour ending 05Z 12/15); no hail ground report anywhere in the window; 0 C/I buildings &gt;=10k SF inside, 0 within ~1.4 mi of the edge (none - not added as leads; radar-only)</div>`)[0];
+                popup_b55b439a520e95290c481ab084d142f9.setContent(html_daba499ad7d6d65efb43f95a8a2b2b60);
+            
+        
+
+        geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0.bindPopup(popup_b55b439a520e95290c481ab084d142f9)
+        ;
+
+        
+    
+    
+            geo_json_d3c14e0e56b9c2a88bb11ffcc47a9bb0.addTo(feature_group_1fa86794bbb06b4676d2560adcdc3554);
+        
+    
+            feature_group_1fa86794bbb06b4676d2560adcdc3554.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var feature_group_ccb515ffd5271de6b08d4615d1d1fcdc = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_6b5e6376a746faf9380dde24dc120adc = L.circleMarker(
+                [48.36, -113.11],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ccb515ffd5271de6b08d4615d1d1fcdc);
+        
+    
+        var popup_23250a2905d30379e97be9446ec5b929 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_0efc6038127479481c177c06bd521c04 = $(`<div id="html_0efc6038127479481c177c06bd521c04" style="width: 100.0%; height: 100.0%;"><b>76 mph – Deep Creek RAWS MT</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, Mesonet)<br>12/15 0621Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: No</b> – State license/registration required<br>76 mph measured non-thunderstorm gust, NWS TFX LSR 2026-12-15T06:21:00Z (12:21 AM CST 12/15). Observation Site ID: DCRM8 Data Provider: Synoptic (RAWS)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 76 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</div>`)[0];
+                popup_23250a2905d30379e97be9446ec5b929.setContent(html_0efc6038127479481c177c06bd521c04);
+            
+        
+
+        circle_marker_6b5e6376a746faf9380dde24dc120adc.bindPopup(popup_23250a2905d30379e97be9446ec5b929)
+        ;
+
+        
+    
+    
+            circle_marker_6b5e6376a746faf9380dde24dc120adc.bindTooltip(
+                `<div>
+                     76 mph Deep Creek RAWS MT (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_18e758ffb75c75392f0ca2c175493b32_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_18e758ffb75c75392f0ca2c175493b32_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_18e758ffb75c75392f0ca2c175493b32 = L.geoJson(null, {
+                onEachFeature: geo_json_18e758ffb75c75392f0ca2c175493b32_onEachFeature,
+            
+                style: geo_json_18e758ffb75c75392f0ca2c175493b32_styler,
+            ...{
+}
+        });
+
+        function geo_json_18e758ffb75c75392f0ca2c175493b32_add (data) {
+            geo_json_18e758ffb75c75392f0ca2c175493b32
+                .addData(data);
+        }
+            geo_json_18e758ffb75c75392f0ca2c175493b32_add({"features": [{"geometry": {"coordinates": [[[-113.00094141925136, 48.36], [-113.00146656612641, 48.36710269132823], [-113.00303694930007, 48.37413697985624], [-113.00563744512392, 48.38103512154018], [-113.00924300940162, 48.387730683504714], [-113.01381891857812, 48.39415918382797], [-113.01932110414667, 48.40025871253765], [-113.0256965770524, 48.405970527837944], [-113.03288393800607, 48.41123962182511], [-113.04081396879265, 48.416015250243674], [-113.0494102988807, 48.42025142118134], [-113.05859014091222, 48.423907337996255], [-113.06826508799024, 48.42694779221096], [-113.07834196508556, 48.42934350258929], [-113.08872372636313, 48.431071397130665], [-113.09931038978662, 48.4321148352661], [-113.11, 48.432463768115944], [-113.12068961021338, 48.4321148352661], [-113.13127627363687, 48.431071397130665], [-113.14165803491444, 48.42934350258929], [-113.15173491200976, 48.42694779221096], [-113.16140985908778, 48.423907337996255], [-113.1705897011193, 48.42025142118134], [-113.17918603120735, 48.416015250243674], [-113.18711606199393, 48.41123962182511], [-113.1943034229476, 48.405970527837944], [-113.20067889585333, 48.40025871253765], [-113.20618108142187, 48.39415918382797], [-113.21075699059838, 48.387730683504714], [-113.21436255487608, 48.38103512154018], [-113.21696305069993, 48.37413697985624], [-113.21853343387359, 48.36710269132823], [-113.21905858074864, 48.36], [-113.21853343387359, 48.35289730867177], [-113.21696305069993, 48.34586302014376], [-113.21436255487608, 48.33896487845982], [-113.21075699059838, 48.332269316495285], [-113.20618108142187, 48.325840816172025], [-113.20067889585333, 48.31974128746235], [-113.1943034229476, 48.314029472162055], [-113.18711606199393, 48.30876037817489], [-113.17918603120735, 48.303984749756324], [-113.1705897011193, 48.29974857881866], [-113.16140985908778, 48.296092662003744], [-113.15173491200976, 48.29305220778904], [-113.14165803491444, 48.29065649741071], [-113.13127627363687, 48.28892860286933], [-113.12068961021338, 48.2878851647339], [-113.11, 48.287536231884054], [-113.09931038978662, 48.2878851647339], [-113.08872372636313, 48.28892860286933], [-113.07834196508556, 48.29065649741071], [-113.06826508799024, 48.29305220778904], [-113.05859014091222, 48.296092662003744], [-113.0494102988807, 48.29974857881866], [-113.04081396879265, 48.303984749756324], [-113.03288393800607, 48.30876037817489], [-113.0256965770524, 48.314029472162055], [-113.01932110414667, 48.31974128746235], [-113.01381891857812, 48.325840816172025], [-113.00924300940162, 48.332269316495285], [-113.00563744512392, 48.33896487845982], [-113.00303694930007, 48.34586302014376], [-113.00146656612641, 48.35289730867177], [-113.00094141925136, 48.36]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_18e758ffb75c75392f0ca2c175493b32.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – Deep Creek RAWS MT (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_18e758ffb75c75392f0ca2c175493b32.addTo(feature_group_ccb515ffd5271de6b08d4615d1d1fcdc);
+        
+    
+            var circle_marker_eaaccfcb4e1cc2d6333afb019d658087 = L.circleMarker(
+                [48.38, -113.06],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ccb515ffd5271de6b08d4615d1d1fcdc);
+        
+    
+        var popup_65eef914274fd371634a0b36d1123143 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_3018bb311d386bc85cfc8bdb61c152e1 = $(`<div id="html_3018bb311d386bc85cfc8bdb61c152e1" style="width: 100.0%; height: 100.0%;"><b>71 mph – Dog Gun Lake MT</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, Mesonet)<br>12/15 0430Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: No</b> – State license/registration required<br>71 mph measured non-thunderstorm gust, NWS TFX LSR 2026-12-15T04:30:00Z (10:30 PM CST 12/14). Observation Site ID: DOGM8 Data Provider: Synoptic (UMT)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 71 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</div>`)[0];
+                popup_65eef914274fd371634a0b36d1123143.setContent(html_3018bb311d386bc85cfc8bdb61c152e1);
+            
+        
+
+        circle_marker_eaaccfcb4e1cc2d6333afb019d658087.bindPopup(popup_65eef914274fd371634a0b36d1123143)
+        ;
+
+        
+    
+    
+            circle_marker_eaaccfcb4e1cc2d6333afb019d658087.bindTooltip(
+                `<div>
+                     71 mph Dog Gun Lake MT (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_128a80b230d3f1a38d974478e2d496a0_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_128a80b230d3f1a38d974478e2d496a0_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_128a80b230d3f1a38d974478e2d496a0 = L.geoJson(null, {
+                onEachFeature: geo_json_128a80b230d3f1a38d974478e2d496a0_onEachFeature,
+            
+                style: geo_json_128a80b230d3f1a38d974478e2d496a0_styler,
+            ...{
+}
+        });
+
+        function geo_json_128a80b230d3f1a38d974478e2d496a0_add (data) {
+            geo_json_128a80b230d3f1a38d974478e2d496a0
+                .addData(data);
+        }
+            geo_json_128a80b230d3f1a38d974478e2d496a0_add({"features": [{"geometry": {"coordinates": [[[-112.95089857830533, 48.38], [-112.95142393147124, 48.38710269132823], [-112.9529949315308, 48.39413697985624], [-112.95559644889464, 48.40103512154018], [-112.95920342952842, 48.40773068350472], [-112.96378113623683, 48.41415918382798], [-112.96928548320187, 48.42025871253765], [-112.97566346055328, 48.42597052783795], [-112.98285364488261, 48.431239621825114], [-112.9907867907842, 48.43601525024368], [-112.99938649772632, 48.440251421181344], [-113.00856994583006, 48.44390733799626], [-113.01824869346997, 48.44694779221096], [-113.02832952901537, 48.449343502589294], [-113.03871536850917, 48.45107139713067], [-113.0493061906396, 48.4521148352661], [-113.06, 48.45246376811595], [-113.0706938093604, 48.4521148352661], [-113.08128463149083, 48.45107139713067], [-113.09167047098464, 48.449343502589294], [-113.10175130653003, 48.44694779221096], [-113.11143005416994, 48.44390733799626], [-113.12061350227368, 48.440251421181344], [-113.1292132092158, 48.43601525024368], [-113.1371463551174, 48.431239621825114], [-113.14433653944673, 48.42597052783795], [-113.15071451679813, 48.42025871253765], [-113.15621886376317, 48.41415918382798], [-113.16079657047159, 48.40773068350472], [-113.16440355110537, 48.40103512154018], [-113.16700506846921, 48.39413697985624], [-113.16857606852876, 48.38710269132823], [-113.16910142169468, 48.38], [-113.16857606852876, 48.372897308671774], [-113.16700506846921, 48.36586302014376], [-113.16440355110537, 48.35896487845982], [-113.16079657047159, 48.35226931649529], [-113.15621886376317, 48.34584081617203], [-113.15071451679813, 48.33974128746235], [-113.14433653944673, 48.33402947216206], [-113.1371463551174, 48.32876037817489], [-113.1292132092158, 48.32398474975633], [-113.12061350227368, 48.31974857881866], [-113.11143005416994, 48.31609266200375], [-113.10175130653003, 48.31305220778904], [-113.09167047098464, 48.31065649741071], [-113.08128463149083, 48.30892860286934], [-113.0706938093604, 48.307885164733904], [-113.06, 48.30753623188406], [-113.0493061906396, 48.307885164733904], [-113.03871536850917, 48.30892860286934], [-113.02832952901537, 48.31065649741071], [-113.01824869346997, 48.31305220778904], [-113.00856994583006, 48.31609266200375], [-112.99938649772632, 48.31974857881866], [-112.9907867907842, 48.32398474975633], [-112.98285364488261, 48.32876037817489], [-112.97566346055328, 48.33402947216206], [-112.96928548320187, 48.33974128746235], [-112.96378113623683, 48.34584081617203], [-112.95920342952842, 48.35226931649529], [-112.95559644889464, 48.35896487845982], [-112.9529949315308, 48.36586302014376], [-112.95142393147124, 48.372897308671774], [-112.95089857830533, 48.38]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_128a80b230d3f1a38d974478e2d496a0.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – Dog Gun Lake MT (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_128a80b230d3f1a38d974478e2d496a0.addTo(feature_group_ccb515ffd5271de6b08d4615d1d1fcdc);
+        
+    
+            var circle_marker_071c8d90d25177ce55b52d49575a21c0 = L.circleMarker(
+                [48.54, -112.98],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ccb515ffd5271de6b08d4615d1d1fcdc);
+        
+    
+        var popup_b50d48a520693f97d4abd2ecb4c75a95 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_615ad2a93a87d15e491ba9094799177a = $(`<div id="html_615ad2a93a87d15e491ba9094799177a" style="width: 100.0%; height: 100.0%;"><b>70 mph – Browning MDT MT</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, Mesonet)<br>12/14 2230Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: No</b> – State license/registration required<br>70 mph measured non-thunderstorm gust, NWS TFX LSR 2026-12-14T22:30:00Z (4:30 PM CST 12/14). Observation Site ID: MTBWG Data Provider: Synoptic (MT DOT)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 70 mph measured non-thunderstorm gust; 5 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</div>`)[0];
+                popup_b50d48a520693f97d4abd2ecb4c75a95.setContent(html_615ad2a93a87d15e491ba9094799177a);
+            
+        
+
+        circle_marker_071c8d90d25177ce55b52d49575a21c0.bindPopup(popup_b50d48a520693f97d4abd2ecb4c75a95)
+        ;
+
+        
+    
+    
+            circle_marker_071c8d90d25177ce55b52d49575a21c0.bindTooltip(
+                `<div>
+                     70 mph Browning MDT MT (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_6ead52302759ba14210a8fa60be9b86e_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_6ead52302759ba14210a8fa60be9b86e_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_6ead52302759ba14210a8fa60be9b86e = L.geoJson(null, {
+                onEachFeature: geo_json_6ead52302759ba14210a8fa60be9b86e_onEachFeature,
+            
+                style: geo_json_6ead52302759ba14210a8fa60be9b86e_styler,
+            ...{
+}
+        });
+
+        function geo_json_6ead52302759ba14210a8fa60be9b86e_add (data) {
+            geo_json_6ead52302759ba14210a8fa60be9b86e
+                .addData(data);
+        }
+            geo_json_6ead52302759ba14210a8fa60be9b86e_add({"features": [{"geometry": {"coordinates": [[[-112.87055415407436, 48.54], [-112.87108116573708, 48.54710269132823], [-112.87265712531486, 48.55413697985624], [-112.87526685545542, 48.56103512154018], [-112.87888522303092, 48.56773068350471], [-112.88347738118358, 48.57415918382797], [-112.88899910492009, 48.58025871253765], [-112.89539721702235, 48.585970527837944], [-112.90261010017329, 48.59123962182511], [-112.91056829036516, 48.596015250243674], [-112.91919514587607, 48.60025142118134], [-112.9284075853715, 48.603907337996255], [-112.93811688802307, 48.60694779221096], [-112.94822954793864, 48.60934350258929], [-112.95864817467505, 48.611071397130665], [-112.96927243116143, 48.6121148352661], [-112.98, 48.612463768115944], [-112.99072756883858, 48.6121148352661], [-113.00135182532496, 48.611071397130665], [-113.01177045206137, 48.60934350258929], [-113.02188311197693, 48.60694779221096], [-113.0315924146285, 48.603907337996255], [-113.04080485412393, 48.60025142118134], [-113.04943170963485, 48.596015250243674], [-113.05738989982672, 48.59123962182511], [-113.06460278297766, 48.585970527837944], [-113.07100089507992, 48.58025871253765], [-113.07652261881643, 48.57415918382797], [-113.08111477696909, 48.56773068350471], [-113.08473314454459, 48.56103512154018], [-113.08734287468515, 48.55413697985624], [-113.08891883426293, 48.54710269132823], [-113.08944584592565, 48.54], [-113.08891883426293, 48.53289730867177], [-113.08734287468515, 48.52586302014376], [-113.08473314454459, 48.51896487845982], [-113.08111477696909, 48.512269316495285], [-113.07652261881643, 48.505840816172025], [-113.07100089507992, 48.49974128746235], [-113.06460278297766, 48.494029472162055], [-113.05738989982672, 48.48876037817489], [-113.04943170963485, 48.483984749756324], [-113.04080485412393, 48.47974857881866], [-113.0315924146285, 48.476092662003744], [-113.02188311197693, 48.47305220778904], [-113.01177045206137, 48.47065649741071], [-113.00135182532496, 48.46892860286933], [-112.99072756883858, 48.4678851647339], [-112.98, 48.467536231884054], [-112.96927243116143, 48.4678851647339], [-112.95864817467505, 48.46892860286933], [-112.94822954793864, 48.47065649741071], [-112.93811688802307, 48.47305220778904], [-112.9284075853715, 48.476092662003744], [-112.91919514587607, 48.47974857881866], [-112.91056829036516, 48.483984749756324], [-112.90261010017329, 48.48876037817489], [-112.89539721702235, 48.494029472162055], [-112.88899910492009, 48.49974128746235], [-112.88347738118358, 48.505840816172025], [-112.87888522303092, 48.512269316495285], [-112.87526685545542, 48.51896487845982], [-112.87265712531486, 48.52586302014376], [-112.87108116573708, 48.53289730867177], [-112.87055415407436, 48.54]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_6ead52302759ba14210a8fa60be9b86e.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – Browning MDT MT (outline based on NWS LSR report; 5 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_6ead52302759ba14210a8fa60be9b86e.addTo(feature_group_ccb515ffd5271de6b08d4615d1d1fcdc);
+        
+    
+            var circle_marker_7268ae01e9e5664e6cbc19bfafa2545c = L.circleMarker(
+                [41.62, -106.24],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_ccb515ffd5271de6b08d4615d1d1fcdc);
+        
+    
+        var popup_63664b0432ab6ae453af06e36b7d8166 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_a00780f5d2a7c037e00efee144e672e0 = $(`<div id="html_a00780f5d2a7c037e00efee144e672e0" style="width: 100.0%; height: 100.0%;"><b>68 mph – 3 NW Arlington WY</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, Mesonet)<br>12/15 1122Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – Licensed/registered<br>68 mph measured non-thunderstorm gust, NWS CYS LSR 2026-12-15T11:22:00Z (5:22 AM CST 12/15) (same site also 65 mph). Observation Site ID: WY22 Data Provider: Synoptic (WY DOT)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC). WY DOT sensor WY22 (3 NW Arlington) - SE Wyoming I-80 high-wind corridor; NWS CYS.</small><br>QUALIFIES - 68 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</div>`)[0];
+                popup_63664b0432ab6ae453af06e36b7d8166.setContent(html_a00780f5d2a7c037e00efee144e672e0);
+            
+        
+
+        circle_marker_7268ae01e9e5664e6cbc19bfafa2545c.bindPopup(popup_63664b0432ab6ae453af06e36b7d8166)
+        ;
+
+        
+    
+    
+            circle_marker_7268ae01e9e5664e6cbc19bfafa2545c.bindTooltip(
+                `<div>
+                     68 mph 3 NW Arlington WY (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_07d2da6ba0253c9782c2b600320468df_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_07d2da6ba0253c9782c2b600320468df_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_07d2da6ba0253c9782c2b600320468df = L.geoJson(null, {
+                onEachFeature: geo_json_07d2da6ba0253c9782c2b600320468df_onEachFeature,
+            
+                style: geo_json_07d2da6ba0253c9782c2b600320468df_styler,
+            ...{
+}
+        });
+
+        function geo_json_07d2da6ba0253c9782c2b600320468df_add (data) {
+            geo_json_07d2da6ba0253c9782c2b600320468df
+                .addData(data);
+        }
+            geo_json_07d2da6ba0253c9782c2b600320468df_add({"features": [{"geometry": {"coordinates": [[[-106.14306710054935, 41.62], [-106.14353385895465, 41.627102691328226], [-106.144929639032, 41.63413697985624], [-106.1472409986562, 41.64103512154018], [-106.15044567817057, 41.64773068350471], [-106.15451281475953, 41.65415918382797], [-106.1594032396744, 41.66025871253765], [-106.16506985544989, 41.66597052783794], [-106.17145808947836, 41.67123962182511], [-106.17850641957399, 41.67601525024367], [-106.18614696646493, 41.68025142118134], [-106.19430614750787, 41.68390733799625], [-106.20290538532912, 41.68694779221096], [-106.21186186456762, 41.68934350258929], [-106.22108932943222, 41.69107139713066], [-106.23049891439199, 41.692114835266096], [-106.24, 41.69246376811594], [-106.249501085608, 41.692114835266096], [-106.25891067056777, 41.69107139713066], [-106.26813813543237, 41.68934350258929], [-106.27709461467087, 41.68694779221096], [-106.28569385249212, 41.68390733799625], [-106.29385303353506, 41.68025142118134], [-106.301493580426, 41.67601525024367], [-106.30854191052163, 41.67123962182511], [-106.3149301445501, 41.66597052783794], [-106.32059676032559, 41.66025871253765], [-106.32548718524046, 41.65415918382797], [-106.32955432182942, 41.64773068350471], [-106.33275900134379, 41.64103512154018], [-106.33507036096799, 41.63413697985624], [-106.33646614104534, 41.627102691328226], [-106.33693289945064, 41.62], [-106.33646614104534, 41.61289730867177], [-106.33507036096799, 41.60586302014376], [-106.33275900134379, 41.59896487845982], [-106.32955432182942, 41.59226931649528], [-106.32548718524046, 41.58584081617202], [-106.32059676032559, 41.57974128746235], [-106.3149301445501, 41.57402947216205], [-106.30854191052163, 41.568760378174886], [-106.301493580426, 41.56398474975632], [-106.29385303353506, 41.559748578818656], [-106.28569385249212, 41.55609266200374], [-106.27709461467087, 41.55305220778904], [-106.26813813543237, 41.550656497410706], [-106.25891067056777, 41.54892860286933], [-106.249501085608, 41.5478851647339], [-106.24, 41.54753623188405], [-106.23049891439199, 41.5478851647339], [-106.22108932943222, 41.54892860286933], [-106.21186186456762, 41.550656497410706], [-106.20290538532912, 41.55305220778904], [-106.19430614750787, 41.55609266200374], [-106.18614696646493, 41.559748578818656], [-106.17850641957399, 41.56398474975632], [-106.17145808947836, 41.568760378174886], [-106.16506985544989, 41.57402947216205], [-106.1594032396744, 41.57974128746235], [-106.15451281475953, 41.58584081617202], [-106.15044567817057, 41.59226931649528], [-106.1472409986562, 41.59896487845982], [-106.144929639032, 41.60586302014376], [-106.14353385895465, 41.61289730867177], [-106.14306710054935, 41.62]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_07d2da6ba0253c9782c2b600320468df.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 3 NW Arlington WY (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_07d2da6ba0253c9782c2b600320468df.addTo(feature_group_ccb515ffd5271de6b08d4615d1d1fcdc);
+        
+    
+            feature_group_ccb515ffd5271de6b08d4615d1d1fcdc.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var feature_group_0fce6fc1dbe60dde05b0bc2e51741b13 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_0fce6fc1dbe60dde05b0bc2e51741b13.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var feature_group_d2157119f998394c1c6a4b112c70413b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_247447ca4301fc301a8ddc4ddd1d6439 = L.circle(
+                [41.2565, -95.9345],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": "6", "dashOffset": null, "fill": false, "fillColor": "#2e7d32", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 289681.2, "stroke": true, "weight": 1}
+            ).addTo(feature_group_d2157119f998394c1c6a4b112c70413b);
+        
+    
+            circle_247447ca4301fc301a8ddc4ddd1d6439.bindTooltip(
+                `<div>
+                     Rain search radius: 180 miles from Omaha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_cluster_6dd93205ad26e07e77d7830e017ee044 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_6dd93205ad26e07e77d7830e017ee044.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var marker_cluster_3beb15d18b4b213f9d4c7635e036bfee = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_3beb15d18b4b213f9d4c7635e036bfee.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var marker_cluster_b9d4062e553534635a5cdb19476c059b = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_b9d4062e553534635a5cdb19476c059b.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var marker_cluster_dcc245b75a66d242798340071b91a69e = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_dcc245b75a66d242798340071b91a69e.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var marker_cluster_3bad419d70355c5d6c66794a1f203e21 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_3bad419d70355c5d6c66794a1f203e21.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var marker_cluster_26487989d27a6ec15a5e89cc1387f8b1 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_26487989d27a6ec15a5e89cc1387f8b1.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var feature_group_511d8edbf2e648ba75e57314e1443ad1 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_511d8edbf2e648ba75e57314e1443ad1.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var feature_group_6834e488b034f069157096e2ce5b6057 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var feature_group_2d15c930196f320453ae449a3690a674 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_48f2fe74285001cbfb192d6dbe1f2cf3 = L.circleMarker(
+                [48.565558, -113.01966],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_2d15c930196f320453ae449a3690a674);
+        
+    
+        var popup_4004e035c6c1cc217451a2f7b8f95aa9 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_b1838291672bca08a62ec7e788f9e3b4 = $(`<div id="html_b1838291672bca08a62ec7e788f9e3b4" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>760 Hospital Circle, Browning, MT<br>MT · 120,579 SF footprint<br>70 mph wind · Browning MDT<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_4004e035c6c1cc217451a2f7b8f95aa9.setContent(html_b1838291672bca08a62ec7e788f9e3b4);
+            
+        
+
+        circle_marker_48f2fe74285001cbfb192d6dbe1f2cf3.bindPopup(popup_4004e035c6c1cc217451a2f7b8f95aa9)
+        ;
+
+        
+    
+    
+            circle_marker_48f2fe74285001cbfb192d6dbe1f2cf3.bindTooltip(
+                `<div>
+                     No-license (MT): 760 Hospital Circle, Browning, MT
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_eafee49a074c3603ae8870820ea33b3f = L.circleMarker(
+                [48.549244, -113.011873],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_2d15c930196f320453ae449a3690a674);
+        
+    
+        var popup_8b321fe8caea9c5dd6b79d20cb56a376 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_163980b8fb9927c39ec80b375045966e = $(`<div id="html_163980b8fb9927c39ec80b375045966e" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>no street address in source, near Browning MDT (Glacier Co., MT)<br>MT · 32,326 SF footprint<br>70 mph wind · Browning MDT<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_8b321fe8caea9c5dd6b79d20cb56a376.setContent(html_163980b8fb9927c39ec80b375045966e);
+            
+        
+
+        circle_marker_eafee49a074c3603ae8870820ea33b3f.bindPopup(popup_8b321fe8caea9c5dd6b79d20cb56a376)
+        ;
+
+        
+    
+    
+            circle_marker_eafee49a074c3603ae8870820ea33b3f.bindTooltip(
+                `<div>
+                     No-license (MT): no street address in source, near Browni
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_62b16591550c2e276cb6070ab5492c83 = L.circleMarker(
+                [48.553656, -113.009013],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_2d15c930196f320453ae449a3690a674);
+        
+    
+        var popup_7003f6488ff310af0ea48157afbaea74 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_4b5f81444e9b31199317c0e76854db2f = $(`<div id="html_4b5f81444e9b31199317c0e76854db2f" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>no street address in source, near Browning MDT (Glacier Co., MT)<br>MT · 11,595 SF footprint<br>70 mph wind · Browning MDT<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_7003f6488ff310af0ea48157afbaea74.setContent(html_4b5f81444e9b31199317c0e76854db2f);
+            
+        
+
+        circle_marker_62b16591550c2e276cb6070ab5492c83.bindPopup(popup_7003f6488ff310af0ea48157afbaea74)
+        ;
+
+        
+    
+    
+            circle_marker_62b16591550c2e276cb6070ab5492c83.bindTooltip(
+                `<div>
+                     No-license (MT): no street address in source, near Browni
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b994f81dec966c72d4585f69422b12b1 = L.circleMarker(
+                [48.535501, -113.009982],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_2d15c930196f320453ae449a3690a674);
+        
+    
+        var popup_2103121d10d4ff94d9f5c2501014f8e0 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_cc56b1ff234d99147ef0c48ba1c3af26 = $(`<div id="html_cc56b1ff234d99147ef0c48ba1c3af26" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>no street address in source, near Browning MDT (Glacier Co., MT)<br>MT · 24,461 SF footprint<br>70 mph wind · Browning MDT<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_2103121d10d4ff94d9f5c2501014f8e0.setContent(html_cc56b1ff234d99147ef0c48ba1c3af26);
+            
+        
+
+        circle_marker_b994f81dec966c72d4585f69422b12b1.bindPopup(popup_2103121d10d4ff94d9f5c2501014f8e0)
+        ;
+
+        
+    
+    
+            circle_marker_b994f81dec966c72d4585f69422b12b1.bindTooltip(
+                `<div>
+                     No-license (MT): no street address in source, near Browni
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_08a5e259595e77569ae7197b26cf6914 = L.circleMarker(
+                [48.550344, -113.011277],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_2d15c930196f320453ae449a3690a674);
+        
+    
+        var popup_561c35440da129375419955ff648a573 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_906107c60a0f2fb61ead9b28e28dedad = $(`<div id="html_906107c60a0f2fb61ead9b28e28dedad" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>no street address in source, near Browning MDT (Glacier Co., MT)<br>MT · 40,957 SF footprint<br>70 mph wind · Browning MDT<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_561c35440da129375419955ff648a573.setContent(html_906107c60a0f2fb61ead9b28e28dedad);
+            
+        
+
+        circle_marker_08a5e259595e77569ae7197b26cf6914.bindPopup(popup_561c35440da129375419955ff648a573)
+        ;
+
+        
+    
+    
+            circle_marker_08a5e259595e77569ae7197b26cf6914.bindTooltip(
+                `<div>
+                     No-license (MT): no street address in source, near Browni
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var feature_group_2e2ecdac4e687857e1e68d5ad36e50e5 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_2e2ecdac4e687857e1e68d5ad36e50e5.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var feature_group_387e303b6c55922f3e23c345e74b02ec = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_387e303b6c55922f3e23c345e74b02ec.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+        function geo_json_f2c3b18e7ea439a4ccc3259a5d166837_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 1,
+};
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_f2c3b18e7ea439a4ccc3259a5d166837_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_f2c3b18e7ea439a4ccc3259a5d166837 = L.geoJson(null, {
+                onEachFeature: geo_json_f2c3b18e7ea439a4ccc3259a5d166837_onEachFeature,
+            
+                pointToLayer: geo_json_f2c3b18e7ea439a4ccc3259a5d166837_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_f2c3b18e7ea439a4ccc3259a5d166837_add (data) {
+            geo_json_f2c3b18e7ea439a4ccc3259a5d166837
+                .addData(data);
+        }
+            geo_json_f2c3b18e7ea439a4ccc3259a5d166837_add({"features": [{"geometry": {"coordinates": [-113.01966, 48.565558], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003e760 Hospital Circle, Browning, MT\u003cbr\u003eMT \u00b7 120,579 SF footprint\u003cbr\u003e70 mph wind \u00b7 Browning MDT\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: 760 Hospital Circle, Browning, MT"}, "type": "Feature"}, {"geometry": {"coordinates": [-113.011873, 48.549244], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eno street address in source, near Browning MDT (Glacier Co., MT)\u003cbr\u003eMT \u00b7 32,326 SF footprint\u003cbr\u003e70 mph wind \u00b7 Browning MDT\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: no street address in source, near Browning MDT (Glacier Co., MT)"}, "type": "Feature"}, {"geometry": {"coordinates": [-113.009013, 48.553656], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eno street address in source, near Browning MDT (Glacier Co., MT)\u003cbr\u003eMT \u00b7 11,595 SF footprint\u003cbr\u003e70 mph wind \u00b7 Browning MDT\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: no street address in source, near Browning MDT (Glacier Co., MT)"}, "type": "Feature"}, {"geometry": {"coordinates": [-113.009982, 48.535501], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eno street address in source, near Browning MDT (Glacier Co., MT)\u003cbr\u003eMT \u00b7 24,461 SF footprint\u003cbr\u003e70 mph wind \u00b7 Browning MDT\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: no street address in source, near Browning MDT (Glacier Co., MT)"}, "type": "Feature"}, {"geometry": {"coordinates": [-113.011277, 48.550344], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eno street address in source, near Browning MDT (Glacier Co., MT)\u003cbr\u003eMT \u00b7 40,957 SF footprint\u003cbr\u003e70 mph wind \u00b7 Browning MDT\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license MT: no street address in source, near Browning MDT (Glacier Co., MT)"}, "type": "Feature"}], "type": "FeatureCollection"});
+        geo_json_f2c3b18e7ea439a4ccc3259a5d166837.setStyle(function(feature) {return feature.properties.style;});
+
+        
+    
+    geo_json_f2c3b18e7ea439a4ccc3259a5d166837.bindPopup(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["info"];
+    let aliases = ["info"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <td>${handleObject(layer.feature.properties[v]).toLocaleString()}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "className": "foliumpopup",
+});
+                     
+    
+            geo_json_f2c3b18e7ea439a4ccc3259a5d166837.addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+        
+    
+            var geo_json_f2c3b18e7ea439a4ccc3259a5d166837searchControl = new L.Control.Search({
+                layer: geo_json_f2c3b18e7ea439a4ccc3259a5d166837,
+                
+                propertyName: 'name',
+                
+                collapsed: false,
+                textPlaceholder: 'Search owner, address, operator, bid request or social media lead',
+                position:'topleft',
+            
+                initial: false,
+                
+                zoom: 15,
+                
+                hideMarkerOnCollapse: true
+            
+                });
+                geo_json_f2c3b18e7ea439a4ccc3259a5d166837searchControl.on('search:locationfound', function(e) {
+                    geo_json_f2c3b18e7ea439a4ccc3259a5d166837.setStyle(function(feature){
+                        return feature.properties.style
+                    })
+                    
+                    if(e.layer._popup)
+                        e.layer.openPopup();
+                })
+                geo_json_f2c3b18e7ea439a4ccc3259a5d166837searchControl.on('search:collapsed', function(e) {
+                        geo_json_f2c3b18e7ea439a4ccc3259a5d166837.setStyle(function(feature){
+                            return feature.properties.style
+                    });
+                });
+            map_ceac39e1185668a6fe5b3873e7422a8c.addControl( geo_json_f2c3b18e7ea439a4ccc3259a5d166837searchControl );
+
+        
+    
+            var layer_control_091f869d2005cf5e088e74a51227a4fd_layers = {
+                base_layers : {
+                    "Satellite" : tile_layer_57c2f768810bc7a48110d3847ac95c91,
+                    "Street map" : tile_layer_b047d333de1a60fcf462b90e1fc15f65,
+                },
+                overlays :  {
+                    "Hail \u2013 0 ground reports 2in+ \u00b7 0 MESH 2in+ swaths \u2013 0 bldgs" : feature_group_1fa86794bbb06b4676d2560adcdc3554,
+                    "Wind \u2013 4 gust sites 68 mph+ (thunderstorm 0 / non-thunderstorm 4; Sierra NV/CA, SE Wyoming, Monarch Pass CO, Raton NM, Montana, WA, Grover NC tornado; 0 solicitable bldgs, 5 no-license bldgs)" : feature_group_ccb515ffd5271de6b08d4615d1d1fcdc,
+                    "Rain \u2013 0 gauges over 2in within 180 miles of Omaha (max 0.00in) \u2013 0 bldgs; MRMS QPE 0 cells 2in+" : feature_group_0fce6fc1dbe60dde05b0bc2e51741b13,
+                    "Rain search radius (180 miles of Omaha)" : feature_group_d2157119f998394c1c6a4b112c70413b,
+                    "Hail \u2013 no contact (orange) \u2014 0" : marker_cluster_6dd93205ad26e07e77d7830e017ee044,
+                    "Wind \u2013 no contact (orange) \u2014 0" : marker_cluster_3beb15d18b4b213f9d4c7635e036bfee,
+                    "Rain \u2013 no contact (orange) \u2014 0" : marker_cluster_b9d4062e553534635a5cdb19476c059b,
+                    "Hail \u2013 with contact (green) \u2014 0" : marker_cluster_dcc245b75a66d242798340071b91a69e,
+                    "Wind \u2013 with contact (green) \u2014 0" : marker_cluster_3bad419d70355c5d6c66794a1f203e21,
+                    "Rain \u2013 with contact (green) \u2014 0" : marker_cluster_26487989d27a6ec15a5e89cc1387f8b1,
+                    "\u0026#9733; Our Assets (HailTrace) \u2014 0 hit" : feature_group_511d8edbf2e648ba75e57314e1443ad1,
+                    "Can solicit only (Yes/Check) \u2014 0" : feature_group_6834e488b034f069157096e2ce5b6057,
+                    "No-license states (not researched) \u2014 5" : feature_group_2d15c930196f320453ae449a3690a674,
+                    "Bid Requests (square B pins) \u2014 0" : feature_group_2e2ecdac4e687857e1e68d5ad36e50e5,
+                    "Social Media (round S pins) \u2014 0" : feature_group_387e303b6c55922f3e23c345e74b02ec,
+                },
+            };
+            let layer_control_091f869d2005cf5e088e74a51227a4fd = L.control.layers(
+                layer_control_091f869d2005cf5e088e74a51227a4fd_layers.base_layers,
+                layer_control_091f869d2005cf5e088e74a51227a4fd_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_ceac39e1185668a6fe5b3873e7422a8c);
+
+        
+</script>
+</html>

@@ -1,6 +1,22 @@
 {
  "dates": [
   {
+   "key": "2026-12-15",
+   "date": "2026-12-15",
+   "label": "Tue 12/15/2026",
+   "summary": "quiet day",
+   "file": "archive/2026-12-15.html",
+   "kml": "archive/2026-12-15.kml",
+   "geojson": "archive/2026-12-15.geojson",
+   "counts": {
+    "swath_or_outline": 5,
+    "storm_report": 9,
+    "callable_lead_pins": 0,
+    "kml_points": 9
+   },
+   "archived_at": "2026-12-15T07:12:52-06:00"
+  },
+  {
    "key": "2026-12-14",
    "date": "2026-12-14",
    "label": "Mon 12/14/2026",
@@ -1184,6 +1200,6 @@
    "archived_at": "2026-10-19T18:06:09-05:00"
   }
  ],
- "latest": "2026-12-14",
+ "latest": "2026-12-15",
  "note": "Storm-Maps daily report archive. Root index.html is the latest report; each archive page has its own pins."
 }
