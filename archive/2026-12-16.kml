@@ -1,0 +1,3916 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Dec 16</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="37">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <Style id="8">
+                    <IconStyle id="9">
+                        <color>ff00ff00</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="10">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
+                <name>With contact</name>
+                <Placemark id="22">
+                    <name>Whiteface Mountain Ski Center (ORDA) (wind)</name>
+                    <description>Wind 77 mph Non-thunderstorm (measured gust) Whiteface Summit NY (0013Z 12/15) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: Olympic Regional Development Authority (ORDA) - Whiteface Mountain
+5021 State Route 86, Wilmington, NY
+41,898 SF footprint; built n/a in source
+2.21 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Whiteface Mountain Ski Center (ORDA)
+Op contact: General Inquiries
+Op phone: (518) 946-2223
+Op email: Ski@whiteface.com
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: VT/NY Secretary of State business lookup is an interactive/JS site (browser/CAPTCHA needed, not used); assessor/parcel owner not retrievable via free API
+1136 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=44.353645,-73.861558</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="21">
+                        <coordinates>-73.861558,44.353645,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="24">
+                    <name>Smugglers' Notch Resort - Mountainside Water Playground (wind)</name>
+                    <description>Wind 73 mph Non-thunderstorm (measured gust) 1 SE Underhill State Park VT (0450Z 12/15) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: Smugglers' Notch Resort
+120 Mogul Mouse Drive, Cambridge, VT
+23,267 SF footprint; built n/a in source
+4.92 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Smugglers' Notch Resort - Mountainside Water Playground
+Op contact: -
+Op phone: (802) 332-6854
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: VT/NY Secretary of State business lookup is an interactive/JS site (browser/CAPTCHA needed, not used); assessor/parcel owner not retrievable via free API
+1189 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=44.587311,-72.787216</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="23">
+                        <coordinates>-72.787216,44.587311,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="26">
+                    <name>Spruce Peak Arts (Spruce Peak Performing Arts Center) (wind)</name>
+                    <description>Wind 73 mph Non-thunderstorm (measured gust) 1 SE Underhill State Park VT (0450Z 12/15) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: Spruce Peak Arts
+122 Hourglass Drive, Stowe, VT
+17,153 SF footprint; built n/a in source
+2.08 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Spruce Peak Arts (Spruce Peak Performing Arts Center)
+Op contact: Box Office / general inquiries
+Op phone: 802-760-4634
+Op email: boxoffice@sprucepeakarts.org
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: VT/NY Secretary of State business lookup is an interactive/JS site (browser/CAPTCHA needed, not used); assessor/parcel owner not retrievable via free API
+1190 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=44.528883,-72.779567</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="25">
+                        <coordinates>-72.779567,44.528883,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="28">
+                    <name>Vail Resorts / Stowe Mountain Resort Employee Housing (wind)</name>
+                    <description>Wind 73 mph Non-thunderstorm (measured gust) 1 SE Underhill State Park VT (0450Z 12/15) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: Vail Resorts (Inn at the Mountain employee housing)
+5837 Mountain Road, Stowe, VT
+15,738 SF footprint; built n/a in source
+2.73 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Vail Resorts / Stowe Mountain Resort Employee Housing
+Op contact: -
+Op phone: 802-253-3000
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: VT/NY Secretary of State business lookup is an interactive/JS site (browser/CAPTCHA needed, not used); assessor/parcel owner not retrievable via free API
+1190 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=44.511279,-72.765971</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="27">
+                        <coordinates>-72.765971,44.511279,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="30">
+                    <name>Lake Mansfield Trout Club (wind)</name>
+                    <description>Wind 73 mph Non-thunderstorm (measured gust) 1 SE Underhill State Park VT (0450Z 12/15) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: Lake Mansfield Trout Club
+4400 Nebraska Valley Road, Stowe, VT
+11,244 SF footprint; built n/a in source
+3.26 mi from report
+Has contact (phone/email): Yes
+Owner contact: Dean Economu (D&amp;B listed contact)
+Owner phone: (802) 253-7565
+Owner email: -
+Operator / Tenant: Lake Mansfield Trout Club
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: VT/NY Secretary of State business lookup is an interactive/JS site (browser/CAPTCHA needed, not used); assessor/parcel owner not retrievable via free API
+1188 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=44.473259,-72.810948</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="29">
+                        <coordinates>-72.810948,44.473259,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="32">
+                    <name>Innsbruck Inn at Stowe (wind)</name>
+                    <description>Wind 73 mph Non-thunderstorm (measured gust) 1 SE Underhill State Park VT (0450Z 12/15) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: Innsbruck Inn at Stowe (Cashman-Childs Family)
+4361 Mountain Road, Stowe, VT
+10,172 SF footprint; built n/a in source
+3.99 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: 802-253-8582
+Owner email: reservations@innsbruckinn.com
+Operator / Tenant: Innsbruck Inn at Stowe
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: VT/NY Secretary of State business lookup is an interactive/JS site (browser/CAPTCHA needed, not used); assessor/parcel owner not retrievable via free API
+1191 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=44.498389,-72.744981</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="31">
+                        <coordinates>-72.744981,44.498389,0.0</coordinates>
+                    </Point>
+                </Placemark>
+            </Folder>
+            <Folder id="20">
+                <Style id="2">
+                    <IconStyle id="3">
+                        <color>ff0080ff</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="4">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
+                <name>No contact</name>
+                <Placemark id="34">
+                    <name>not identified (wind)</name>
+                    <description>Wind 73 mph Non-thunderstorm (measured gust) 1 SE Underhill State Park VT (0450Z 12/15) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: not identified
+69 Hourglass Drive, Stowe, VT
+30,061 SF footprint; built n/a in source
+2.07 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: VT/NY Secretary of State business lookup is an interactive/JS site (browser/CAPTCHA needed, not used); assessor/parcel owner not retrievable via free API
+1190 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=44.528123,-72.779481</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="33">
+                        <coordinates>-72.779481,44.528123,0.0</coordinates>
+                    </Point>
+                </Placemark>
+            </Folder>
+            <Placemark id="39">
+                <name>81 mph 7 S Chugwater WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 81 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="38">
+                    <coordinates>-104.85,41.65,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="41">
+                <name>77 mph Whiteface Summit NY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 77 mph measured non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); NY: no state license / licensed (can solicit) - LATE-FILED LSR</description>
+                <Point id="40">
+                    <coordinates>-73.9,44.37,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="43">
+                <name>76 mph 2 S Bordeaux WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 76 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="42">
+                    <coordinates>-104.94,41.93,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="45">
+                <name>75 mph 10 NW Natural Fort WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 75 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="44">
+                    <coordinates>-105.04,41.08,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="47">
+                <name>73 mph 3 SW Muddy Gap WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 73 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="46">
+                    <coordinates>-107.5,42.35,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="49">
+                <name>73 mph 7 N Bairoil WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 73 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="48">
+                    <coordinates>-107.57,42.34,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="51">
+                <name>73 mph 1 SE Underhill State Park VT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 73 mph measured non-thunderstorm gust; 6 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); VT: no state license / licensed (can solicit) - LATE-FILED LSR</description>
+                <Point id="50">
+                    <coordinates>-72.82,44.52,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="53">
+                <name>72 mph 1 S Livingston MT - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 72 mph measured non-thunderstorm gust; 44 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); MT: state license required, not held (missed opportunity; buildings counted, not researched)</description>
+                <Point id="52">
+                    <coordinates>-110.55,45.64,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="55">
+                <name>71 mph Wilkerson Pass (4BM ASOS/AWOS) CO - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 71 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); CO: no state license / licensed (can solicit)</description>
+                <Point id="54">
+                    <coordinates>-105.514,39.05,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="57">
+                <name>70 mph 12 NE Woods Landing WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 70 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="56">
+                    <coordinates>-105.92,41.27,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="59">
+                <name>69 mph Fort Bridger (FBR ASOS/AWOS) WY - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 69 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); WY: Armour licensed/registered (can solicit)</description>
+                <Point id="58">
+                    <coordinates>-110.4059,41.3941,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="61">
+                <name>69 mph 3 E Cannon Beach OR - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 69 mph measured non-thunderstorm gust; 14 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); OR: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="60">
+                    <coordinates>-123.9,45.89,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="63">
+                <name>68 mph Newport OR - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 68 mph measured non-thunderstorm gust; 90 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); OR: state license required, not held (missed opportunity; buildings counted, not researched) - LATE-FILED LSR</description>
+                <Point id="62">
+                    <coordinates>-124.06,44.62,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="35">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="36">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="64">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="65">
+            <Style id="68">
+                <IconStyle id="69">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="70">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="73">
+                <IconStyle id="74">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="75">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="78">
+                <IconStyle id="79">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="80">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="83">
+                <IconStyle id="84">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="85">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="88">
+                <IconStyle id="89">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="90">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="93">
+                <IconStyle id="94">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="95">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="98">
+                <IconStyle id="99">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="100">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="103">
+                <IconStyle id="104">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="105">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="108">
+                <IconStyle id="109">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="110">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="113">
+                <IconStyle id="114">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="115">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="118">
+                <IconStyle id="119">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="120">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="123">
+                <IconStyle id="124">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="125">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="128">
+                <IconStyle id="129">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="130">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="133">
+                <IconStyle id="134">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="135">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="138">
+                <IconStyle id="139">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="140">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="143">
+                <IconStyle id="144">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="145">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="148">
+                <IconStyle id="149">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="150">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="153">
+                <IconStyle id="154">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="155">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="158">
+                <IconStyle id="159">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="160">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="163">
+                <IconStyle id="164">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="165">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="168">
+                <IconStyle id="169">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="170">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="173">
+                <IconStyle id="174">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="175">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="178">
+                <IconStyle id="179">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="180">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="183">
+                <IconStyle id="184">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="185">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="188">
+                <IconStyle id="189">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="190">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="193">
+                <IconStyle id="194">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="195">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="198">
+                <IconStyle id="199">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="200">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="203">
+                <IconStyle id="204">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="205">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="208">
+                <IconStyle id="209">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="210">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="213">
+                <IconStyle id="214">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="215">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="218">
+                <IconStyle id="219">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="220">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="223">
+                <IconStyle id="224">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="225">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="228">
+                <IconStyle id="229">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="230">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="233">
+                <IconStyle id="234">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="235">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="238">
+                <IconStyle id="239">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="240">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="243">
+                <IconStyle id="244">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="245">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="248">
+                <IconStyle id="249">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="250">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="253">
+                <IconStyle id="254">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="255">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="258">
+                <IconStyle id="259">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="260">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="263">
+                <IconStyle id="264">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="265">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="268">
+                <IconStyle id="269">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="270">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="273">
+                <IconStyle id="274">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="275">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="278">
+                <IconStyle id="279">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="280">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="283">
+                <IconStyle id="284">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="285">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="288">
+                <IconStyle id="289">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="290">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="293">
+                <IconStyle id="294">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="295">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="298">
+                <IconStyle id="299">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="300">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="303">
+                <IconStyle id="304">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="305">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="308">
+                <IconStyle id="309">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="310">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="313">
+                <IconStyle id="314">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="315">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="318">
+                <IconStyle id="319">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="320">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="323">
+                <IconStyle id="324">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="325">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="328">
+                <IconStyle id="329">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="330">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="333">
+                <IconStyle id="334">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="335">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="338">
+                <IconStyle id="339">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="340">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="343">
+                <IconStyle id="344">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="345">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="348">
+                <IconStyle id="349">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="350">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="353">
+                <IconStyle id="354">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="355">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="358">
+                <IconStyle id="359">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="360">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="363">
+                <IconStyle id="364">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="365">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="368">
+                <IconStyle id="369">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="370">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="373">
+                <IconStyle id="374">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="375">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="378">
+                <IconStyle id="379">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="380">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="383">
+                <IconStyle id="384">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="385">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="388">
+                <IconStyle id="389">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="390">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="393">
+                <IconStyle id="394">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="395">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="398">
+                <IconStyle id="399">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="400">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="403">
+                <IconStyle id="404">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="405">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="408">
+                <IconStyle id="409">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="410">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="413">
+                <IconStyle id="414">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="415">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="418">
+                <IconStyle id="419">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="420">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="423">
+                <IconStyle id="424">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="425">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="428">
+                <IconStyle id="429">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="430">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="433">
+                <IconStyle id="434">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="435">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="438">
+                <IconStyle id="439">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="440">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="443">
+                <IconStyle id="444">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="445">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="448">
+                <IconStyle id="449">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="450">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="453">
+                <IconStyle id="454">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="455">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="458">
+                <IconStyle id="459">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="460">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="463">
+                <IconStyle id="464">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="465">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="468">
+                <IconStyle id="469">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="470">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="473">
+                <IconStyle id="474">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="475">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="478">
+                <IconStyle id="479">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="480">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="483">
+                <IconStyle id="484">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="485">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="488">
+                <IconStyle id="489">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="490">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="493">
+                <IconStyle id="494">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="495">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="498">
+                <IconStyle id="499">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="500">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="503">
+                <IconStyle id="504">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="505">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="508">
+                <IconStyle id="509">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="510">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="513">
+                <IconStyle id="514">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="515">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="518">
+                <IconStyle id="519">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="520">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="523">
+                <IconStyle id="524">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="525">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="528">
+                <IconStyle id="529">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="530">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="533">
+                <IconStyle id="534">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="535">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="538">
+                <IconStyle id="539">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="540">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="543">
+                <IconStyle id="544">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="545">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="548">
+                <IconStyle id="549">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="550">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="553">
+                <IconStyle id="554">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="555">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="558">
+                <IconStyle id="559">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="560">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="563">
+                <IconStyle id="564">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="565">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="568">
+                <IconStyle id="569">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="570">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="573">
+                <IconStyle id="574">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="575">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="578">
+                <IconStyle id="579">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="580">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="583">
+                <IconStyle id="584">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="585">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="588">
+                <IconStyle id="589">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="590">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="593">
+                <IconStyle id="594">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="595">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="598">
+                <IconStyle id="599">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="600">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="603">
+                <IconStyle id="604">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="605">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="608">
+                <IconStyle id="609">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="610">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="613">
+                <IconStyle id="614">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="615">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="618">
+                <IconStyle id="619">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="620">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="623">
+                <IconStyle id="624">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="625">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="628">
+                <IconStyle id="629">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="630">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="633">
+                <IconStyle id="634">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="635">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="638">
+                <IconStyle id="639">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="640">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="643">
+                <IconStyle id="644">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="645">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="648">
+                <IconStyle id="649">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="650">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="653">
+                <IconStyle id="654">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="655">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="658">
+                <IconStyle id="659">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="660">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="663">
+                <IconStyle id="664">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="665">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="668">
+                <IconStyle id="669">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="670">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="673">
+                <IconStyle id="674">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="675">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="678">
+                <IconStyle id="679">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="680">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="683">
+                <IconStyle id="684">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="685">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="688">
+                <IconStyle id="689">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="690">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="693">
+                <IconStyle id="694">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="695">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="698">
+                <IconStyle id="699">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="700">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="703">
+                <IconStyle id="704">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="705">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="708">
+                <IconStyle id="709">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="710">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="713">
+                <IconStyle id="714">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="715">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="718">
+                <IconStyle id="719">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="720">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="723">
+                <IconStyle id="724">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="725">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="728">
+                <IconStyle id="729">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="730">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="733">
+                <IconStyle id="734">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="735">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="738">
+                <IconStyle id="739">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="740">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="743">
+                <IconStyle id="744">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="745">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="748">
+                <IconStyle id="749">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="750">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="753">
+                <IconStyle id="754">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="755">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="758">
+                <IconStyle id="759">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="760">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="763">
+                <IconStyle id="764">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="765">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="768">
+                <IconStyle id="769">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="770">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="773">
+                <IconStyle id="774">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="775">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="778">
+                <IconStyle id="779">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="780">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="783">
+                <IconStyle id="784">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="785">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="788">
+                <IconStyle id="789">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="790">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="793">
+                <IconStyle id="794">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="795">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="798">
+                <IconStyle id="799">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="800">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="803">
+                <IconStyle id="804">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="805">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>No-license states (not researched) — 148</name>
+            <Placemark id="67">
+                <name>No-license MT: 2420 Park Street South, Livingston, MT</name>
+                <description>No-license state (not researched)
+2420 Park Street South, Livingston, MT
+MT · 45,528 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#68</styleUrl>
+                <Point id="66">
+                    <coordinates>-110.576295,45.638932,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="72">
+                <name>No-license MT: 422 South Main Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+422 South Main Street, Livingston, MT
+MT · 14,985 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#73</styleUrl>
+                <Point id="71">
+                    <coordinates>-110.556452,45.657715,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="77">
+                <name>No-license MT: 1409 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1409 West Park Street, Livingston, MT
+MT · 15,500 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#78</styleUrl>
+                <Point id="76">
+                    <coordinates>-110.571593,45.649779,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="82">
+                <name>No-license MT: 2221 Willow Drive, Livingston, MT</name>
+                <description>No-license state (not researched)
+2221 Willow Drive, Livingston, MT
+MT · 16,151 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#83</styleUrl>
+                <Point id="81">
+                    <coordinates>-110.576982,45.641882,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="87">
+                <name>No-license MT: 11 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+11 Business Park Road, Livingston, MT
+MT · 16,802 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#88</styleUrl>
+                <Point id="86">
+                    <coordinates>-110.511327,45.682578,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="92">
+                <name>No-license MT: 2222 Willow Drive, Livingston, MT</name>
+                <description>No-license state (not researched)
+2222 Willow Drive, Livingston, MT
+MT · 16,811 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#93</styleUrl>
+                <Point id="91">
+                    <coordinates>-110.578652,45.641889,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="97">
+                <name>No-license MT: 29 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+29 Business Park Road, Livingston, MT
+MT · 11,952 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#98</styleUrl>
+                <Point id="96">
+                    <coordinates>-110.512844,45.680655,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="102">
+                <name>No-license MT: 6 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+6 Business Park Road, Livingston, MT
+MT · 10,777 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#103</styleUrl>
+                <Point id="101">
+                    <coordinates>-110.513367,45.683207,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="107">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 12,548 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#108</styleUrl>
+                <Point id="106">
+                    <coordinates>-110.547802,45.659517,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="112">
+                <name>No-license MT: 47 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+47 Business Park Road, Livingston, MT
+MT · 12,424 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#113</styleUrl>
+                <Point id="111">
+                    <coordinates>-110.514242,45.678373,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="117">
+                <name>No-license MT: 5242 United States Highway 89 South, Livingston, M</name>
+                <description>No-license state (not researched)
+5242 United States Highway 89 South, Livingston, MT
+MT · 16,880 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#118</styleUrl>
+                <Point id="116">
+                    <coordinates>-110.575091,45.635097,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="122">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 11,244 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#123</styleUrl>
+                <Point id="121">
+                    <coordinates>-110.510179,45.681411,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="127">
+                <name>No-license MT: 7 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+7 Business Park Road, Livingston, MT
+MT · 20,386 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#128</styleUrl>
+                <Point id="126">
+                    <coordinates>-110.51208,45.683174,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="132">
+                <name>No-license MT: 5237 United States Highway 89 South, Livingston, M</name>
+                <description>No-license state (not researched)
+5237 United States Highway 89 South, Livingston, MT
+MT · 11,637 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#133</styleUrl>
+                <Point id="131">
+                    <coordinates>-110.576765,45.63447,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="137">
+                <name>No-license MT: 1415 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1415 West Park Street, Livingston, MT
+MT · 13,223 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#138</styleUrl>
+                <Point id="136">
+                    <coordinates>-110.571542,45.649377,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="142">
+                <name>No-license MT: 1110 East Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1110 East Park Street, Livingston, MT
+MT · 18,128 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#143</styleUrl>
+                <Point id="141">
+                    <coordinates>-110.548788,45.668755,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="147">
+                <name>No-license MT: 33 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+33 Business Park Road, Livingston, MT
+MT · 11,219 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#148</styleUrl>
+                <Point id="146">
+                    <coordinates>-110.512433,45.679807,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="152">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 11,837 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#153</styleUrl>
+                <Point id="151">
+                    <coordinates>-110.572106,45.656015,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="157">
+                <name>No-license MT: 504 South 13th Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+504 South 13th Street, Livingston, MT
+MT · 34,373 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#158</styleUrl>
+                <Point id="156">
+                    <coordinates>-110.56933,45.649309,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="162">
+                <name>No-license MT: 6 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+6 Business Park Road, Livingston, MT
+MT · 10,232 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#163</styleUrl>
+                <Point id="161">
+                    <coordinates>-110.513272,45.683077,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="167">
+                <name>No-license MT: 1106 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1106 West Park Street, Livingston, MT
+MT · 52,873 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#168</styleUrl>
+                <Point id="166">
+                    <coordinates>-110.572886,45.654789,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="172">
+                <name>No-license MT: 320 Alpenglow Lane, Livingston, MT</name>
+                <description>No-license state (not researched)
+320 Alpenglow Lane, Livingston, MT
+MT · 66,506 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#173</styleUrl>
+                <Point id="171">
+                    <coordinates>-110.526747,45.675209,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="177">
+                <name>No-license MT: 1217 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1217 West Park Street, Livingston, MT
+MT · 46,603 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#178</styleUrl>
+                <Point id="176">
+                    <coordinates>-110.570828,45.652391,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="182">
+                <name>No-license MT: 46 View Vista Drive, Livingston, MT</name>
+                <description>No-license state (not researched)
+46 View Vista Drive, Livingston, MT
+MT · 16,675 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#183</styleUrl>
+                <Point id="181">
+                    <coordinates>-110.546918,45.660337,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="187">
+                <name>No-license MT: 2120 Park Street South, Livingston, MT</name>
+                <description>No-license state (not researched)
+2120 Park Street South, Livingston, MT
+MT · 47,526 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#188</styleUrl>
+                <Point id="186">
+                    <coordinates>-110.575782,45.642286,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="192">
+                <name>No-license MT: 3 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+3 Business Park Road, Livingston, MT
+MT · 10,060 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#193</styleUrl>
+                <Point id="191">
+                    <coordinates>-110.512103,45.683986,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="197">
+                <name>No-license MT: 207 Antelope Drive, Livingston, MT</name>
+                <description>No-license state (not researched)
+207 Antelope Drive, Livingston, MT
+MT · 23,686 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#198</styleUrl>
+                <Point id="196">
+                    <coordinates>-110.608622,45.652179,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="202">
+                <name>No-license MT: 1 Glassybaby Lane, Livingston, MT</name>
+                <description>No-license state (not researched)
+1 Glassybaby Lane, Livingston, MT
+MT · 58,411 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#203</styleUrl>
+                <Point id="201">
+                    <coordinates>-110.507245,45.688416,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="207">
+                <name>No-license MT: 924 East Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+924 East Park Street, Livingston, MT
+MT · 13,962 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#208</styleUrl>
+                <Point id="206">
+                    <coordinates>-110.550877,45.667407,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="212">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 12,424 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#213</styleUrl>
+                <Point id="211">
+                    <coordinates>-110.511905,45.679478,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="217">
+                <name>No-license MT: 107 North M Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+107 North M Street, Livingston, MT
+MT · 12,745 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#218</styleUrl>
+                <Point id="216">
+                    <coordinates>-110.548288,45.668338,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="222">
+                <name>No-license MT: 322 South Main Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+322 South Main Street, Livingston, MT
+MT · 39,779 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#223</styleUrl>
+                <Point id="221">
+                    <coordinates>-110.55777,45.658869,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="227">
+                <name>No-license MT: 21 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+21 Business Park Road, Livingston, MT
+MT · 14,483 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#228</styleUrl>
+                <Point id="226">
+                    <coordinates>-110.510415,45.681538,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="232">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 11,147 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#233</styleUrl>
+                <Point id="231">
+                    <coordinates>-110.505949,45.691019,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="237">
+                <name>No-license MT: 5237 United States Highway 89 South, Livingston, M</name>
+                <description>No-license state (not researched)
+5237 United States Highway 89 South, Livingston, MT
+MT · 15,512 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#238</styleUrl>
+                <Point id="236">
+                    <coordinates>-110.576804,45.633726,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="242">
+                <name>No-license MT: 704 East Gallatin Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+704 East Gallatin Street, Livingston, MT
+MT · 11,716 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#243</styleUrl>
+                <Point id="241">
+                    <coordinates>-110.558071,45.666866,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="247">
+                <name>No-license MT: 704 East Gallatin Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+704 East Gallatin Street, Livingston, MT
+MT · 39,218 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#248</styleUrl>
+                <Point id="246">
+                    <coordinates>-110.558069,45.668071,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="252">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 10,087 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#253</styleUrl>
+                <Point id="251">
+                    <coordinates>-110.513394,45.680234,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="257">
+                <name>No-license MT: 1313 West Park Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+1313 West Park Street, Livingston, MT
+MT · 29,268 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#258</styleUrl>
+                <Point id="256">
+                    <coordinates>-110.571405,45.651243,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="262">
+                <name>No-license MT: 110 North N Street, Livingston, MT</name>
+                <description>No-license state (not researched)
+110 North N Street, Livingston, MT
+MT · 13,608 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#263</styleUrl>
+                <Point id="261">
+                    <coordinates>-110.546427,45.669227,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="267">
+                <name>No-license MT: 100 Pfl Way, Livingston, MT</name>
+                <description>No-license state (not researched)
+100 Pfl Way, Livingston, MT
+MT · 93,477 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#268</styleUrl>
+                <Point id="266">
+                    <coordinates>-110.60621,45.652084,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="272">
+                <name>No-license MT: 29 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+29 Business Park Road, Livingston, MT
+MT · 11,952 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#273</styleUrl>
+                <Point id="271">
+                    <coordinates>-110.513036,45.680502,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="277">
+                <name>No-license MT: 21 Business Park Road, Livingston, MT</name>
+                <description>No-license state (not researched)
+21 Business Park Road, Livingston, MT
+MT · 14,011 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#278</styleUrl>
+                <Point id="276">
+                    <coordinates>-110.510519,45.681701,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="282">
+                <name>No-license MT: no street address in source, near 1 S Livingston (</name>
+                <description>No-license state (not researched)
+no street address in source, near 1 S Livingston (Park Co., MT)
+MT · 10,898 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#283</styleUrl>
+                <Point id="281">
+                    <coordinates>-110.514888,45.680118,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="287">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 17,825 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#288</styleUrl>
+                <Point id="286">
+                    <coordinates>-124.05121,44.635301,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="292">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,232 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#293</styleUrl>
+                <Point id="291">
+                    <coordinates>-124.052698,44.643785,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="297">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,439 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#298</styleUrl>
+                <Point id="296">
+                    <coordinates>-124.046225,44.615138,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="302">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 17,970 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#303</styleUrl>
+                <Point id="301">
+                    <coordinates>-124.063726,44.59296,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="307">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,220 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#308</styleUrl>
+                <Point id="306">
+                    <coordinates>-124.010578,44.608191,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="312">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,398 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#313</styleUrl>
+                <Point id="311">
+                    <coordinates>-124.039779,44.630114,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="317">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,807 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#318</styleUrl>
+                <Point id="316">
+                    <coordinates>-124.057762,44.603145,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="322">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,334 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#323</styleUrl>
+                <Point id="321">
+                    <coordinates>-124.054903,44.603842,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="327">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,323 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#328</styleUrl>
+                <Point id="326">
+                    <coordinates>-124.055025,44.633747,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="332">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 30,546 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#333</styleUrl>
+                <Point id="331">
+                    <coordinates>-124.052261,44.63838,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="337">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 25,605 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#338</styleUrl>
+                <Point id="336">
+                    <coordinates>-124.052297,44.647757,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="342">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,384 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#343</styleUrl>
+                <Point id="341">
+                    <coordinates>-124.042187,44.636659,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="347">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 13,859 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#348</styleUrl>
+                <Point id="346">
+                    <coordinates>-124.039839,44.637813,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="352">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,055 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#353</styleUrl>
+                <Point id="351">
+                    <coordinates>-124.055544,44.652372,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="357">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 23,677 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#358</styleUrl>
+                <Point id="356">
+                    <coordinates>-124.054951,44.603332,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="362">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,928 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#363</styleUrl>
+                <Point id="361">
+                    <coordinates>-124.059044,44.690986,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="367">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 21,179 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#368</styleUrl>
+                <Point id="366">
+                    <coordinates>-124.046822,44.614719,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="372">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 13,614 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#373</styleUrl>
+                <Point id="371">
+                    <coordinates>-124.045674,44.63598,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="377">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 17,607 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#378</styleUrl>
+                <Point id="376">
+                    <coordinates>-124.060986,44.674741,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="382">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 13,653 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#383</styleUrl>
+                <Point id="381">
+                    <coordinates>-124.06189,44.677009,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="387">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 18,443 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#388</styleUrl>
+                <Point id="386">
+                    <coordinates>-124.056133,44.633095,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="392">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,044 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#393</styleUrl>
+                <Point id="391">
+                    <coordinates>-124.055156,44.629004,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="397">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,844 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#398</styleUrl>
+                <Point id="396">
+                    <coordinates>-124.04998,44.63603,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="402">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,172 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#403</styleUrl>
+                <Point id="401">
+                    <coordinates>-124.049428,44.613983,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="407">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 97,462 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#408</styleUrl>
+                <Point id="406">
+                    <coordinates>-124.051546,44.619996,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="412">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 13,983 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#413</styleUrl>
+                <Point id="411">
+                    <coordinates>-124.043174,44.622596,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="417">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,836 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#418</styleUrl>
+                <Point id="416">
+                    <coordinates>-124.051712,44.637317,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="422">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 110,486 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#423</styleUrl>
+                <Point id="421">
+                    <coordinates>-124.054392,44.65663,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="427">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 13,699 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#428</styleUrl>
+                <Point id="426">
+                    <coordinates>-124.053861,44.644861,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="432">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,648 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#433</styleUrl>
+                <Point id="431">
+                    <coordinates>-124.043958,44.654177,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="437">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,613 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#438</styleUrl>
+                <Point id="436">
+                    <coordinates>-124.041275,44.638969,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="442">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 17,976 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#443</styleUrl>
+                <Point id="441">
+                    <coordinates>-124.048341,44.620355,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="447">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 18,455 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#448</styleUrl>
+                <Point id="446">
+                    <coordinates>-124.051958,44.640639,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="452">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,942 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#453</styleUrl>
+                <Point id="451">
+                    <coordinates>-124.043259,44.637126,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="457">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 14,283 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#458</styleUrl>
+                <Point id="456">
+                    <coordinates>-124.054851,44.606409,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="462">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,377 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#463</styleUrl>
+                <Point id="461">
+                    <coordinates>-124.055017,44.634408,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="467">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,542 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#468</styleUrl>
+                <Point id="466">
+                    <coordinates>-124.055803,44.6028,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="472">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 17,607 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#473</styleUrl>
+                <Point id="471">
+                    <coordinates>-124.011986,44.593491,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="477">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 24,988 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#478</styleUrl>
+                <Point id="476">
+                    <coordinates>-124.054057,44.64131,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="482">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 13,266 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#483</styleUrl>
+                <Point id="481">
+                    <coordinates>-124.05472,44.645889,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="487">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 19,917 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#488</styleUrl>
+                <Point id="486">
+                    <coordinates>-124.057822,44.633813,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="492">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,361 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#493</styleUrl>
+                <Point id="491">
+                    <coordinates>-124.041559,44.630803,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="497">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,722 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#498</styleUrl>
+                <Point id="496">
+                    <coordinates>-124.065799,44.682083,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="502">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,830 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#503</styleUrl>
+                <Point id="501">
+                    <coordinates>-124.054762,44.604028,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="507">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 21,797 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#508</styleUrl>
+                <Point id="506">
+                    <coordinates>-124.053789,44.640561,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="512">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,355 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#513</styleUrl>
+                <Point id="511">
+                    <coordinates>-124.048622,44.63538,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="517">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 20,217 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#518</styleUrl>
+                <Point id="516">
+                    <coordinates>-124.060642,44.679947,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="522">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,976 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#523</styleUrl>
+                <Point id="521">
+                    <coordinates>-124.052414,44.610473,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="527">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 18,891 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#528</styleUrl>
+                <Point id="526">
+                    <coordinates>-124.035678,44.626904,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="532">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 14,876 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#533</styleUrl>
+                <Point id="531">
+                    <coordinates>-124.054132,44.629739,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="537">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,431 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#538</styleUrl>
+                <Point id="536">
+                    <coordinates>-124.057127,44.604126,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="542">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 38,084 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#543</styleUrl>
+                <Point id="541">
+                    <coordinates>-124.054023,44.63744,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="547">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 25,699 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#548</styleUrl>
+                <Point id="546">
+                    <coordinates>-124.054672,44.60301,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="552">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,083 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#553</styleUrl>
+                <Point id="551">
+                    <coordinates>-124.049411,44.609557,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="557">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,184 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#558</styleUrl>
+                <Point id="556">
+                    <coordinates>-124.05708,44.602843,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="562">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,627 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#563</styleUrl>
+                <Point id="561">
+                    <coordinates>-124.051117,44.636661,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="567">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,972 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#568</styleUrl>
+                <Point id="566">
+                    <coordinates>-124.053671,44.649442,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="572">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 43,439 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#573</styleUrl>
+                <Point id="571">
+                    <coordinates>-124.054088,44.635738,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="577">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 16,587 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#578</styleUrl>
+                <Point id="576">
+                    <coordinates>-124.048472,44.635879,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="582">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 34,730 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#583</styleUrl>
+                <Point id="581">
+                    <coordinates>-124.060223,44.691045,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="587">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,008 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#588</styleUrl>
+                <Point id="586">
+                    <coordinates>-124.055663,44.607007,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="592">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 13,995 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#593</styleUrl>
+                <Point id="591">
+                    <coordinates>-124.05061,44.614211,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="597">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 20,005 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#598</styleUrl>
+                <Point id="596">
+                    <coordinates>-124.052432,44.649474,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="602">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,509 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#603</styleUrl>
+                <Point id="601">
+                    <coordinates>-124.062239,44.627045,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="607">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,195 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#608</styleUrl>
+                <Point id="606">
+                    <coordinates>-124.04133,44.635603,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="612">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 13,066 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#613</styleUrl>
+                <Point id="611">
+                    <coordinates>-124.046166,44.615931,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="617">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 26,365 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#618</styleUrl>
+                <Point id="616">
+                    <coordinates>-124.053761,44.645988,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="622">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 33,855 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#623</styleUrl>
+                <Point id="621">
+                    <coordinates>-124.057445,44.633119,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="627">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 10,329 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#628</styleUrl>
+                <Point id="626">
+                    <coordinates>-124.058441,44.632558,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="632">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,715 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#633</styleUrl>
+                <Point id="631">
+                    <coordinates>-124.054775,44.644128,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="637">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,321 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#638</styleUrl>
+                <Point id="636">
+                    <coordinates>-124.05988,44.626383,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="642">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 17,789 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#643</styleUrl>
+                <Point id="641">
+                    <coordinates>-124.054755,44.602671,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="647">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 22,660 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#648</styleUrl>
+                <Point id="646">
+                    <coordinates>-124.053946,44.652516,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="652">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,990 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#653</styleUrl>
+                <Point id="651">
+                    <coordinates>-124.061169,44.639031,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="657">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 33,940 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#658</styleUrl>
+                <Point id="656">
+                    <coordinates>-124.047546,44.636636,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="662">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 17,162 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#663</styleUrl>
+                <Point id="661">
+                    <coordinates>-124.053759,44.651876,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="667">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 19,763 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#668</styleUrl>
+                <Point id="666">
+                    <coordinates>-124.044663,44.636756,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="672">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,960 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#673</styleUrl>
+                <Point id="671">
+                    <coordinates>-124.049852,44.612623,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="677">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 19,666 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#678</styleUrl>
+                <Point id="676">
+                    <coordinates>-124.04855,44.636769,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="682">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 59,142 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#683</styleUrl>
+                <Point id="681">
+                    <coordinates>-124.049643,44.610232,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="687">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,683 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#688</styleUrl>
+                <Point id="686">
+                    <coordinates>-124.053997,44.604992,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="692">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,258 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#693</styleUrl>
+                <Point id="691">
+                    <coordinates>-124.052103,44.64352,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="697">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 18,188 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#698</styleUrl>
+                <Point id="696">
+                    <coordinates>-124.052287,44.644448,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="702">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 15,772 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#703</styleUrl>
+                <Point id="701">
+                    <coordinates>-124.041911,44.639196,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="707">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 14,919 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#708</styleUrl>
+                <Point id="706">
+                    <coordinates>-124.052581,44.63582,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="712">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 126,316 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#713</styleUrl>
+                <Point id="711">
+                    <coordinates>-124.051123,44.650978,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="717">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 11,044 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#718</styleUrl>
+                <Point id="716">
+                    <coordinates>-124.05598,44.635173,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="722">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 20,102 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#723</styleUrl>
+                <Point id="721">
+                    <coordinates>-124.062003,44.636132,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="727">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 12,981 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#728</styleUrl>
+                <Point id="726">
+                    <coordinates>-124.053852,44.605323,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="732">
+                <name>No-license OR: no street address in source, near Newport (Lincoln</name>
+                <description>No-license state (not researched)
+no street address in source, near Newport (Lincoln Co., OR)
+OR · 20,150 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#733</styleUrl>
+                <Point id="731">
+                    <coordinates>-124.060257,44.691098,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="737">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 10,133 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#738</styleUrl>
+                <Point id="736">
+                    <coordinates>-123.961139,45.897226,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="742">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 16,675 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#743</styleUrl>
+                <Point id="741">
+                    <coordinates>-123.920524,45.941496,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="747">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 12,960 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#748</styleUrl>
+                <Point id="746">
+                    <coordinates>-123.919442,45.942565,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="752">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 24,582 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#753</styleUrl>
+                <Point id="751">
+                    <coordinates>-123.961235,45.898724,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="757">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 20,295 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#758</styleUrl>
+                <Point id="756">
+                    <coordinates>-123.96128,45.897786,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="762">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 18,088 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#763</styleUrl>
+                <Point id="761">
+                    <coordinates>-123.959028,45.901567,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="767">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 11,371 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#768</styleUrl>
+                <Point id="766">
+                    <coordinates>-123.959457,45.871985,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="772">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 19,843 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#773</styleUrl>
+                <Point id="771">
+                    <coordinates>-123.959191,45.900187,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="777">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 13,805 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#778</styleUrl>
+                <Point id="776">
+                    <coordinates>-123.921722,45.942389,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="782">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 11,437 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#783</styleUrl>
+                <Point id="781">
+                    <coordinates>-123.960439,45.898144,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="787">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 14,453 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#788</styleUrl>
+                <Point id="786">
+                    <coordinates>-123.960638,45.896163,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="792">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 12,836 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#793</styleUrl>
+                <Point id="791">
+                    <coordinates>-123.920996,45.942418,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="797">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 10,033 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#798</styleUrl>
+                <Point id="796">
+                    <coordinates>-123.960502,45.899158,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="802">
+                <name>No-license OR: no street address in source, near 3 E Cannon Beach</name>
+                <description>No-license state (not researched)
+no street address in source, near 3 E Cannon Beach (Clatsop Co., OR)
+OR · 14,867 SF
+69 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#803</styleUrl>
+                <Point id="801">
+                    <coordinates>-123.958028,45.900263,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="806">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="807">
+            <name>Social Media — 0 (0 with phone/email)</name>
+        </Folder>
+    </Document>
+</kml>
