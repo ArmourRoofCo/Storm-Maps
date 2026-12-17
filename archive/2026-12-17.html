@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <base href="../"><!-- SM-ARCHIVE-BASE: lets callstatus.js and called.json resolve from the site root -->
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ffc9a9050f76aabeb9a27c9c59a59a35 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    
+                    <style>
+                        .foliumpopup {
+                            margin: auto;
+                        }
+                       .foliumpopup table{
+                            margin: auto;
+                        }
+                        .foliumpopup tr{
+                            text-align: left;
+                        }
+                        .foliumpopup th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.css"/>
+</head>
+<body>
+    
+    <div style="position:fixed;bottom:30px;left:30px;z-index:9999;background:white;padding:8px;border:1px solid #888;font-size:13px;max-width:330px"><b>Storm leads Dec 17 (68 mph)</b><br><span style="color:#00b300">&#9679;</span> Building – has contact (phone and/or email)<br><span style="color:#ff8c00">&#9679;</span> Building – no phone or email found<br><span style="color:red">&#9679;</span> 2in+ hail ground report · <span style="color:red">&#9711;</span> 5-mile lead radius (report-based)<br><span style="color:#6a1b9a">&#9679;</span> 68+ mph wind gust report<br><span style="color:#1565c0">&#9679;</span> rain report/gauge over 2in · <span style="color:#1565c0">&#9711;</span> 2-mile lead radius · dashed blue = MRMS QPE 2in+ radar estimate (unconfirmed)<br><span style="display:inline-block;width:14px;height:9px;background:rgba(128,0,128,.15);border:1.5px dashed purple"></span> 2in+ radar hail swath (MRMS MESH) – Radar estimate (unconfirmed)<br><b>Report basis</b> <small>(confirmed always rank first)</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#555;border:2px solid #555"></span> Solid = confirmed ground report (measured, or spotter/public)<br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:rgba(85,85,85,.3);border:2px dashed #555"></span> <span style="display:inline-block;width:14px;height:9px;background:rgba(128,0,128,.15);border:1.5px dashed purple"></span> Light / dashed = Radar estimate (unconfirmed)<br><b>Can solicit?</b> <small>(state license — general info, not legal advice)</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#00b300;border:3px solid #c62828"></span> <span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#ff8c00;border:3px solid #c62828"></span> Red ring = do not solicit (state license required / pending)<br><small>Fill color still means contact: <span style="color:#00b300">green</span> = has phone/email · <span style="color:#ff8c00">orange</span> = none. Use the “Can solicit only” layer to hide No pins.</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#bdbdbd;border:2px solid #9e9e9e"></span> No-license states (not researched) — counts only, layer off by default<br><span style="color:#d4a017;font-size:15px;text-shadow:0 0 1px #000">&#9733;</span> Our Assets (HailTrace prior lead/customer/bid) <small>– dashed ring = low-precision location</small><br><span style="display:inline-block;width:11px;height:11px;background:#1a3d8f;border:2px solid #00b300;border-radius:2px"></span> <span style="display:inline-block;width:11px;height:11px;background:#1a3d8f;border:2px solid #ff8c00;border-radius:2px"></span> Bid Requests (square “B”)<br><span style="display:inline-block;width:11px;height:11px;background:#7b2cbf;border:2px solid #00b300;border-radius:50%"></span> <span style="display:inline-block;width:11px;height:11px;background:#7b2cbf;border:2px solid #ff8c00;border-radius:50%"></span> Social Media (round “S”)<br><small>Ring/pin color: <span style="color:#00b300">green</span> = has phone and/or email · <span style="color:#ff8c00">orange</span> = no phone or email</small><br><b>Assets hit:</b> 0 (HailTrace)<br><b>This report:</b> 6 solicitable storm buildings; 0 no-license (layer off by default); hail 0 reports 2in+ + 0 MESH swaths; wind 7 gust sites (thunderstorm 0 / non-thunderstorm 7); rain 0 over 2in within 180 miles<br>Rain check: within 180 miles of Omaha<br><i>Contacts only: untick the 'no contact' layers. Solicit only: enable 'Can solicit only'. Grey layer: no-license states not researched.</i></div>
+    <script src="callstatus.js"></script>
+    
+            <div class="folium-map" id="map_ffc9a9050f76aabeb9a27c9c59a59a35" ></div>
+        
+<!-- SM-DATEPICKER:BEGIN -->
+<div id="sm-datepick" style="position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:10000;background:#fff;border:1px solid #888;border-radius:4px;padding:4px 8px;font:13px sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.3);max-width:92vw">
+ <label for="sm-date-sel"><b>Report date:</b></label>
+ <select id="sm-date-sel" style="font:13px sans-serif;max-width:60vw"></select>
+ <span id="sm-date-note" style="color:#b3261e;margin-left:4px"></span>
+</div>
+<script>
+(function(){
+  var C={"date": "2026-12-17", "key": "2026-12-17", "label": "Thu 12/17/2026", "live": "https://armourroofco.github.io/Storm-Maps/"};
+  var sel=document.getElementById('sm-date-sel'), note=document.getElementById('sm-date-note');
+  function opt(v,t,s){var o=document.createElement('option');o.value=v;o.textContent=t;if(s)o.selected=true;sel.appendChild(o);}
+  function only(){sel.innerHTML='';opt('',C.label,true);sel.disabled=true;note.innerHTML=' <a href="'+C.live+'" target="_blank">open live map for other dates</a>';}
+  function build(j,base){
+    var L=j.dates||[];if(!L.length){only();return;}
+    sel.innerHTML='';sel.disabled=false;note.innerHTML='';var have=false;
+    L.forEach(function(e){var t=e.label+(e.key===j.latest?' \u2014 latest':'')+(e.summary?' \u00b7 '+e.summary:'');
+      var s=e.key===C.key;have=have||s;opt(e.key,t,s);});
+    if(!have)opt(C.key,C.label+' (this file)',true);
+    sel.onchange=function(){var k=sel.value;var e=L.filter(function(x){return x.key===k;})[0];if(!e)return;
+      window.location.href=(k===j.latest)?(base||'./'):(base+e.file);};
+    if(C.key!==j.latest){note.innerHTML=' archived report \u00b7 <a href="'+(base||'./')+'">back to latest</a>';}
+    // ?date=YYYY-MM-DD on the live root jumps to that archived day
+    var q=(location.search.match(/[?&]date=([0-9A-Za-z-]+)/)||[])[1];
+    if(q&&q!==C.key){var e=L.filter(function(x){return x.key===q;})[0];if(e&&q!==j.latest)location.replace(base+e.file);}
+  }
+  function get(u){return fetch(u+(u.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json();});}
+  var onLive=/^https?:$/.test(location.protocol);
+  only();
+  (onLive?get('archive/index.json').then(function(j){build(j,'');}):Promise.reject())
+   .catch(function(){return get(C.live+'archive/index.json').then(function(j){build(j,C.live);});})
+   .catch(function(){only();});
+})();
+</script>
+<!-- SM-DATEPICKER:END -->
+<!-- SM-COLLAPSE:BEGIN -->
+<style id="sm-collapse-css">
+.sm-fold-btn{display:block;width:100%;box-sizing:border-box;margin:0;font:bold 13px/1.2 sans-serif;color:#fff;background:#1a3d8f;border:0;border-radius:3px;padding:7px 10px;min-height:32px;cursor:pointer;text-align:left;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.sm-fold-btn:focus-visible{outline:2px solid #ff8c00;outline-offset:1px}
+.leaflet-control-layers.sm-fold-host{padding:4px}
+.leaflet-control-layers.sm-fold-host .sm-fold-btn{margin-bottom:4px}
+.leaflet-control-layers.sm-folded>:not(.sm-fold-btn){display:none!important}
+.leaflet-control-layers.sm-folded .sm-fold-btn{margin-bottom:0}
+.sm-legend-host .sm-fold-btn{margin:-4px -4px 6px -4px;width:calc(100% + 8px)}
+.sm-legend-host.sm-folded{padding:4px!important;max-width:none!important;width:auto!important}
+.sm-legend-host.sm-folded .sm-fold-btn{margin:0;width:auto}
+.sm-legend-host.sm-folded>.sm-fold-body{display:none!important}
+@media (max-width:767px){
+ .leaflet-control-layers.sm-fold-host .leaflet-control-layers-list{max-height:55vh;overflow-y:auto}
+ .sm-legend-host{left:10px!important;bottom:20px!important;max-width:calc(100vw - 20px)!important;box-sizing:border-box}
+ .sm-legend-host>.sm-fold-body{max-height:45vh;overflow-y:auto}
+}
+</style>
+<script>
+(function(){
+  var NARROW=768, K_F='sm.filters.open', K_L='sm.legend.open';
+  function get(k){try{var v=localStorage.getItem(k);return v===null?null:v==='1';}catch(e){return null;}}
+  function put(k,v){try{localStorage.setItem(k,v?'1':'0');}catch(e){}}
+  function dflt(k){var v=get(k);return v===null?window.innerWidth>=NARROW:v;}
+  function makeBtn(name,key,hosts){
+    var b=document.createElement('button');b.type='button';b.className='sm-fold-btn';
+    function set(open,save){
+      hosts.forEach(function(h){h.classList.toggle('sm-folded',!open);});
+      b.textContent=name+(open?' \u25BE':' \u25B8');b.setAttribute('aria-expanded',open?'true':'false');
+      b.title=(open?'Hide ':'Show ')+name.toLowerCase();
+      if(save)put(key,open);
+      clearPicker();
+    }
+    b.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();
+      set(hosts[0].classList.contains('sm-folded'),true);});
+    b._smSet=set;return b;
+  }
+  function stopMap(el){if(window.L&&L.DomEvent){L.DomEvent.disableClickPropagation(el);L.DomEvent.disableScrollPropagation(el);}}
+  function setupFilters(){
+    var cs=[].slice.call(document.querySelectorAll('.leaflet-control-layers')).filter(function(c){return !c.classList.contains('sm-fold-host');});
+    if(!cs.length)return false;
+    cs.forEach(function(c,i){
+      c.classList.add('sm-fold-host');
+      var b=makeBtn(cs.length>1?'Filters '+(i+1):'Filters',K_F,[c]);
+      b.id=i?'sm-filters-btn-'+(i+1):'sm-filters-btn';
+      c.insertBefore(b,c.firstChild);b._smSet(dflt(K_F),false);
+    });
+    return true;
+  }
+  function setupLegends(){
+    var ds=[].slice.call(document.querySelectorAll('div[style]')).filter(function(d){
+      var s=(d.getAttribute('style')||'').replace(/\s+/g,'').toLowerCase();
+      return s.indexOf('position:fixed')>=0 && !d.closest('#sm-datepick') && d.id!=='sm-datepick' &&
+             !d.classList.contains('sm-legend-host') && !d.closest('.leaflet-container') && d.title!=='Gray markers have been called';
+    });
+    ds.forEach(function(d,i){
+      d.classList.add('sm-legend-host');
+      var body=document.createElement('div');body.className='sm-fold-body';
+      while(d.firstChild)body.appendChild(d.firstChild);
+      var b=makeBtn(ds.length>1?'Legend '+(i+1):'Legend',K_L,[d]);
+      b.id=i?'sm-legend-btn-'+(i+1):'sm-legend-btn';
+      d.appendChild(b);d.appendChild(body);stopMap(d);b._smSet(dflt(K_L),false);
+    });
+    return ds.length>0;
+  }
+  // keep the top map controls (Filters, zoom, search) clear of the centred date picker when they would overlap
+  function clearPicker(){
+    var p=document.getElementById('sm-datepick'),tops=document.querySelectorAll('.leaflet-top');
+    for(var i=0;i<tops.length;i++)tops[i].style.top='';
+    if(!p)return;var r=p.getBoundingClientRect();if(!r.height)return;
+    var narrow=window.innerWidth<NARROW,hits=[];
+    for(i=0;i<tops.length;i++){var hit=false;
+      [].slice.call(tops[i].children).forEach(function(c){var q=c.getBoundingClientRect();
+        if(q.width&&q.left<r.right&&q.right>r.left&&q.top<r.bottom)hit=true;});
+      hits.push(hit);}
+    var any=hits.some(function(h){return h;});
+    // on phones shift both top corners together so the right column never lands on the left search box
+    for(i=0;i<tops.length;i++)if(hits[i]||(narrow&&any))tops[i].style.top=Math.ceil(r.bottom+4-tops[i].getBoundingClientRect().top)+'px';
+  }
+  var tries=0,fOK=false,lDone=false;
+  function run(){
+    if(!lDone){lDone=true;setupLegends();}  // static legend HTML only (one pass; never the called-counter)
+    if(!fOK)fOK=setupFilters();
+    clearPicker();
+    if(!fOK&&++tries<40)setTimeout(run,250);
+  }
+  window.addEventListener('resize',clearPicker);
+  if(window.MutationObserver){var p=document.getElementById('sm-datepick');if(p)new MutationObserver(clearPicker).observe(p,{childList:true,subtree:true,characterData:true});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>
+<!-- SM-COLLAPSE:END -->
+</body>
+<script>
+    
+    
+            var map_ffc9a9050f76aabeb9a27c9c59a59a35 = L.map(
+                "map_ffc9a9050f76aabeb9a27c9c59a59a35",
+                {
+                    center: [41.2565, -95.9345],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a8f7289d1e4d827ea4e9a520650af12f = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri World Imagery",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a8f7289d1e4d827ea4e9a520650af12f.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var tile_layer_85286a6a7daa2e2b27f46697397dfcc7 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_85286a6a7daa2e2b27f46697397dfcc7.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var feature_group_93cdcd6905c9c636a98bf954f29aab8c = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_93cdcd6905c9c636a98bf954f29aab8c.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var feature_group_7c96da0d10b454247ec5a760a6f002f1 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_3e31203303da3f31f54e12d6a48394f5 = L.circleMarker(
+                [44.2708, -71.3035],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+        var popup_c0a62a5ec7b24fb667cf199fa899ab07 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_1a2da9af3238a2ce6cc1969ec2d82a6c = $(`<div id="html_1a2da9af3238a2ce6cc1969ec2d82a6c" style="width: 100.0%; height: 100.0%;"><b>119 mph – Mount Washington (MWN ASOS/AWOS) NH</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, ASOS/AWOS)<br>12/17 0120Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – No state license<br>119 mph measured non-thunderstorm gust, ASOS/AWOS station MWN daily max (2026-12-17T01:20:00Z, 7:20 PM CST 12/16); IEM ASOS daily max gust 103 kt (119 mph) station MWN, local time 20:20 EST 12/16. Not an LSR.<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 119 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); NH: no state commercial roofing license (can solicit)</div>`)[0];
+                popup_c0a62a5ec7b24fb667cf199fa899ab07.setContent(html_1a2da9af3238a2ce6cc1969ec2d82a6c);
+            
+        
+
+        circle_marker_3e31203303da3f31f54e12d6a48394f5.bindPopup(popup_c0a62a5ec7b24fb667cf199fa899ab07)
+        ;
+
+        
+    
+    
+            circle_marker_3e31203303da3f31f54e12d6a48394f5.bindTooltip(
+                `<div>
+                     119 mph Mount Washington (MWN ASOS/AWOS) NH (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_c6784fa99b730751395c3c976315becf_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_c6784fa99b730751395c3c976315becf_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_c6784fa99b730751395c3c976315becf = L.geoJson(null, {
+                onEachFeature: geo_json_c6784fa99b730751395c3c976315becf_onEachFeature,
+            
+                style: geo_json_c6784fa99b730751395c3c976315becf_styler,
+            ...{
+}
+        });
+
+        function geo_json_c6784fa99b730751395c3c976315becf_add (data) {
+            geo_json_c6784fa99b730751395c3c976315becf
+                .addData(data);
+        }
+            geo_json_c6784fa99b730751395c3c976315becf_add({"features": [{"geometry": {"coordinates": [[[-71.20230048602821, 44.2708], [-71.20278778934863, 44.27790269132823], [-71.2042450063125, 44.28493697985624], [-71.2066581031239, 44.29183512154018], [-71.21000384034137, 44.298530683504715], [-71.21424999668656, 44.304959183827975], [-71.21935567935267, 44.31105871253765], [-71.22527171782458, 44.316770527837946], [-71.23194113741776, 44.32203962182511], [-71.23929970797568, 44.326815250243676], [-71.24727656244123, 44.33105142118134], [-71.25579487934532, 44.33470733799626], [-71.2647726226396, 44.33774779221096], [-71.27412333174838, 44.34014350258929], [-71.28375695423136, 44.34187139713067], [-71.29358071303774, 44.3429148352661], [-71.3035, 44.343263768115946], [-71.31341928696226, 44.3429148352661], [-71.32324304576863, 44.34187139713067], [-71.33287666825161, 44.34014350258929], [-71.3422273773604, 44.33774779221096], [-71.35120512065468, 44.33470733799626], [-71.35972343755877, 44.33105142118134], [-71.36770029202432, 44.326815250243676], [-71.37505886258224, 44.32203962182511], [-71.38172828217542, 44.316770527837946], [-71.38764432064733, 44.31105871253765], [-71.39275000331344, 44.304959183827975], [-71.39699615965863, 44.298530683504715], [-71.4003418968761, 44.29183512154018], [-71.4027549936875, 44.28493697985624], [-71.40421221065137, 44.27790269132823], [-71.40469951397179, 44.2708], [-71.40421221065137, 44.26369730867177], [-71.4027549936875, 44.25666302014376], [-71.4003418968761, 44.24976487845982], [-71.39699615965863, 44.24306931649529], [-71.39275000331344, 44.23664081617203], [-71.38764432064733, 44.23054128746235], [-71.38172828217542, 44.22482947216206], [-71.37505886258224, 44.21956037817489], [-71.36770029202432, 44.214784749756326], [-71.35972343755877, 44.21054857881866], [-71.35120512065468, 44.206892662003746], [-71.3422273773604, 44.20385220778904], [-71.33287666825161, 44.20145649741071], [-71.32324304576863, 44.199728602869335], [-71.31341928696226, 44.1986851647339], [-71.3035, 44.198336231884056], [-71.29358071303774, 44.1986851647339], [-71.28375695423136, 44.199728602869335], [-71.27412333174838, 44.20145649741071], [-71.2647726226396, 44.20385220778904], [-71.25579487934532, 44.206892662003746], [-71.24727656244123, 44.21054857881866], [-71.23929970797568, 44.214784749756326], [-71.23194113741776, 44.21956037817489], [-71.22527171782458, 44.22482947216206], [-71.21935567935267, 44.23054128746235], [-71.21424999668656, 44.23664081617203], [-71.21000384034137, 44.24306931649529], [-71.2066581031239, 44.24976487845982], [-71.2042450063125, 44.25666302014376], [-71.20278778934863, 44.26369730867177], [-71.20230048602821, 44.2708]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_c6784fa99b730751395c3c976315becf.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – Mount Washington (MWN ASOS/AWOS) NH (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_c6784fa99b730751395c3c976315becf.addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+            var circle_marker_57d36fdeea0c9787dbf3eeecf8c85e3e = L.circleMarker(
+                [37.79, -101.52],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+        var popup_f06feaa75e2e0dc133bf3482c0533890 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_1fc4f0be93836fb47f36fcf568b55c69 = $(`<div id="html_1fc4f0be93836fb47f36fcf568b55c69" style="width: 100.0%; height: 100.0%;"><b>71 mph – 10 S Kendall KS</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, Public)<br>12/16 1444Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – Licensed/registered<br>71 mph measured non-thunderstorm gust, NWS DDC LSR 2026-12-16T14:44:00Z (8:44 AM CST 12/16). Report was received from a public weather station.<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 71 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); KS: Armour licensed/registered (can solicit)</div>`)[0];
+                popup_f06feaa75e2e0dc133bf3482c0533890.setContent(html_1fc4f0be93836fb47f36fcf568b55c69);
+            
+        
+
+        circle_marker_57d36fdeea0c9787dbf3eeecf8c85e3e.bindPopup(popup_f06feaa75e2e0dc133bf3482c0533890)
+        ;
+
+        
+    
+    
+            circle_marker_57d36fdeea0c9787dbf3eeecf8c85e3e.bindTooltip(
+                `<div>
+                     71 mph 10 S Kendall KS (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_63722b8a6611c2029b66d104ebff1e18_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_63722b8a6611c2029b66d104ebff1e18_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_63722b8a6611c2029b66d104ebff1e18 = L.geoJson(null, {
+                onEachFeature: geo_json_63722b8a6611c2029b66d104ebff1e18_onEachFeature,
+            
+                style: geo_json_63722b8a6611c2029b66d104ebff1e18_styler,
+            ...{
+}
+        });
+
+        function geo_json_63722b8a6611c2029b66d104ebff1e18_add (data) {
+            geo_json_63722b8a6611c2029b66d104ebff1e18
+                .addData(data);
+        }
+            geo_json_63722b8a6611c2029b66d104ebff1e18_add({"features": [{"geometry": {"coordinates": [[[-101.42830411862148, 37.79], [-101.42874565935335, 37.79710269132823], [-101.43006602927035, 37.80413697985624], [-101.43225251248838, 37.81103512154018], [-101.43528405197881, 37.81773068350471], [-101.43913145235912, 37.82415918382797], [-101.44375766106046, 37.83025871253765], [-101.44911812516409, 37.835970527837944], [-101.45516122047037, 37.84123962182511], [-101.461828748668, 37.846015250243674], [-101.4690564978156, 37.85025142118134], [-101.47677486073778, 37.853907337996255], [-101.48490950538033, 37.85694779221096], [-101.49338209066848, 37.85934350258929], [-101.50211102097431, 37.861071397130665], [-101.51101223192728, 37.8621148352661], [-101.52, 37.862463768115944], [-101.52898776807271, 37.8621148352661], [-101.53788897902568, 37.861071397130665], [-101.54661790933152, 37.85934350258929], [-101.55509049461966, 37.85694779221096], [-101.56322513926222, 37.853907337996255], [-101.57094350218439, 37.85025142118134], [-101.578171251332, 37.846015250243674], [-101.58483877952962, 37.84123962182511], [-101.5908818748359, 37.835970527837944], [-101.59624233893953, 37.83025871253765], [-101.60086854764087, 37.82415918382797], [-101.60471594802118, 37.81773068350471], [-101.60774748751162, 37.81103512154018], [-101.60993397072964, 37.80413697985624], [-101.61125434064664, 37.79710269132823], [-101.61169588137851, 37.79], [-101.61125434064664, 37.78289730867177], [-101.60993397072964, 37.77586302014376], [-101.60774748751162, 37.76896487845982], [-101.60471594802118, 37.762269316495285], [-101.60086854764087, 37.755840816172025], [-101.59624233893953, 37.74974128746235], [-101.5908818748359, 37.744029472162055], [-101.58483877952962, 37.73876037817489], [-101.578171251332, 37.733984749756324], [-101.57094350218439, 37.72974857881866], [-101.56322513926222, 37.726092662003744], [-101.55509049461966, 37.72305220778904], [-101.54661790933152, 37.72065649741071], [-101.53788897902568, 37.71892860286933], [-101.52898776807271, 37.7178851647339], [-101.52, 37.717536231884054], [-101.51101223192728, 37.7178851647339], [-101.50211102097431, 37.71892860286933], [-101.49338209066848, 37.72065649741071], [-101.48490950538033, 37.72305220778904], [-101.47677486073778, 37.726092662003744], [-101.4690564978156, 37.72974857881866], [-101.461828748668, 37.733984749756324], [-101.45516122047037, 37.73876037817489], [-101.44911812516409, 37.744029472162055], [-101.44375766106046, 37.74974128746235], [-101.43913145235912, 37.755840816172025], [-101.43528405197881, 37.762269316495285], [-101.43225251248838, 37.76896487845982], [-101.43006602927035, 37.77586302014376], [-101.42874565935335, 37.78289730867177], [-101.42830411862148, 37.79]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_63722b8a6611c2029b66d104ebff1e18.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 10 S Kendall KS (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_63722b8a6611c2029b66d104ebff1e18.addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+            var circle_marker_8c2f9c8190e343c577fa2247980a5b8d = L.circleMarker(
+                [35.67, -98.79],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+        var popup_4ed2802a27e39b96819d02b908be6b1f = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_e828b7a237fc955185c909a2ed033b16 = $(`<div id="html_e828b7a237fc955185c909a2ed033b16" style="width: 100.0%; height: 100.0%;"><b>70 mph – 6 SW Thomas OK</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, Mesonet)<br>12/16 2033Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – Licensed/registered<br>70 mph measured non-thunderstorm gust, NWS OUN LSR 2026-12-16T20:33:00Z (2:33 PM CST 12/16). Observation Site ID: D8253 Data Provider: Synoptic (CWOP)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 70 mph measured non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); OK: Armour licensed/registered (can solicit)</div>`)[0];
+                popup_4ed2802a27e39b96819d02b908be6b1f.setContent(html_e828b7a237fc955185c909a2ed033b16);
+            
+        
+
+        circle_marker_8c2f9c8190e343c577fa2247980a5b8d.bindPopup(popup_4ed2802a27e39b96819d02b908be6b1f)
+        ;
+
+        
+    
+    
+            circle_marker_8c2f9c8190e343c577fa2247980a5b8d.bindTooltip(
+                `<div>
+                     70 mph 6 SW Thomas OK (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_cbd77ed1ff117cfc1fd6b64178eee78b_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_cbd77ed1ff117cfc1fd6b64178eee78b_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_cbd77ed1ff117cfc1fd6b64178eee78b = L.geoJson(null, {
+                onEachFeature: geo_json_cbd77ed1ff117cfc1fd6b64178eee78b_onEachFeature,
+            
+                style: geo_json_cbd77ed1ff117cfc1fd6b64178eee78b_styler,
+            ...{
+}
+        });
+
+        function geo_json_cbd77ed1ff117cfc1fd6b64178eee78b_add (data) {
+            geo_json_cbd77ed1ff117cfc1fd6b64178eee78b
+                .addData(data);
+        }
+            geo_json_cbd77ed1ff117cfc1fd6b64178eee78b_add({"features": [{"geometry": {"coordinates": [[[-98.70080163327, 35.67], [-98.7012311477862, 35.67710269132823], [-98.7025155548752, 35.68413697985624], [-98.70464248499464, 35.69103512154018], [-98.70759145464471, 35.697730683504716], [-98.71133406363568, 35.704159183827976], [-98.71583426859699, 35.71025871253765], [-98.72104873009482, 35.715970527837946], [-98.72692723001445, 35.72123962182511], [-98.73341315518813, 35.72601525024368], [-98.74044404261085, 35.73025142118134], [-98.74795218099327, 35.73390733799626], [-98.7558652628584, 35.73694779221096], [-98.76410708090216, 35.73934350258929], [-98.77259826191134, 35.74107139713067], [-98.78125703117107, 35.7421148352661], [-98.79, 35.74246376811595], [-98.79874296882895, 35.7421148352661], [-98.80740173808867, 35.74107139713067], [-98.81589291909785, 35.73934350258929], [-98.8241347371416, 35.73694779221096], [-98.83204781900675, 35.73390733799626], [-98.83955595738917, 35.73025142118134], [-98.84658684481188, 35.72601525024368], [-98.85307276998556, 35.72123962182511], [-98.85895126990519, 35.715970527837946], [-98.86416573140302, 35.71025871253765], [-98.86866593636434, 35.704159183827976], [-98.8724085453553, 35.697730683504716], [-98.87535751500538, 35.69103512154018], [-98.87748444512481, 35.68413697985624], [-98.87876885221381, 35.67710269132823], [-98.87919836673001, 35.67], [-98.87876885221381, 35.66289730867177], [-98.87748444512481, 35.65586302014376], [-98.87535751500538, 35.64896487845982], [-98.8724085453553, 35.64226931649529], [-98.86866593636434, 35.63584081617203], [-98.86416573140302, 35.62974128746235], [-98.85895126990519, 35.62402947216206], [-98.85307276998556, 35.61876037817489], [-98.84658684481188, 35.61398474975633], [-98.83955595738917, 35.60974857881866], [-98.83204781900675, 35.606092662003746], [-98.8241347371416, 35.60305220778904], [-98.81589291909785, 35.60065649741071], [-98.80740173808867, 35.598928602869336], [-98.79874296882895, 35.5978851647339], [-98.79, 35.59753623188406], [-98.78125703117107, 35.5978851647339], [-98.77259826191134, 35.598928602869336], [-98.76410708090216, 35.60065649741071], [-98.7558652628584, 35.60305220778904], [-98.74795218099327, 35.606092662003746], [-98.74044404261085, 35.60974857881866], [-98.73341315518813, 35.61398474975633], [-98.72692723001445, 35.61876037817489], [-98.72104873009482, 35.62402947216206], [-98.71583426859699, 35.62974128746235], [-98.71133406363568, 35.63584081617203], [-98.70759145464471, 35.64226931649529], [-98.70464248499464, 35.64896487845982], [-98.7025155548752, 35.65586302014376], [-98.7012311477862, 35.66289730867177], [-98.70080163327, 35.67]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_cbd77ed1ff117cfc1fd6b64178eee78b.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 6 SW Thomas OK (outline based on NWS LSR report; 1 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_cbd77ed1ff117cfc1fd6b64178eee78b.addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+            var circle_marker_28172e42f344215e73d3fa1d25820a74 = L.circleMarker(
+                [37.06, -102.63],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+        var popup_1e7e8190689a0e05015de3a320af0aee = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_75050d97db1d07807f515695e389aee5 = $(`<div id="html_75050d97db1d07807f515695e389aee5" style="width: 100.0%; height: 100.0%;"><b>70 mph – 4 SW Campo CO</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, Mesonet)<br>12/16 1159Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – No state license<br>70 mph measured non-thunderstorm gust, NWS PUB LSR 2026-12-16T11:59:00Z (5:59 AM CST 12/16). Observation Site ID: UCNC2 Data Provider: Synoptic (RAWS)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 70 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); CO: no state commercial roofing license (can solicit; check local rules) - LATE-FILED LSR</div>`)[0];
+                popup_1e7e8190689a0e05015de3a320af0aee.setContent(html_75050d97db1d07807f515695e389aee5);
+            
+        
+
+        circle_marker_28172e42f344215e73d3fa1d25820a74.bindPopup(popup_1e7e8190689a0e05015de3a320af0aee)
+        ;
+
+        
+    
+    
+            circle_marker_28172e42f344215e73d3fa1d25820a74.bindTooltip(
+                `<div>
+                     70 mph 4 SW Campo CO (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_4e0a30c71fe22fe5d01e1e2d863769b1_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_4e0a30c71fe22fe5d01e1e2d863769b1_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_4e0a30c71fe22fe5d01e1e2d863769b1 = L.geoJson(null, {
+                onEachFeature: geo_json_4e0a30c71fe22fe5d01e1e2d863769b1_onEachFeature,
+            
+                style: geo_json_4e0a30c71fe22fe5d01e1e2d863769b1_styler,
+            ...{
+}
+        });
+
+        function geo_json_4e0a30c71fe22fe5d01e1e2d863769b1_add (data) {
+            geo_json_4e0a30c71fe22fe5d01e1e2d863769b1
+                .addData(data);
+        }
+            geo_json_4e0a30c71fe22fe5d01e1e2d863769b1_add({"features": [{"geometry": {"coordinates": [[[-102.5391938252761, 37.06], [-102.53963108182725, 37.06710269132823], [-102.54093864046108, 37.07413697985624], [-102.54310390867316, 37.08103512154018], [-102.54610603374695, 37.08773068350472], [-102.54991610357686, 37.094159183827976], [-102.55449742510764, 37.10025871253765], [-102.55980587770854, 37.10597052783795], [-102.56579033807913, 37.11123962182511], [-102.57239317259457, 37.11601525024368], [-102.57955079234902, 37.120251421181344], [-102.5871942655515, 37.12390733799626], [-102.59524998137671, 37.12694779221096], [-102.60364035887756, 37.12934350258929], [-102.61228459413206, 37.13107139713067], [-102.6210994384293, 37.1321148352661], [-102.63, 37.13246376811595], [-102.6389005615707, 37.1321148352661], [-102.64771540586793, 37.13107139713067], [-102.65635964112244, 37.12934350258929], [-102.66475001862328, 37.12694779221096], [-102.67280573444849, 37.12390733799626], [-102.68044920765097, 37.120251421181344], [-102.68760682740542, 37.11601525024368], [-102.69420966192087, 37.11123962182511], [-102.70019412229145, 37.10597052783795], [-102.70550257489235, 37.10025871253765], [-102.71008389642313, 37.094159183827976], [-102.71389396625304, 37.08773068350472], [-102.71689609132683, 37.08103512154018], [-102.71906135953891, 37.07413697985624], [-102.72036891817274, 37.06710269132823], [-102.72080617472389, 37.06], [-102.72036891817274, 37.052897308671774], [-102.71906135953891, 37.04586302014376], [-102.71689609132683, 37.03896487845982], [-102.71389396625304, 37.03226931649529], [-102.71008389642313, 37.02584081617203], [-102.70550257489235, 37.01974128746235], [-102.70019412229145, 37.01402947216206], [-102.69420966192087, 37.00876037817489], [-102.68760682740542, 37.00398474975633], [-102.68044920765097, 36.99974857881866], [-102.67280573444849, 36.99609266200375], [-102.66475001862328, 36.99305220778904], [-102.65635964112244, 36.99065649741071], [-102.64771540586793, 36.988928602869336], [-102.6389005615707, 36.9878851647339], [-102.63, 36.98753623188406], [-102.6210994384293, 36.9878851647339], [-102.61228459413206, 36.988928602869336], [-102.60364035887756, 36.99065649741071], [-102.59524998137671, 36.99305220778904], [-102.5871942655515, 36.99609266200375], [-102.57955079234902, 36.99974857881866], [-102.57239317259457, 37.00398474975633], [-102.56579033807913, 37.00876037817489], [-102.55980587770854, 37.01402947216206], [-102.55449742510764, 37.01974128746235], [-102.54991610357686, 37.02584081617203], [-102.54610603374695, 37.03226931649529], [-102.54310390867316, 37.03896487845982], [-102.54093864046108, 37.04586302014376], [-102.53963108182725, 37.052897308671774], [-102.5391938252761, 37.06]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_4e0a30c71fe22fe5d01e1e2d863769b1.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 4 SW Campo CO (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_4e0a30c71fe22fe5d01e1e2d863769b1.addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+            var circle_marker_afa8179aec48c1006fedc2fdcae9e325 = L.circleMarker(
+                [37.46, -102.62],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+        var popup_f48e5e6a4358fcbae229f4549b237aa3 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_969c5197ea54bb9ac590621503a8bf14 = $(`<div id="html_969c5197ea54bb9ac590621503a8bf14" style="width: 100.0%; height: 100.0%;"><b>69 mph – 4 N Springfield CO</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, ASOS/AWOS)<br>12/16 1435Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – No state license<br>69 mph measured non-thunderstorm gust, ASOS/AWOS station 4 N Springfield daily max (2026-12-16T14:35:00Z, 8:35 AM CST 12/16); Measured wind gust from K8V7.<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 69 mph measured non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); CO: no state commercial roofing license (can solicit; check local rules)</div>`)[0];
+                popup_f48e5e6a4358fcbae229f4549b237aa3.setContent(html_969c5197ea54bb9ac590621503a8bf14);
+            
+        
+
+        circle_marker_afa8179aec48c1006fedc2fdcae9e325.bindPopup(popup_f48e5e6a4358fcbae229f4549b237aa3)
+        ;
+
+        
+    
+    
+            circle_marker_afa8179aec48c1006fedc2fdcae9e325.bindTooltip(
+                `<div>
+                     69 mph 4 N Springfield CO (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e = L.geoJson(null, {
+                onEachFeature: geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e_onEachFeature,
+            
+                style: geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e_styler,
+            ...{
+}
+        });
+
+        function geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e_add (data) {
+            geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e
+                .addData(data);
+        }
+            geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e_add({"features": [{"geometry": {"coordinates": [[[-102.52871030048644, 37.46], [-102.52914988534161, 37.46710269132823], [-102.53046440646466, 37.47413697985624], [-102.5326412042986, 37.48103512154018], [-102.53565931509031, 37.487730683504715], [-102.53948967278302, 37.494159183827975], [-102.54409538893825, 37.50025871253765], [-102.54943210799168, 37.505970527837945], [-102.55544843442148, 37.51123962182511], [-102.56208642771527, 37.516015250243676], [-102.56928216036896, 37.52025142118134], [-102.57696633354348, 37.523907337996256], [-102.58506494445058, 37.52694779221096], [-102.59349999904005, 37.52934350258929], [-102.60219026312515, 37.53107139713067], [-102.61105204471214, 37.5321148352661], [-102.62, 37.532463768115946], [-102.62894795528787, 37.5321148352661], [-102.63780973687486, 37.53107139713067], [-102.64650000095996, 37.52934350258929], [-102.65493505554943, 37.52694779221096], [-102.66303366645653, 37.523907337996256], [-102.67071783963105, 37.52025142118134], [-102.67791357228474, 37.516015250243676], [-102.68455156557853, 37.51123962182511], [-102.69056789200833, 37.505970527837945], [-102.69590461106176, 37.50025871253765], [-102.70051032721699, 37.494159183827975], [-102.7043406849097, 37.487730683504715], [-102.70735879570141, 37.48103512154018], [-102.70953559353535, 37.47413697985624], [-102.7108501146584, 37.46710269132823], [-102.71128969951357, 37.46], [-102.7108501146584, 37.45289730867177], [-102.70953559353535, 37.44586302014376], [-102.70735879570141, 37.43896487845982], [-102.7043406849097, 37.43226931649529], [-102.70051032721699, 37.42584081617203], [-102.69590461106176, 37.41974128746235], [-102.69056789200833, 37.414029472162056], [-102.68455156557853, 37.40876037817489], [-102.67791357228474, 37.403984749756326], [-102.67071783963105, 37.39974857881866], [-102.66303366645653, 37.396092662003745], [-102.65493505554943, 37.39305220778904], [-102.64650000095996, 37.39065649741071], [-102.63780973687486, 37.388928602869335], [-102.62894795528787, 37.3878851647339], [-102.62, 37.387536231884056], [-102.61105204471214, 37.3878851647339], [-102.60219026312515, 37.388928602869335], [-102.59349999904005, 37.39065649741071], [-102.58506494445058, 37.39305220778904], [-102.57696633354348, 37.396092662003745], [-102.56928216036896, 37.39974857881866], [-102.56208642771527, 37.403984749756326], [-102.55544843442148, 37.40876037817489], [-102.54943210799168, 37.414029472162056], [-102.54409538893825, 37.41974128746235], [-102.53948967278302, 37.42584081617203], [-102.53565931509031, 37.43226931649529], [-102.5326412042986, 37.43896487845982], [-102.53046440646466, 37.44586302014376], [-102.52914988534161, 37.45289730867177], [-102.52871030048644, 37.46]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 4 N Springfield CO (outline based on NWS LSR report; 1 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_a18e41ab68fa88ad47d1bc1d50c9dd8e.addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+            var circle_marker_371a56cd594d9d3bf59a539bf3c28430 = L.circleMarker(
+                [35.3, -100.61],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+        var popup_ddfec51d0bd084497f8e70126a385087 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_29bc21701f6599ec0a62b51ed6d7fabd = $(`<div id="html_29bc21701f6599ec0a62b51ed6d7fabd" style="width: 100.0%; height: 100.0%;"><b>68 mph – 5 N Mclean TX</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, Mesonet)<br>12/16 1700Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – No state license<br>68 mph measured non-thunderstorm gust, NWS AMA LSR 2026-12-16T17:00:00Z (11:00 AM CST 12/16). Observation Site ID: XL317 Data Provider: Synoptic (XCEL)<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 68 mph measured non-thunderstorm gust; 4 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); TX: no state commercial roofing license (can solicit)</div>`)[0];
+                popup_ddfec51d0bd084497f8e70126a385087.setContent(html_29bc21701f6599ec0a62b51ed6d7fabd);
+            
+        
+
+        circle_marker_371a56cd594d9d3bf59a539bf3c28430.bindPopup(popup_ddfec51d0bd084497f8e70126a385087)
+        ;
+
+        
+    
+    
+            circle_marker_371a56cd594d9d3bf59a539bf3c28430.bindTooltip(
+                `<div>
+                     68 mph 5 N Mclean TX (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_85573c1b3af968ba7415b1524667a01f_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_85573c1b3af968ba7415b1524667a01f_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_85573c1b3af968ba7415b1524667a01f = L.geoJson(null, {
+                onEachFeature: geo_json_85573c1b3af968ba7415b1524667a01f_onEachFeature,
+            
+                style: geo_json_85573c1b3af968ba7415b1524667a01f_styler,
+            ...{
+}
+        });
+
+        function geo_json_85573c1b3af968ba7415b1524667a01f_add (data) {
+            geo_json_85573c1b3af968ba7415b1524667a01f
+                .addData(data);
+        }
+            geo_json_85573c1b3af968ba7415b1524667a01f_add({"features": [{"geometry": {"coordinates": [[[-100.52121133373011, 35.3], [-100.5216388754266, 35.307102691328225], [-100.52291738305586, 35.31413697985624], [-100.52503454389047, 35.32103512154018], [-100.52796996851427, 35.32773068350471], [-100.53169538718345, 35.33415918382797], [-100.53617492207971, 35.34025871253765], [-100.54136543283323, 35.34597052783794], [-100.54721693198805, 35.35123962182511], [-100.55367306640854, 35.35601525024367], [-100.56067165999093, 35.36025142118134], [-100.56814531245324, 35.36390733799625], [-100.57602204843671, 35.36694779221096], [-100.58422601066799, 35.36934350258929], [-100.59267819050602, 35.37107139713066], [-100.60129718883854, 35.372114835266096], [-100.61, 35.37246376811594], [-100.61870281116146, 35.372114835266096], [-100.62732180949398, 35.37107139713066], [-100.63577398933201, 35.36934350258929], [-100.64397795156329, 35.36694779221096], [-100.65185468754676, 35.36390733799625], [-100.65932834000907, 35.36025142118134], [-100.66632693359146, 35.35601525024367], [-100.67278306801195, 35.35123962182511], [-100.67863456716677, 35.34597052783794], [-100.68382507792029, 35.34025871253765], [-100.68830461281655, 35.33415918382797], [-100.69203003148573, 35.32773068350471], [-100.69496545610953, 35.32103512154018], [-100.69708261694414, 35.31413697985624], [-100.6983611245734, 35.307102691328225], [-100.69878866626989, 35.3], [-100.6983611245734, 35.29289730867177], [-100.69708261694414, 35.28586302014376], [-100.69496545610953, 35.27896487845982], [-100.69203003148573, 35.27226931649528], [-100.68830461281655, 35.26584081617202], [-100.68382507792029, 35.25974128746235], [-100.67863456716677, 35.25402947216205], [-100.67278306801195, 35.248760378174886], [-100.66632693359146, 35.24398474975632], [-100.65932834000907, 35.239748578818656], [-100.65185468754676, 35.23609266200374], [-100.64397795156329, 35.23305220778904], [-100.63577398933201, 35.230656497410706], [-100.62732180949398, 35.22892860286933], [-100.61870281116146, 35.2278851647339], [-100.61, 35.22753623188405], [-100.60129718883854, 35.2278851647339], [-100.59267819050602, 35.22892860286933], [-100.58422601066799, 35.230656497410706], [-100.57602204843671, 35.23305220778904], [-100.56814531245324, 35.23609266200374], [-100.56067165999093, 35.239748578818656], [-100.55367306640854, 35.24398474975632], [-100.54721693198805, 35.248760378174886], [-100.54136543283323, 35.25402947216205], [-100.53617492207971, 35.25974128746235], [-100.53169538718345, 35.26584081617202], [-100.52796996851427, 35.27226931649528], [-100.52503454389047, 35.27896487845982], [-100.52291738305586, 35.28586302014376], [-100.5216388754266, 35.29289730867177], [-100.52121133373011, 35.3]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_85573c1b3af968ba7415b1524667a01f.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 5 N Mclean TX (outline based on NWS LSR report; 4 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_85573c1b3af968ba7415b1524667a01f.addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+            var circle_marker_2b153f798c7ae299f5e52dbf6ff5c1a0 = L.circleMarker(
+                [37.28, -102.62],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+        var popup_8c0e2edd8245ad541fa256348966560b = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_3db061d8c8db991f758ceeafac11c7e7 = $(`<div id="html_3db061d8c8db991f758ceeafac11c7e7" style="width: 100.0%; height: 100.0%;"><b>68 mph – 9 S Springfield CO</b><br>Non-thunderstorm (measured gust) · NON-THUNDERSTORM - NON-TSTM WND GST (M, ASOS/AWOS)<br>12/16 1224Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: Yes</b> – No state license<br>68 mph measured non-thunderstorm gust, ASOS/AWOS station 9 S Springfield daily max (2026-12-16T12:24:00Z, 6:24 AM CST 12/16); Measured wind gust from KSPD.<br><small>SPC: not listed (non-thunderstorm wind is not in SPC).</small><br>QUALIFIES - 68 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); CO: no state commercial roofing license (can solicit; check local rules) - LATE-FILED LSR</div>`)[0];
+                popup_8c0e2edd8245ad541fa256348966560b.setContent(html_3db061d8c8db991f758ceeafac11c7e7);
+            
+        
+
+        circle_marker_2b153f798c7ae299f5e52dbf6ff5c1a0.bindPopup(popup_8c0e2edd8245ad541fa256348966560b)
+        ;
+
+        
+    
+    
+            circle_marker_2b153f798c7ae299f5e52dbf6ff5c1a0.bindTooltip(
+                `<div>
+                     68 mph 9 S Springfield CO (Non-thunderstorm (measured gust))
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_ef09a46ec39f797c75e03d9cb592be2a_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_ef09a46ec39f797c75e03d9cb592be2a_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_ef09a46ec39f797c75e03d9cb592be2a = L.geoJson(null, {
+                onEachFeature: geo_json_ef09a46ec39f797c75e03d9cb592be2a_onEachFeature,
+            
+                style: geo_json_ef09a46ec39f797c75e03d9cb592be2a_styler,
+            ...{
+}
+        });
+
+        function geo_json_ef09a46ec39f797c75e03d9cb592be2a_add (data) {
+            geo_json_ef09a46ec39f797c75e03d9cb592be2a
+                .addData(data);
+        }
+            geo_json_ef09a46ec39f797c75e03d9cb592be2a_add({"features": [{"geometry": {"coordinates": [[[-102.52892907173765, 37.28], [-102.52936760314945, 37.28710269132823], [-102.53067897408764, 37.29413697985624], [-102.53285055533318, 37.30103512154018], [-102.53586143337161, 37.307730683504715], [-102.5396826118015, 37.314159183827975], [-102.54427729058567, 37.32025871253765], [-102.54960122045576, 37.325970527837946], [-102.55560312905675, 37.33123962182511], [-102.56222521472782, 37.336015250243676], [-102.56940370316399, 37.34025142118134], [-102.57706946159742, 37.34390733799626], [-102.5851486645839, 37.34694779221096], [-102.5935635049821, 37.34934350258929], [-102.60223294327899, 37.35107139713067], [-102.61107348804457, 37.3521148352661], [-102.62, 37.352463768115946], [-102.62892651195544, 37.3521148352661], [-102.63776705672102, 37.35107139713067], [-102.64643649501791, 37.34934350258929], [-102.65485133541611, 37.34694779221096], [-102.66293053840259, 37.34390733799626], [-102.67059629683602, 37.34025142118134], [-102.67777478527219, 37.336015250243676], [-102.68439687094326, 37.33123962182511], [-102.69039877954425, 37.325970527837946], [-102.69572270941434, 37.32025871253765], [-102.70031738819851, 37.314159183827975], [-102.7041385666284, 37.307730683504715], [-102.70714944466683, 37.30103512154018], [-102.70932102591237, 37.29413697985624], [-102.71063239685056, 37.28710269132823], [-102.71107092826236, 37.28], [-102.71063239685056, 37.27289730867177], [-102.70932102591237, 37.26586302014376], [-102.70714944466683, 37.25896487845982], [-102.7041385666284, 37.25226931649529], [-102.70031738819851, 37.24584081617203], [-102.69572270941434, 37.23974128746235], [-102.69039877954425, 37.23402947216206], [-102.68439687094326, 37.22876037817489], [-102.67777478527219, 37.223984749756326], [-102.67059629683602, 37.21974857881866], [-102.66293053840259, 37.216092662003746], [-102.65485133541611, 37.21305220778904], [-102.64643649501791, 37.21065649741071], [-102.63776705672102, 37.208928602869335], [-102.62892651195544, 37.2078851647339], [-102.62, 37.207536231884056], [-102.61107348804457, 37.2078851647339], [-102.60223294327899, 37.208928602869335], [-102.5935635049821, 37.21065649741071], [-102.5851486645839, 37.21305220778904], [-102.57706946159742, 37.216092662003746], [-102.56940370316399, 37.21974857881866], [-102.56222521472782, 37.223984749756326], [-102.55560312905675, 37.22876037817489], [-102.54960122045576, 37.23402947216206], [-102.54427729058567, 37.23974128746235], [-102.5396826118015, 37.24584081617203], [-102.53586143337161, 37.25226931649529], [-102.53285055533318, 37.25896487845982], [-102.53067897408764, 37.26586302014376], [-102.52936760314945, 37.27289730867177], [-102.52892907173765, 37.28]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_ef09a46ec39f797c75e03d9cb592be2a.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – 9 S Springfield CO (outline based on NWS LSR report; 0 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_ef09a46ec39f797c75e03d9cb592be2a.addTo(feature_group_7c96da0d10b454247ec5a760a6f002f1);
+        
+    
+            feature_group_7c96da0d10b454247ec5a760a6f002f1.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var feature_group_e2834b5aafa3c69196113675ea781d0e = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_e2834b5aafa3c69196113675ea781d0e.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var feature_group_d5e28b8542b33ee7821f74594bc2dfbd = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_d593c63ac6136f1bda14c03c493c0755 = L.circle(
+                [41.2565, -95.9345],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": "6", "dashOffset": null, "fill": false, "fillColor": "#2e7d32", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 289681.2, "stroke": true, "weight": 1}
+            ).addTo(feature_group_d5e28b8542b33ee7821f74594bc2dfbd);
+        
+    
+            circle_d593c63ac6136f1bda14c03c493c0755.bindTooltip(
+                `<div>
+                     Rain search radius: 180 miles from Omaha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_cluster_4fb483b6b02f2069a53eb014d989bf83 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_4fb483b6b02f2069a53eb014d989bf83.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var marker_cluster_ecf856df1cf8a61b5e35f9e18283e0e3 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            var circle_marker_c5509441ce0c36cf861563c2910402fe = L.circleMarker(
+                [35.654864, -98.84238],
+                {"bubblingMouseEvents": true, "color": "#ff8c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8c00", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_ecf856df1cf8a61b5e35f9e18283e0e3);
+        
+    
+        var popup_f2afdeaa848c08d80bb5ad6b9ec75c1c = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_f0168f4828d34d41bf5f6ef5839b2620 = $(`<div id="html_f0168f4828d34d41bf5f6ef5839b2620" style="width: 100.0%; height: 100.0%;"><b>Wind 70 mph Non-thunderstorm (measured gust) – 6 SW Thomas OK, 12/16 2033Z</b><br><b style='color:#0b6e2e'>NEW building</b> – possibly in the event area<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><span style='color:#006100'><b>Can solicit: Yes</b> (Licensed/registered)</span><br><small>Armour is licensed or registered here (general info, not legal advice)</small><br><b>Owner:</b> not identified<br>not identified<br><b>Operator/tenant:</b> not found<br>no street address in source, near 6 SW Thomas (Custer Co., OK)<br>10,160 SF footprint (aerial) · Retail Trade · built n/a in source<br>3.12 mi from the report · MESH at building &quot;<br><span style='color:#c25e00'><b>Contact: No phone or email found</b></span><br>Owner phone: - · Owner email: -<br>Op phone: - · Op email: -<br>SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)<br>~418 mi from Omaha<br><i>3.12 mi from the 70 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: not identified (rural 10,160 SF retail-class footprint near Foley, Custer Co. OK; no street address in source; free sources show no business at this footprint)</i><br><a href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.654864,-98.84238' target='_blank'>Street View</a><div class='lead' data-lead-id='L86af1a8323' data-label='not identified | no street address in source, near 6 SW Thomas (Custer Co., OK)'><small>Lead ID L86af1a8323</small><br><button class='callbtn'>Mark as called</button> <span class='callstat'></span></div></div>`)[0];
+                popup_f2afdeaa848c08d80bb5ad6b9ec75c1c.setContent(html_f0168f4828d34d41bf5f6ef5839b2620);
+            
+        
+
+        circle_marker_c5509441ce0c36cf861563c2910402fe.bindPopup(popup_f2afdeaa848c08d80bb5ad6b9ec75c1c)
+        ;
+
+        
+    
+    
+            circle_marker_c5509441ce0c36cf861563c2910402fe.bindTooltip(
+                `<div>
+                     not identified (wind – 6 SW Thomas)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_70d0feba029df15b08703d89d1268cec = L.circleMarker(
+                [35.232159, -100.600416],
+                {"bubblingMouseEvents": true, "color": "#ff8c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8c00", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_ecf856df1cf8a61b5e35f9e18283e0e3);
+        
+    
+        var popup_7531c8d3dca46a4c3f3e86185d162bcd = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_c12b57975249dbd26ba651669ef3581f = $(`<div id="html_c12b57975249dbd26ba651669ef3581f" style="width: 100.0%; height: 100.0%;"><b>Wind 68 mph Non-thunderstorm (measured gust) – 5 N Mclean TX, 12/16 1700Z</b><br><b style='color:#0b6e2e'>NEW building</b> – possibly in the event area<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br><b>Owner:</b> not identified (115 N Main, historic Stubblefield Dept. Store building)<br>not identified (115 N Main, historic Stubblefield Dept. Store building)<br><b>Operator/tenant:</b> not found<br>115 N Main St, Mclean, TX<br>13,659 SF footprint (aerial) · Retail Trade · built n/a in source<br>4.72 mi from the report · MESH at building &quot;<br><span style='color:#c25e00'><b>Contact: No phone or email found</b></span><br>Owner phone: - · Owner email: -<br>Op phone: - · Op email: -<br>SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)<br>~487 mi from Omaha<br><i>4.72 mi from the 68 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: not identified (115 N Main St: historic one-story brick former Stubblefield Dept. Store; sign &quot;Route 66 Antiques&quot; per NR historic district form; OSM shows vacant shop)</i><br><a href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.232159,-100.600416' target='_blank'>Street View</a><div class='lead' data-lead-id='L902066d06a' data-label='not identified (115 N Main, historic Stubblefield Dept. Store building) | 115 N Main St, Mclean, TX'><small>Lead ID L902066d06a</small><br><button class='callbtn'>Mark as called</button> <span class='callstat'></span></div></div>`)[0];
+                popup_7531c8d3dca46a4c3f3e86185d162bcd.setContent(html_c12b57975249dbd26ba651669ef3581f);
+            
+        
+
+        circle_marker_70d0feba029df15b08703d89d1268cec.bindPopup(popup_7531c8d3dca46a4c3f3e86185d162bcd)
+        ;
+
+        
+    
+    
+            circle_marker_70d0feba029df15b08703d89d1268cec.bindTooltip(
+                `<div>
+                     not identified (115 N Main, historic Stubblefield Dept. Store building) (wind – 5 N Mclean)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_ecf856df1cf8a61b5e35f9e18283e0e3.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var marker_cluster_e9fa940e461e0ae81908faca1f0fdc0a = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_e9fa940e461e0ae81908faca1f0fdc0a.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var marker_cluster_f385e385e9f8762d2f35e6fbfe33b146 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_f385e385e9f8762d2f35e6fbfe33b146.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var marker_cluster_b2f0094fce576c26bc01c9ed073439db = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            var circle_marker_bd3434bedddc2a62ed31a60368b652bc = L.circleMarker(
+                [37.404448, -102.612427],
+                {"bubblingMouseEvents": true, "color": "#00b300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b300", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b2f0094fce576c26bc01c9ed073439db);
+        
+    
+        var popup_4c441e2df3b1d44969e18b07536e222a = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_3a5da3c77758a9f2261b265fba7cb599 = $(`<div id="html_3a5da3c77758a9f2261b265fba7cb599" style="width: 100.0%; height: 100.0%;"><b>Wind 69 mph Non-thunderstorm (measured gust) – 4 N Springfield CO, 12/16 1435Z</b><br><b style='color:#0b6e2e'>NEW building</b> – possibly in the event area<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br><b>Owner:</b> Southeast Colorado Hospital District<br>Southeast Colorado Hospital District<br><b>Operator/tenant:</b> Southeast Colorado Hospital District - Facility Operations<br>no street address in source, near 4 N Springfield (Baca Co., CO)<br>46,694 SF footprint (aerial) · Hospital · built n/a in source<br>3.86 mi from the report · MESH at building &quot;<br><span style='color:#00873c'><b>Contact: Phone only</b></span><br><b>Owner contact:</b> Anthony Brocato (CEO; direct 719-523-2130)<br>Owner phone: <a href='tel:7195234501'>719-523-4501</a><br>Owner email: -<br><b>Operator / Tenant:</b> Southeast Colorado Hospital District - Facility Operations<br>Op contact: Bob Schaller, VP of Operations (CEO Dr. Anthony Brocato 719-523-2130; main 719-523-4501)<br>Op phone: <a href='tel:7195232124'>719-523-2124</a><br>Op email: -<br>SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)<br>~445 mi from Omaha<br><i>3.86 mi from the 69 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: Southeast Colorado Hospital District (Baca Co. special district; per OSM operator tag and district website)</i><br><a href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=37.404448,-102.612427' target='_blank'>Street View</a><div class='lead' data-lead-id='L3a1e26acdb' data-label='Southeast Colorado Hospital District | no street address in source, near 4 N Springfield (Baca Co., CO)'><small>Lead ID L3a1e26acdb</small><br><button class='callbtn'>Mark as called</button> <span class='callstat'></span></div></div>`)[0];
+                popup_4c441e2df3b1d44969e18b07536e222a.setContent(html_3a5da3c77758a9f2261b265fba7cb599);
+            
+        
+
+        circle_marker_bd3434bedddc2a62ed31a60368b652bc.bindPopup(popup_4c441e2df3b1d44969e18b07536e222a)
+        ;
+
+        
+    
+    
+            circle_marker_bd3434bedddc2a62ed31a60368b652bc.bindTooltip(
+                `<div>
+                     Southeast Colorado Hospital District - Facility Operations (wind – 4 N Springfield)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1d740637f01fb5b45bd54ef4985009f6 = L.circleMarker(
+                [35.229434, -100.608543],
+                {"bubblingMouseEvents": true, "color": "#00b300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b300", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b2f0094fce576c26bc01c9ed073439db);
+        
+    
+        var popup_7d8cb45a929cc8ade6db1a15892cf59f = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_f15ee45a4eee4e624299b3da42ef9404 = $(`<div id="html_f15ee45a4eee4e624299b3da42ef9404" style="width: 100.0%; height: 100.0%;"><b>Wind 68 mph Non-thunderstorm (measured gust) – 5 N Mclean TX, 12/16 1700Z</b><br><b style='color:#0b6e2e'>NEW building</b> – possibly in the event area<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br><b>Owner:</b> not identified (Arena of Life Cowboy Church site per OSM/Google listing)<br>not identified (Arena of Life Cowboy Church site per OSM/Google listing)<br><b>Operator/tenant:</b> Arena of Life Cowboy Church (McLean)<br>13905 I 40, TX<br>13,175 SF footprint (aerial) · Retail Trade · built n/a in source<br>4.88 mi from the report · MESH at building &quot;<br><span style='color:#00873c'><b>Contact: Phone + email</b></span><br><b>Owner contact:</b> -<br>Owner phone: -<br>Owner email: -<br><b>Operator / Tenant:</b> Arena of Life Cowboy Church (McLean)<br>Op contact: -<br>Op phone: <a href='tel:8067790260'>(806) 779-0260</a><br>Op email: <a href='mailto:info@arenaoflifechurch.org'>info@arenaoflifechurch.org</a><br>SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)<br>~487 mi from Omaha<br><i>4.88 mi from the 68 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: not identified (13905 I-40 Frontage Rd: Arena of Life Cowboy Church per OSM/Google listing; church building, parcel owner not retrieved)</i><br><a href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.229434,-100.608543' target='_blank'>Street View</a><div class='lead' data-lead-id='Lcc221e668e' data-label='not identified (Arena of Life Cowboy Church site per OSM/Google listing) | 13905 I 40, TX'><small>Lead ID Lcc221e668e</small><br><button class='callbtn'>Mark as called</button> <span class='callstat'></span></div></div>`)[0];
+                popup_7d8cb45a929cc8ade6db1a15892cf59f.setContent(html_f15ee45a4eee4e624299b3da42ef9404);
+            
+        
+
+        circle_marker_1d740637f01fb5b45bd54ef4985009f6.bindPopup(popup_7d8cb45a929cc8ade6db1a15892cf59f)
+        ;
+
+        
+    
+    
+            circle_marker_1d740637f01fb5b45bd54ef4985009f6.bindTooltip(
+                `<div>
+                     Arena of Life Cowboy Church (McLean) (wind – 5 N Mclean)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0648d98e1af712a7a72587ec97ba8fee = L.circleMarker(
+                [35.232692, -100.600209],
+                {"bubblingMouseEvents": true, "color": "#00b300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b300", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b2f0094fce576c26bc01c9ed073439db);
+        
+    
+        var popup_1ce1bd5d506abadb63bf0535831bc4ad = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_c6f9010f8dcc6e04e717f1510f0b2197 = $(`<div id="html_c6f9010f8dcc6e04e717f1510f0b2197" style="width: 100.0%; height: 100.0%;"><b>Wind 68 mph Non-thunderstorm (measured gust) – 5 N Mclean TX, 12/16 1700Z</b><br><b style='color:#0b6e2e'>NEW building</b> – possibly in the event area<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br><b>Owner:</b> not identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated)<br>not identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated)<br><b>Operator/tenant:</b> Hop Deli &amp; Bakery (listed occupant at 209 N Main St)<br>209 N Main St, Mclean, TX<br>12,103 SF footprint (aerial) · Retail Trade · built n/a in source<br>4.68 mi from the report · MESH at building &quot;<br><span style='color:#00873c'><b>Contact: Phone only</b></span><br><b>Owner contact:</b> -<br>Owner phone: -<br>Owner email: -<br><b>Operator / Tenant:</b> Hop Deli &amp; Bakery (listed occupant at 209 N Main St)<br>Op contact: -<br>Op phone: <a href='tel:8067792455'>806-779-2455</a><br>Op email: -<br>SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)<br>~487 mi from Omaha<br><i>4.68 mi from the 68 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: not identified (207-209 N Main St; directories list Hop Deli &amp; Bakery at 209 and the bank next door at 201-205 is National Bank of Commerce)</i><br><a href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.232692,-100.600209' target='_blank'>Street View</a><div class='lead' data-lead-id='L3d6565f639' data-label='not identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated) | 209 N Main St, Mclean, TX'><small>Lead ID L3d6565f639</small><br><button class='callbtn'>Mark as called</button> <span class='callstat'></span></div></div>`)[0];
+                popup_1ce1bd5d506abadb63bf0535831bc4ad.setContent(html_c6f9010f8dcc6e04e717f1510f0b2197);
+            
+        
+
+        circle_marker_0648d98e1af712a7a72587ec97ba8fee.bindPopup(popup_1ce1bd5d506abadb63bf0535831bc4ad)
+        ;
+
+        
+    
+    
+            circle_marker_0648d98e1af712a7a72587ec97ba8fee.bindTooltip(
+                `<div>
+                     Hop Deli & Bakery (listed occupant at 209 N Main St) (wind – 5 N Mclean)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5e229c9116e6865f6abcda34ec9b47a0 = L.circleMarker(
+                [35.234293, -100.599039],
+                {"bubblingMouseEvents": true, "color": "#00b300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b300", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b2f0094fce576c26bc01c9ed073439db);
+        
+    
+        var popup_4a1322ae1a10354872863ddba19503d9 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_3bd9d450b1e9e4a49fe38c0900dc0a62 = $(`<div id="html_3bd9d450b1e9e4a49fe38c0900dc0a62" style="width: 100.0%; height: 100.0%;"><b>Wind 68 mph Non-thunderstorm (measured gust) – 5 N Mclean TX, 12/16 1700Z</b><br><b style='color:#0b6e2e'>NEW building</b> – possibly in the event area<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br><b>Owner:</b> Gray County, TX (Sheriff / county building, per directory - parcel owner not retrieved)<br>Gray County, TX (Sheriff / county building, per directory - parcel owner not retrieved)<br><b>Operator/tenant:</b> Gray County Sheriff (McLean office)<br>402 N Main St, Mclean, TX<br>11,368 SF footprint (aerial) · Retail Trade · built n/a in source<br>4.58 mi from the report · MESH at building &quot;<br><span style='color:#00873c'><b>Contact: Phone only</b></span><br><b>Owner contact:</b> -<br>Owner phone: -<br>Owner email: -<br><b>Operator / Tenant:</b> Gray County Sheriff (McLean office)<br>Op contact: -<br>Op phone: <a href='tel:8067792080'>(806) 779-2080</a><br>Op email: -<br>SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)<br>~487 mi from Omaha<br><i>4.58 mi from the 68 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: Gray County (county sheriff office at 402 N Main St per business directories; parcel owner not retrieved)</i><br><a href='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=35.234293,-100.599039' target='_blank'>Street View</a><div class='lead' data-lead-id='La55ca8469d' data-label='Gray County, TX (Sheriff / county building, per directory - parcel owner not retrieved) | 402 N Main St, Mclean, TX'><small>Lead ID La55ca8469d</small><br><button class='callbtn'>Mark as called</button> <span class='callstat'></span></div></div>`)[0];
+                popup_4a1322ae1a10354872863ddba19503d9.setContent(html_3bd9d450b1e9e4a49fe38c0900dc0a62);
+            
+        
+
+        circle_marker_5e229c9116e6865f6abcda34ec9b47a0.bindPopup(popup_4a1322ae1a10354872863ddba19503d9)
+        ;
+
+        
+    
+    
+            circle_marker_5e229c9116e6865f6abcda34ec9b47a0.bindTooltip(
+                `<div>
+                     Gray County Sheriff (McLean office) (wind – 5 N Mclean)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            marker_cluster_b2f0094fce576c26bc01c9ed073439db.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var marker_cluster_64636e958bb931f6c23ec3b9e5d140a4 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_64636e958bb931f6c23ec3b9e5d140a4.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var feature_group_06dbe8c2883385bf119876d93038f7df = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_06dbe8c2883385bf119876d93038f7df.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var feature_group_67df97974ef037b061cf63df2ee5a6df = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_2ace83d8b01907c06d396930c19cd99c = L.circleMarker(
+                [37.404448, -102.612427],
+                {"bubblingMouseEvents": true, "color": "#00b300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b300", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_67df97974ef037b061cf63df2ee5a6df);
+        
+    
+        var popup_4faeb09356da5d5d755c18a68ee92b72 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_6b58fbc94161c974adc58b992cef84f8 = $(`<div id="html_6b58fbc94161c974adc58b992cef84f8" style="width: 100.0%; height: 100.0%;"><b>Southeast Colorado Hospital District</b><br>no street address in source, near 4 N Springfield (Baca Co., CO)<br><span style='color:#00873c'><b>Contact: Phone only</b></span><br><b>Owner contact:</b> Anthony Brocato (CEO; direct 719-523-2130)<br>Owner phone: <a href='tel:7195234501'>719-523-4501</a><br>Owner email: -<br><b>Operator / Tenant:</b> Southeast Colorado Hospital District - Facility Operations<br>Op contact: Bob Schaller, VP of Operations (CEO Dr. Anthony Brocato 719-523-2130; main 719-523-4501)<br>Op phone: <a href='tel:7195232124'>719-523-2124</a><br>Op email: -<br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br></div>`)[0];
+                popup_4faeb09356da5d5d755c18a68ee92b72.setContent(html_6b58fbc94161c974adc58b992cef84f8);
+            
+        
+
+        circle_marker_2ace83d8b01907c06d396930c19cd99c.bindPopup(popup_4faeb09356da5d5d755c18a68ee92b72)
+        ;
+
+        
+    
+    
+            circle_marker_2ace83d8b01907c06d396930c19cd99c.bindTooltip(
+                `<div>
+                     Southeast Colorado Hospital District (can solicit: Yes)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac26188566219253d874d30a26c7a96c = L.circleMarker(
+                [35.229434, -100.608543],
+                {"bubblingMouseEvents": true, "color": "#00b300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b300", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_67df97974ef037b061cf63df2ee5a6df);
+        
+    
+        var popup_9677918cddb8e83fcc958eb776559769 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_c6a6f7c4032c662cc52d9e368e3f071e = $(`<div id="html_c6a6f7c4032c662cc52d9e368e3f071e" style="width: 100.0%; height: 100.0%;"><b>not identified (Arena of Life Cowboy Church site per OSM/Google listing)</b><br>13905 I 40, TX<br><span style='color:#00873c'><b>Contact: Phone + email</b></span><br><b>Owner contact:</b> -<br>Owner phone: -<br>Owner email: -<br><b>Operator / Tenant:</b> Arena of Life Cowboy Church (McLean)<br>Op contact: -<br>Op phone: <a href='tel:8067790260'>(806) 779-0260</a><br>Op email: <a href='mailto:info@arenaoflifechurch.org'>info@arenaoflifechurch.org</a><br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br></div>`)[0];
+                popup_9677918cddb8e83fcc958eb776559769.setContent(html_c6a6f7c4032c662cc52d9e368e3f071e);
+            
+        
+
+        circle_marker_ac26188566219253d874d30a26c7a96c.bindPopup(popup_9677918cddb8e83fcc958eb776559769)
+        ;
+
+        
+    
+    
+            circle_marker_ac26188566219253d874d30a26c7a96c.bindTooltip(
+                `<div>
+                     not identified (Arena of Life Cowboy Church site per OSM/Google listing) (can solicit: Yes)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_fd4762c0c45949537399f275acd59b34 = L.circleMarker(
+                [35.232692, -100.600209],
+                {"bubblingMouseEvents": true, "color": "#00b300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b300", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_67df97974ef037b061cf63df2ee5a6df);
+        
+    
+        var popup_4370b76ccfee82be8fbe90024cc372c9 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_a03e4c717f4e34428293059d11bc08fe = $(`<div id="html_a03e4c717f4e34428293059d11bc08fe" style="width: 100.0%; height: 100.0%;"><b>not identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated)</b><br>209 N Main St, Mclean, TX<br><span style='color:#00873c'><b>Contact: Phone only</b></span><br><b>Owner contact:</b> -<br>Owner phone: -<br>Owner email: -<br><b>Operator / Tenant:</b> Hop Deli &amp; Bakery (listed occupant at 209 N Main St)<br>Op contact: -<br>Op phone: <a href='tel:8067792455'>806-779-2455</a><br>Op email: -<br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br></div>`)[0];
+                popup_4370b76ccfee82be8fbe90024cc372c9.setContent(html_a03e4c717f4e34428293059d11bc08fe);
+            
+        
+
+        circle_marker_fd4762c0c45949537399f275acd59b34.bindPopup(popup_4370b76ccfee82be8fbe90024cc372c9)
+        ;
+
+        
+    
+    
+            circle_marker_fd4762c0c45949537399f275acd59b34.bindTooltip(
+                `<div>
+                     not identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated) (can solicit: Yes)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bffc99115307e954df154bfe6b1ced4c = L.circleMarker(
+                [35.234293, -100.599039],
+                {"bubblingMouseEvents": true, "color": "#00b300", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00b300", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_67df97974ef037b061cf63df2ee5a6df);
+        
+    
+        var popup_dbe101bdd5d595972581b3be274d8bc6 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_3696c79b475f4ec493ef36e63b034b45 = $(`<div id="html_3696c79b475f4ec493ef36e63b034b45" style="width: 100.0%; height: 100.0%;"><b>Gray County, TX (Sheriff / county building, per directory - parcel owner not retrieved)</b><br>402 N Main St, Mclean, TX<br><span style='color:#00873c'><b>Contact: Phone only</b></span><br><b>Owner contact:</b> -<br>Owner phone: -<br>Owner email: -<br><b>Operator / Tenant:</b> Gray County Sheriff (McLean office)<br>Op contact: -<br>Op phone: <a href='tel:8067792080'>(806) 779-2080</a><br>Op email: -<br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br></div>`)[0];
+                popup_dbe101bdd5d595972581b3be274d8bc6.setContent(html_3696c79b475f4ec493ef36e63b034b45);
+            
+        
+
+        circle_marker_bffc99115307e954df154bfe6b1ced4c.bindPopup(popup_dbe101bdd5d595972581b3be274d8bc6)
+        ;
+
+        
+    
+    
+            circle_marker_bffc99115307e954df154bfe6b1ced4c.bindTooltip(
+                `<div>
+                     Gray County, TX (Sheriff / county building, per directory - parcel owner not retrieved) (can solicit: Yes)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_561cf936faecb92eb37396a6d8f47b02 = L.circleMarker(
+                [35.654864, -98.84238],
+                {"bubblingMouseEvents": true, "color": "#ff8c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8c00", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_67df97974ef037b061cf63df2ee5a6df);
+        
+    
+        var popup_5be5729cf4e0040335e7ca9dbc0ba1f2 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_8f0c648108d29aad43d4676c5c016ad4 = $(`<div id="html_8f0c648108d29aad43d4676c5c016ad4" style="width: 100.0%; height: 100.0%;"><b>not identified</b><br>no street address in source, near 6 SW Thomas (Custer Co., OK)<br><span style='color:#c25e00'><b>Contact: No phone or email found</b></span><br>Owner phone: - · Owner email: -<br>Op phone: - · Op email: -<br><span style='color:#006100'><b>Can solicit: Yes</b> (Licensed/registered)</span><br><small>Armour is licensed or registered here (general info, not legal advice)</small><br></div>`)[0];
+                popup_5be5729cf4e0040335e7ca9dbc0ba1f2.setContent(html_8f0c648108d29aad43d4676c5c016ad4);
+            
+        
+
+        circle_marker_561cf936faecb92eb37396a6d8f47b02.bindPopup(popup_5be5729cf4e0040335e7ca9dbc0ba1f2)
+        ;
+
+        
+    
+    
+            circle_marker_561cf936faecb92eb37396a6d8f47b02.bindTooltip(
+                `<div>
+                     not identified (can solicit: Yes)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ab09e7aa44747c1de32265a8cff715d2 = L.circleMarker(
+                [35.232159, -100.600416],
+                {"bubblingMouseEvents": true, "color": "#ff8c00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ff8c00", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(feature_group_67df97974ef037b061cf63df2ee5a6df);
+        
+    
+        var popup_35e5f2c06cee53bbb9f794c7b1345e73 = L.popup({
+  "maxWidth": 340,
+});
+
+        
+            
+                var html_8c25ba1ed1fb1d28bcc42d1a52093c19 = $(`<div id="html_8c25ba1ed1fb1d28bcc42d1a52093c19" style="width: 100.0%; height: 100.0%;"><b>not identified (115 N Main, historic Stubblefield Dept. Store building)</b><br>115 N Main St, Mclean, TX<br><span style='color:#c25e00'><b>Contact: No phone or email found</b></span><br>Owner phone: - · Owner email: -<br>Op phone: - · Op email: -<br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br></div>`)[0];
+                popup_35e5f2c06cee53bbb9f794c7b1345e73.setContent(html_8c25ba1ed1fb1d28bcc42d1a52093c19);
+            
+        
+
+        circle_marker_ab09e7aa44747c1de32265a8cff715d2.bindPopup(popup_35e5f2c06cee53bbb9f794c7b1345e73)
+        ;
+
+        
+    
+    
+            circle_marker_ab09e7aa44747c1de32265a8cff715d2.bindTooltip(
+                `<div>
+                     not identified (115 N Main, historic Stubblefield Dept. Store building) (can solicit: Yes)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var feature_group_baf1984d28a38f2b7c169c32a58c01d5 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var feature_group_a08aa8569473aeabf518739cadf47db9 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_a08aa8569473aeabf518739cadf47db9.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var feature_group_ad59924de517b5d470e6d09fd8f228fa = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_ad59924de517b5d470e6d09fd8f228fa.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+        function geo_json_695193af173c5971a0d803ac68f1893c_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 1,
+};
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_695193af173c5971a0d803ac68f1893c_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_695193af173c5971a0d803ac68f1893c = L.geoJson(null, {
+                onEachFeature: geo_json_695193af173c5971a0d803ac68f1893c_onEachFeature,
+            
+                pointToLayer: geo_json_695193af173c5971a0d803ac68f1893c_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_695193af173c5971a0d803ac68f1893c_add (data) {
+            geo_json_695193af173c5971a0d803ac68f1893c
+                .addData(data);
+        }
+            geo_json_695193af173c5971a0d803ac68f1893c_add({"features": [{"geometry": {"coordinates": [-102.612427, 37.404448], "type": "Point"}, "properties": {"info": "\u003cb\u003eWind 69 mph Non-thunderstorm (measured gust) \u2013 4 N Springfield CO, 12/16 1435Z\u003c/b\u003e\u003cbr\u003e\u003cb style=\u0027color:#0b6e2e\u0027\u003eNEW building\u003c/b\u003e \u2013 possibly in the event area\u003cbr\u003e\u003cspan style=\u0027color:#0b6e2e\u0027\u003e\u003cb\u003eBasis: Confirmed: measured\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cspan style=\u0027color:#006100\u0027\u003e\u003cb\u003eCan solicit: Yes\u003c/b\u003e (No state license)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eNo state license for commercial roofing; check city/county rules (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003cb\u003eOwner:\u003c/b\u003e Southeast Colorado Hospital District\u003cbr\u003eSoutheast Colorado Hospital District\u003cbr\u003e\u003cb\u003eOperator/tenant:\u003c/b\u003e Southeast Colorado Hospital District - Facility Operations\u003cbr\u003eno street address in source, near 4 N Springfield (Baca Co., CO)\u003cbr\u003e46,694 SF footprint (aerial) \u00b7 Hospital \u00b7 built n/a in source\u003cbr\u003e3.86 mi from the report \u00b7 MESH at building \u0026quot;\u003cbr\u003e\u003cspan style=\u0027color:#00873c\u0027\u003e\u003cb\u003eContact: Phone only\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cb\u003eOwner contact:\u003c/b\u003e Anthony Brocato (CEO; direct 719-523-2130)\u003cbr\u003eOwner phone: \u003ca href=\u0027tel:7195234501\u0027\u003e719-523-4501\u003c/a\u003e\u003cbr\u003eOwner email: -\u003cbr\u003e\u003cb\u003eOperator / Tenant:\u003c/b\u003e Southeast Colorado Hospital District - Facility Operations\u003cbr\u003eOp contact: Bob Schaller, VP of Operations (CEO Dr. Anthony Brocato 719-523-2130; main 719-523-4501)\u003cbr\u003eOp phone: \u003ca href=\u0027tel:7195232124\u0027\u003e719-523-2124\u003c/a\u003e\u003cbr\u003eOp email: -\u003cbr\u003eSOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)\u003cbr\u003e~445 mi from Omaha\u003cbr\u003e\u003ci\u003e3.86 mi from the 69 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: Southeast Colorado Hospital District (Baca Co. special district; per OSM operator tag and district website)\u003c/i\u003e\u003cbr\u003e\u003ca href=\u0027https://www.google.com/maps/@?api=1\u0026map_action=pano\u0026viewpoint=37.404448,-102.612427\u0027 target=\u0027_blank\u0027\u003eStreet View\u003c/a\u003e", "name": "Southeast Colorado Hospital District | no street address in source, near 4 N Springfield (Baca Co., CO) | Southeast Colorado Hospital District - Facility Operations"}, "type": "Feature"}, {"geometry": {"coordinates": [-100.608543, 35.229434], "type": "Point"}, "properties": {"info": "\u003cb\u003eWind 68 mph Non-thunderstorm (measured gust) \u2013 5 N Mclean TX, 12/16 1700Z\u003c/b\u003e\u003cbr\u003e\u003cb style=\u0027color:#0b6e2e\u0027\u003eNEW building\u003c/b\u003e \u2013 possibly in the event area\u003cbr\u003e\u003cspan style=\u0027color:#0b6e2e\u0027\u003e\u003cb\u003eBasis: Confirmed: measured\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cspan style=\u0027color:#006100\u0027\u003e\u003cb\u003eCan solicit: Yes\u003c/b\u003e (No state license)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eNo state license for commercial roofing; check city/county rules (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003cb\u003eOwner:\u003c/b\u003e not identified (Arena of Life Cowboy Church site per OSM/Google listing)\u003cbr\u003enot identified (Arena of Life Cowboy Church site per OSM/Google listing)\u003cbr\u003e\u003cb\u003eOperator/tenant:\u003c/b\u003e Arena of Life Cowboy Church (McLean)\u003cbr\u003e13905 I 40, TX\u003cbr\u003e13,175 SF footprint (aerial) \u00b7 Retail Trade \u00b7 built n/a in source\u003cbr\u003e4.88 mi from the report \u00b7 MESH at building \u0026quot;\u003cbr\u003e\u003cspan style=\u0027color:#00873c\u0027\u003e\u003cb\u003eContact: Phone + email\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cb\u003eOwner contact:\u003c/b\u003e -\u003cbr\u003eOwner phone: -\u003cbr\u003eOwner email: -\u003cbr\u003e\u003cb\u003eOperator / Tenant:\u003c/b\u003e Arena of Life Cowboy Church (McLean)\u003cbr\u003eOp contact: -\u003cbr\u003eOp phone: \u003ca href=\u0027tel:8067790260\u0027\u003e(806) 779-0260\u003c/a\u003e\u003cbr\u003eOp email: \u003ca href=\u0027mailto:info@arenaoflifechurch.org\u0027\u003einfo@arenaoflifechurch.org\u003c/a\u003e\u003cbr\u003eSOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)\u003cbr\u003e~487 mi from Omaha\u003cbr\u003e\u003ci\u003e4.88 mi from the 68 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: not identified (13905 I-40 Frontage Rd: Arena of Life Cowboy Church per OSM/Google listing; church building, parcel owner not retrieved)\u003c/i\u003e\u003cbr\u003e\u003ca href=\u0027https://www.google.com/maps/@?api=1\u0026map_action=pano\u0026viewpoint=35.229434,-100.608543\u0027 target=\u0027_blank\u0027\u003eStreet View\u003c/a\u003e", "name": "not identified (Arena of Life Cowboy Church site per OSM/Google listing) | 13905 I 40, TX | Arena of Life Cowboy Church (McLean)"}, "type": "Feature"}, {"geometry": {"coordinates": [-100.600209, 35.232692], "type": "Point"}, "properties": {"info": "\u003cb\u003eWind 68 mph Non-thunderstorm (measured gust) \u2013 5 N Mclean TX, 12/16 1700Z\u003c/b\u003e\u003cbr\u003e\u003cb style=\u0027color:#0b6e2e\u0027\u003eNEW building\u003c/b\u003e \u2013 possibly in the event area\u003cbr\u003e\u003cspan style=\u0027color:#0b6e2e\u0027\u003e\u003cb\u003eBasis: Confirmed: measured\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cspan style=\u0027color:#006100\u0027\u003e\u003cb\u003eCan solicit: Yes\u003c/b\u003e (No state license)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eNo state license for commercial roofing; check city/county rules (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003cb\u003eOwner:\u003c/b\u003e not identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated)\u003cbr\u003enot identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated)\u003cbr\u003e\u003cb\u003eOperator/tenant:\u003c/b\u003e Hop Deli \u0026amp; Bakery (listed occupant at 209 N Main St)\u003cbr\u003e209 N Main St, Mclean, TX\u003cbr\u003e12,103 SF footprint (aerial) \u00b7 Retail Trade \u00b7 built n/a in source\u003cbr\u003e4.68 mi from the report \u00b7 MESH at building \u0026quot;\u003cbr\u003e\u003cspan style=\u0027color:#00873c\u0027\u003e\u003cb\u003eContact: Phone only\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cb\u003eOwner contact:\u003c/b\u003e -\u003cbr\u003eOwner phone: -\u003cbr\u003eOwner email: -\u003cbr\u003e\u003cb\u003eOperator / Tenant:\u003c/b\u003e Hop Deli \u0026amp; Bakery (listed occupant at 209 N Main St)\u003cbr\u003eOp contact: -\u003cbr\u003eOp phone: \u003ca href=\u0027tel:8067792455\u0027\u003e806-779-2455\u003c/a\u003e\u003cbr\u003eOp email: -\u003cbr\u003eSOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)\u003cbr\u003e~487 mi from Omaha\u003cbr\u003e\u003ci\u003e4.68 mi from the 68 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: not identified (207-209 N Main St; directories list Hop Deli \u0026amp; Bakery at 209 and the bank next door at 201-205 is National Bank of Commerce)\u003c/i\u003e\u003cbr\u003e\u003ca href=\u0027https://www.google.com/maps/@?api=1\u0026map_action=pano\u0026viewpoint=35.232692,-100.600209\u0027 target=\u0027_blank\u0027\u003eStreet View\u003c/a\u003e", "name": "not identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated) | 209 N Main St, Mclean, TX | Hop Deli \u0026 Bakery (listed occupant at 209 N Main St)"}, "type": "Feature"}, {"geometry": {"coordinates": [-100.599039, 35.234293], "type": "Point"}, "properties": {"info": "\u003cb\u003eWind 68 mph Non-thunderstorm (measured gust) \u2013 5 N Mclean TX, 12/16 1700Z\u003c/b\u003e\u003cbr\u003e\u003cb style=\u0027color:#0b6e2e\u0027\u003eNEW building\u003c/b\u003e \u2013 possibly in the event area\u003cbr\u003e\u003cspan style=\u0027color:#0b6e2e\u0027\u003e\u003cb\u003eBasis: Confirmed: measured\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cspan style=\u0027color:#006100\u0027\u003e\u003cb\u003eCan solicit: Yes\u003c/b\u003e (No state license)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eNo state license for commercial roofing; check city/county rules (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003cb\u003eOwner:\u003c/b\u003e Gray County, TX (Sheriff / county building, per directory - parcel owner not retrieved)\u003cbr\u003eGray County, TX (Sheriff / county building, per directory - parcel owner not retrieved)\u003cbr\u003e\u003cb\u003eOperator/tenant:\u003c/b\u003e Gray County Sheriff (McLean office)\u003cbr\u003e402 N Main St, Mclean, TX\u003cbr\u003e11,368 SF footprint (aerial) \u00b7 Retail Trade \u00b7 built n/a in source\u003cbr\u003e4.58 mi from the report \u00b7 MESH at building \u0026quot;\u003cbr\u003e\u003cspan style=\u0027color:#00873c\u0027\u003e\u003cb\u003eContact: Phone only\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cb\u003eOwner contact:\u003c/b\u003e -\u003cbr\u003eOwner phone: -\u003cbr\u003eOwner email: -\u003cbr\u003e\u003cb\u003eOperator / Tenant:\u003c/b\u003e Gray County Sheriff (McLean office)\u003cbr\u003eOp contact: -\u003cbr\u003eOp phone: \u003ca href=\u0027tel:8067792080\u0027\u003e(806) 779-2080\u003c/a\u003e\u003cbr\u003eOp email: -\u003cbr\u003eSOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)\u003cbr\u003e~487 mi from Omaha\u003cbr\u003e\u003ci\u003e4.58 mi from the 68 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: Gray County (county sheriff office at 402 N Main St per business directories; parcel owner not retrieved)\u003c/i\u003e\u003cbr\u003e\u003ca href=\u0027https://www.google.com/maps/@?api=1\u0026map_action=pano\u0026viewpoint=35.234293,-100.599039\u0027 target=\u0027_blank\u0027\u003eStreet View\u003c/a\u003e", "name": "Gray County, TX (Sheriff / county building, per directory - parcel owner not retrieved) | 402 N Main St, Mclean, TX | Gray County Sheriff (McLean office)"}, "type": "Feature"}, {"geometry": {"coordinates": [-98.84238, 35.654864], "type": "Point"}, "properties": {"info": "\u003cb\u003eWind 70 mph Non-thunderstorm (measured gust) \u2013 6 SW Thomas OK, 12/16 2033Z\u003c/b\u003e\u003cbr\u003e\u003cb style=\u0027color:#0b6e2e\u0027\u003eNEW building\u003c/b\u003e \u2013 possibly in the event area\u003cbr\u003e\u003cspan style=\u0027color:#0b6e2e\u0027\u003e\u003cb\u003eBasis: Confirmed: measured\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cspan style=\u0027color:#006100\u0027\u003e\u003cb\u003eCan solicit: Yes\u003c/b\u003e (Licensed/registered)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eArmour is licensed or registered here (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003cb\u003eOwner:\u003c/b\u003e not identified\u003cbr\u003enot identified\u003cbr\u003e\u003cb\u003eOperator/tenant:\u003c/b\u003e not found\u003cbr\u003eno street address in source, near 6 SW Thomas (Custer Co., OK)\u003cbr\u003e10,160 SF footprint (aerial) \u00b7 Retail Trade \u00b7 built n/a in source\u003cbr\u003e3.12 mi from the report \u00b7 MESH at building \u0026quot;\u003cbr\u003e\u003cspan style=\u0027color:#c25e00\u0027\u003e\u003cb\u003eContact: No phone or email found\u003c/b\u003e\u003c/span\u003e\u003cbr\u003eOwner phone: - \u00b7 Owner email: -\u003cbr\u003eOp phone: - \u00b7 Op email: -\u003cbr\u003eSOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)\u003cbr\u003e~418 mi from Omaha\u003cbr\u003e\u003ci\u003e3.12 mi from the 70 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: not identified (rural 10,160 SF retail-class footprint near Foley, Custer Co. OK; no street address in source; free sources show no business at this footprint)\u003c/i\u003e\u003cbr\u003e\u003ca href=\u0027https://www.google.com/maps/@?api=1\u0026map_action=pano\u0026viewpoint=35.654864,-98.84238\u0027 target=\u0027_blank\u0027\u003eStreet View\u003c/a\u003e", "name": "not identified | no street address in source, near 6 SW Thomas (Custer Co., OK) | "}, "type": "Feature"}, {"geometry": {"coordinates": [-100.600416, 35.232159], "type": "Point"}, "properties": {"info": "\u003cb\u003eWind 68 mph Non-thunderstorm (measured gust) \u2013 5 N Mclean TX, 12/16 1700Z\u003c/b\u003e\u003cbr\u003e\u003cb style=\u0027color:#0b6e2e\u0027\u003eNEW building\u003c/b\u003e \u2013 possibly in the event area\u003cbr\u003e\u003cspan style=\u0027color:#0b6e2e\u0027\u003e\u003cb\u003eBasis: Confirmed: measured\u003c/b\u003e\u003c/span\u003e\u003cbr\u003e\u003cspan style=\u0027color:#006100\u0027\u003e\u003cb\u003eCan solicit: Yes\u003c/b\u003e (No state license)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eNo state license for commercial roofing; check city/county rules (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003cb\u003eOwner:\u003c/b\u003e not identified (115 N Main, historic Stubblefield Dept. Store building)\u003cbr\u003enot identified (115 N Main, historic Stubblefield Dept. Store building)\u003cbr\u003e\u003cb\u003eOperator/tenant:\u003c/b\u003e not found\u003cbr\u003e115 N Main St, Mclean, TX\u003cbr\u003e13,659 SF footprint (aerial) \u00b7 Retail Trade \u00b7 built n/a in source\u003cbr\u003e4.72 mi from the report \u00b7 MESH at building \u0026quot;\u003cbr\u003e\u003cspan style=\u0027color:#c25e00\u0027\u003e\u003cb\u003eContact: No phone or email found\u003c/b\u003e\u003c/span\u003e\u003cbr\u003eOwner phone: - \u00b7 Owner email: -\u003cbr\u003eOp phone: - \u00b7 Op email: -\u003cbr\u003eSOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)\u003cbr\u003e~487 mi from Omaha\u003cbr\u003e\u003ci\u003e4.72 mi from the 68 mph gust; verify damage at the building before any outreach. OWNER/RESEARCH NOTE: not identified (115 N Main St: historic one-story brick former Stubblefield Dept. Store; sign \u0026quot;Route 66 Antiques\u0026quot; per NR historic district form; OSM shows vacant shop)\u003c/i\u003e\u003cbr\u003e\u003ca href=\u0027https://www.google.com/maps/@?api=1\u0026map_action=pano\u0026viewpoint=35.232159,-100.600416\u0027 target=\u0027_blank\u0027\u003eStreet View\u003c/a\u003e", "name": "not identified (115 N Main, historic Stubblefield Dept. Store building) | 115 N Main St, Mclean, TX | "}, "type": "Feature"}], "type": "FeatureCollection"});
+        geo_json_695193af173c5971a0d803ac68f1893c.setStyle(function(feature) {return feature.properties.style;});
+
+        
+    
+    geo_json_695193af173c5971a0d803ac68f1893c.bindPopup(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["info"];
+    let aliases = ["info"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <td>${handleObject(layer.feature.properties[v]).toLocaleString()}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "className": "foliumpopup",
+});
+                     
+    
+            geo_json_695193af173c5971a0d803ac68f1893c.addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+        
+    
+            var geo_json_695193af173c5971a0d803ac68f1893csearchControl = new L.Control.Search({
+                layer: geo_json_695193af173c5971a0d803ac68f1893c,
+                
+                propertyName: 'name',
+                
+                collapsed: false,
+                textPlaceholder: 'Search owner, address, operator, bid request or social media lead',
+                position:'topleft',
+            
+                initial: false,
+                
+                zoom: 15,
+                
+                hideMarkerOnCollapse: true
+            
+                });
+                geo_json_695193af173c5971a0d803ac68f1893csearchControl.on('search:locationfound', function(e) {
+                    geo_json_695193af173c5971a0d803ac68f1893c.setStyle(function(feature){
+                        return feature.properties.style
+                    })
+                    
+                    if(e.layer._popup)
+                        e.layer.openPopup();
+                })
+                geo_json_695193af173c5971a0d803ac68f1893csearchControl.on('search:collapsed', function(e) {
+                        geo_json_695193af173c5971a0d803ac68f1893c.setStyle(function(feature){
+                            return feature.properties.style
+                    });
+                });
+            map_ffc9a9050f76aabeb9a27c9c59a59a35.addControl( geo_json_695193af173c5971a0d803ac68f1893csearchControl );
+
+        
+    
+            var layer_control_c497b9e776bb908016f381bcd77d46a0_layers = {
+                base_layers : {
+                    "Satellite" : tile_layer_a8f7289d1e4d827ea4e9a520650af12f,
+                    "Street map" : tile_layer_85286a6a7daa2e2b27f46697397dfcc7,
+                },
+                overlays :  {
+                    "Hail \u2013 0 ground reports 2in+ \u00b7 0 MESH 2in+ swaths \u2013 0 bldgs" : feature_group_93cdcd6905c9c636a98bf954f29aab8c,
+                    "Wind \u2013 7 gust sites 68 mph+ (thunderstorm 0 / non-thunderstorm 7; KS Kendall, OK Thomas, TX McLean, CO Springfield/Campo, Mount Washington NH; 6 solicitable bldgs, 0 no-license bldgs)" : feature_group_7c96da0d10b454247ec5a760a6f002f1,
+                    "Rain \u2013 0 gauges over 2in within 180 miles of Omaha (max 0.16in) \u2013 0 bldgs; MRMS QPE 0 cells 2in+" : feature_group_e2834b5aafa3c69196113675ea781d0e,
+                    "Rain search radius (180 miles of Omaha)" : feature_group_d5e28b8542b33ee7821f74594bc2dfbd,
+                    "Hail \u2013 no contact (orange) \u2014 0" : marker_cluster_4fb483b6b02f2069a53eb014d989bf83,
+                    "Wind \u2013 no contact (orange) \u2014 2" : marker_cluster_ecf856df1cf8a61b5e35f9e18283e0e3,
+                    "Rain \u2013 no contact (orange) \u2014 0" : marker_cluster_e9fa940e461e0ae81908faca1f0fdc0a,
+                    "Hail \u2013 with contact (green) \u2014 0" : marker_cluster_f385e385e9f8762d2f35e6fbfe33b146,
+                    "Wind \u2013 with contact (green) \u2014 4" : marker_cluster_b2f0094fce576c26bc01c9ed073439db,
+                    "Rain \u2013 with contact (green) \u2014 0" : marker_cluster_64636e958bb931f6c23ec3b9e5d140a4,
+                    "\u0026#9733; Our Assets (HailTrace) \u2014 0 hit" : feature_group_06dbe8c2883385bf119876d93038f7df,
+                    "Can solicit only (Yes/Check) \u2014 6" : feature_group_67df97974ef037b061cf63df2ee5a6df,
+                    "No-license states (not researched) \u2014 0" : feature_group_baf1984d28a38f2b7c169c32a58c01d5,
+                    "Bid Requests (square B pins) \u2014 0" : feature_group_a08aa8569473aeabf518739cadf47db9,
+                    "Social Media (round S pins) \u2014 0" : feature_group_ad59924de517b5d470e6d09fd8f228fa,
+                },
+            };
+            let layer_control_c497b9e776bb908016f381bcd77d46a0 = L.control.layers(
+                layer_control_c497b9e776bb908016f381bcd77d46a0_layers.base_layers,
+                layer_control_c497b9e776bb908016f381bcd77d46a0_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_ffc9a9050f76aabeb9a27c9c59a59a35);
+
+        
+</script>
+</html>

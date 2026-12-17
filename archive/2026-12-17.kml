@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Dec 17</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="35">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <Style id="8">
+                    <IconStyle id="9">
+                        <color>ff00ff00</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="10">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
+                <name>With contact</name>
+                <Placemark id="22">
+                    <name>Southeast Colorado Hospital District - Facility Operations (wind)</name>
+                    <description>Wind 69 mph Non-thunderstorm (measured gust) 4 N Springfield CO (1435Z 12/16) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: Southeast Colorado Hospital District
+no street address in source, near 4 N Springfield (Baca Co., CO)
+46,694 SF footprint; built n/a in source
+3.86 mi from report
+Has contact (phone/email): Yes
+Owner contact: Anthony Brocato (CEO; direct 719-523-2130)
+Owner phone: 719-523-4501
+Owner email: -
+Operator / Tenant: Southeast Colorado Hospital District - Facility Operations
+Op contact: Bob Schaller, VP of Operations (CEO Dr. Anthony Brocato 719-523-2130; main 719-523-4501)
+Op phone: 719-523-2124
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)
+445 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=37.404448,-102.612427</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="21">
+                        <coordinates>-102.612427,37.404448,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="24">
+                    <name>Arena of Life Cowboy Church (McLean) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm (measured gust) 5 N Mclean TX (1700Z 12/16) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: not identified (Arena of Life Cowboy Church site per OSM/Google listing)
+13905 I 40, TX
+13,175 SF footprint; built n/a in source
+4.88 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Arena of Life Cowboy Church (McLean)
+Op contact: -
+Op phone: (806) 779-0260
+Op email: info@arenaoflifechurch.org
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)
+487 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.229434,-100.608543</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="23">
+                        <coordinates>-100.608543,35.229434,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="26">
+                    <name>Hop Deli &amp; Bakery (listed occupant at 209 N Main St) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm (measured gust) 5 N Mclean TX (1700Z 12/16) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: not identified (207-209 N Main commercial building; historic NR 1990s owner Hugh Gately - outdated)
+209 N Main St, Mclean, TX
+12,103 SF footprint; built n/a in source
+4.68 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Hop Deli &amp; Bakery (listed occupant at 209 N Main St)
+Op contact: -
+Op phone: 806-779-2455
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)
+487 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.232692,-100.600209</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="25">
+                        <coordinates>-100.600209,35.232692,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="28">
+                    <name>Gray County Sheriff (McLean office) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm (measured gust) 5 N Mclean TX (1700Z 12/16) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: Gray County, TX (Sheriff / county building, per directory - parcel owner not retrieved)
+402 N Main St, Mclean, TX
+11,368 SF footprint; built n/a in source
+4.58 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Gray County Sheriff (McLean office)
+Op contact: -
+Op phone: (806) 779-2080
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)
+487 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.234293,-100.599039</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="27">
+                        <coordinates>-100.599039,35.234293,0.0</coordinates>
+                    </Point>
+                </Placemark>
+            </Folder>
+            <Folder id="20">
+                <Style id="2">
+                    <IconStyle id="3">
+                        <color>ff0080ff</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="4">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
+                <name>No contact</name>
+                <Placemark id="30">
+                    <name>not identified (wind)</name>
+                    <description>Wind 70 mph Non-thunderstorm (measured gust) 6 SW Thomas OK (2033Z 12/16) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: not identified
+no street address in source, near 6 SW Thomas (Custer Co., OK)
+10,160 SF footprint; built n/a in source
+3.12 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (general info, not legal advice)
+
+SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)
+418 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.654864,-98.84238</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="29">
+                        <coordinates>-98.84238,35.654864,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="32">
+                    <name>not identified (115 N Main, historic Stubblefield Dept. Stor (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm (measured gust) 5 N Mclean TX (1700Z 12/16) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: not identified (115 N Main, historic Stubblefield Dept. Store building)
+115 N Main St, Mclean, TX
+13,659 SF footprint; built n/a in source
+4.72 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+
+SOS: Not matched: TX/OK/CO Secretary of State business lookups are interactive/JS sites (browser/CAPTCHA needed, not used); county assessor/appraisal-district owner not retrievable via free API (Gray CAD eSearch / Custer Co. / Baca Co. portals not machine-readable)
+487 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=35.232159,-100.600416</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="31">
+                        <coordinates>-100.600416,35.232159,0.0</coordinates>
+                    </Point>
+                </Placemark>
+            </Folder>
+            <Placemark id="37">
+                <name>119 mph Mount Washington (MWN ASOS/AWOS) NH - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 119 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); NH: no state commercial roofing license (can solicit)</description>
+                <Point id="36">
+                    <coordinates>-71.3035,44.2708,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="39">
+                <name>71 mph 10 S Kendall KS - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 71 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); KS: Armour licensed/registered (can solicit)</description>
+                <Point id="38">
+                    <coordinates>-101.52,37.79,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="41">
+                <name>70 mph 6 SW Thomas OK - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 70 mph measured non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); OK: Armour licensed/registered (can solicit)</description>
+                <Point id="40">
+                    <coordinates>-98.79,35.67,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="43">
+                <name>70 mph 4 SW Campo CO - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 70 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); CO: no state commercial roofing license (can solicit; check local rules) - LATE-FILED LSR</description>
+                <Point id="42">
+                    <coordinates>-102.63,37.06,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="45">
+                <name>69 mph 4 N Springfield CO - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 69 mph measured non-thunderstorm gust; 1 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); CO: no state commercial roofing license (can solicit; check local rules)</description>
+                <Point id="44">
+                    <coordinates>-102.62,37.46,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="47">
+                <name>68 mph 5 N Mclean TX - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 68 mph measured non-thunderstorm gust; 4 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); TX: no state commercial roofing license (can solicit)</description>
+                <Point id="46">
+                    <coordinates>-100.61,35.3,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="49">
+                <name>68 mph 9 S Springfield CO - Non-thunderstorm (measured gust)</name>
+                <description>Basis: Confirmed: measured
+QUALIFIES - 68 mph measured non-thunderstorm gust; 0 C/I buildings &gt;=10,000 SF within 5 mi (FEMA/ORNL USA Structures; each building assigned to its strongest gust within 5 mi); CO: no state commercial roofing license (can solicit; check local rules) - LATE-FILED LSR</description>
+                <Point id="48">
+                    <coordinates>-102.62,37.28,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="33">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="34">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="50">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="51">
+            <name>No-license states (not researched) — 0</name>
+        </Folder>
+        <Folder id="52">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="53">
+            <name>Social Media — 0 (0 with phone/email)</name>
+        </Folder>
+    </Document>
+</kml>
