@@ -1,0 +1,3532 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Dec 27</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="23">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+            <Placemark id="25">
+                <name>Linden TX 1.25" (6:20 PM CST 12/26, 576 mi)</name>
+                <Point id="24">
+                    <coordinates>576.3,1.25,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="27">
+                <name>Maud TX 1.00" (6:15 PM CST 12/26, 555 mi)</name>
+                <Point id="26">
+                    <coordinates>554.6,1.0,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="29">
+                <name>3 S Bloomburg TX 1.00" (6:53 PM CST 12/26, 573 mi)</name>
+                <Point id="28">
+                    <coordinates>573.0,1.0,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="31">
+                <name>5 NE Linden TX 1.00" (6:30 PM CST 12/26, 574 mi)</name>
+                <Point id="30">
+                    <coordinates>574.2,1.0,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33">
+                <name>4 NE Horatio AR 0.88" (5:30 PM CST 12/26, 511 mi)</name>
+                <Point id="32">
+                    <coordinates>511.3,0.88,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="35">
+                <name>Hooks TX 0.75" (6:10 PM CST 12/26, 546 mi)</name>
+                <Point id="34">
+                    <coordinates>545.5,0.75,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="20">
+                <name>No contact</name>
+            </Folder>
+            <Placemark id="37">
+                <name>96 mph 6 S Mission OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (late-filed)</description>
+                <Point id="36">
+                    <coordinates>-118.62,45.58,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="39">
+                <name>90 mph Crystal Summit WA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (late-filed)</description>
+                <Point id="38">
+                    <coordinates>-121.5,46.94,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="41">
+                <name>89 mph 6 S Adams OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="40">
+                    <coordinates>-118.58,45.68,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="43">
+                <name>87 mph 7 SE Walla Walla East OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="42">
+                    <coordinates>-118.18,45.99,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="45">
+                <name>87 mph 9 S Pilot Rock OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="44">
+                    <coordinates>-118.86,45.35,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="47">
+                <name>83 mph 5 S Mission OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="46">
+                    <coordinates>-118.64,45.6,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="49">
+                <name>81 mph Sunrise Upper WA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (late-filed)</description>
+                <Point id="48">
+                    <coordinates>-121.65,46.92,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="51">
+                <name>78 mph 6 SE Mission OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="50">
+                    <coordinates>-118.62,45.6,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="53">
+                <name>78 mph Mount Washington (KMWN ASOS) NH - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="52">
+                    <coordinates>-71.3033,44.27,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="55">
+                <name>72 mph 1 S Livingston MT - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="54">
+                    <coordinates>-110.55,45.64,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="57">
+                <name>71 mph 16 S Hansen ID - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="56">
+                    <coordinates>-114.32,42.3,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="59">
+                <name>71 mph 7 S Joseph OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="58">
+                    <coordinates>-117.18,45.26,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="61">
+                <name>70 mph 8 S Dodge WA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="60">
+                    <coordinates>-117.77,46.41,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="63">
+                <name>70 mph 2 NE Milton-Freewater OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="62">
+                    <coordinates>-118.35,45.95,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="65">
+                <name>68 mph 7 SE Mission OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="64">
+                    <coordinates>-118.6,45.59,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="67">
+                <name>68 mph 3 E Pilot Rock OR - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="66">
+                    <coordinates>-118.78,45.49,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="21">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="22">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="68">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="69">
+            <Style id="72">
+                <IconStyle id="73">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="74">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="77">
+                <IconStyle id="78">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="79">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="82">
+                <IconStyle id="83">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="84">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="87">
+                <IconStyle id="88">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="89">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="92">
+                <IconStyle id="93">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="94">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="97">
+                <IconStyle id="98">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="99">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="102">
+                <IconStyle id="103">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="104">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="107">
+                <IconStyle id="108">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="109">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="112">
+                <IconStyle id="113">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="114">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="117">
+                <IconStyle id="118">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="119">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="122">
+                <IconStyle id="123">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="124">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="127">
+                <IconStyle id="128">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="129">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="132">
+                <IconStyle id="133">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="134">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="137">
+                <IconStyle id="138">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="139">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="142">
+                <IconStyle id="143">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="144">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="147">
+                <IconStyle id="148">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="149">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="152">
+                <IconStyle id="153">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="154">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="157">
+                <IconStyle id="158">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="159">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="162">
+                <IconStyle id="163">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="164">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="167">
+                <IconStyle id="168">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="169">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="172">
+                <IconStyle id="173">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="174">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="177">
+                <IconStyle id="178">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="179">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="182">
+                <IconStyle id="183">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="184">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="187">
+                <IconStyle id="188">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="189">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="192">
+                <IconStyle id="193">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="194">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="197">
+                <IconStyle id="198">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="199">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="202">
+                <IconStyle id="203">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="204">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="207">
+                <IconStyle id="208">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="209">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="212">
+                <IconStyle id="213">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="214">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="217">
+                <IconStyle id="218">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="219">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="222">
+                <IconStyle id="223">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="224">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="227">
+                <IconStyle id="228">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="229">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="232">
+                <IconStyle id="233">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="234">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="237">
+                <IconStyle id="238">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="239">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="242">
+                <IconStyle id="243">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="244">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="247">
+                <IconStyle id="248">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="249">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="252">
+                <IconStyle id="253">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="254">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="257">
+                <IconStyle id="258">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="259">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="262">
+                <IconStyle id="263">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="264">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="267">
+                <IconStyle id="268">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="269">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="272">
+                <IconStyle id="273">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="274">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="277">
+                <IconStyle id="278">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="279">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="282">
+                <IconStyle id="283">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="284">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="287">
+                <IconStyle id="288">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="289">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="292">
+                <IconStyle id="293">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="294">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="297">
+                <IconStyle id="298">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="299">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="302">
+                <IconStyle id="303">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="304">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="307">
+                <IconStyle id="308">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="309">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="312">
+                <IconStyle id="313">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="314">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="317">
+                <IconStyle id="318">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="319">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="322">
+                <IconStyle id="323">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="324">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="327">
+                <IconStyle id="328">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="329">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="332">
+                <IconStyle id="333">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="334">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="337">
+                <IconStyle id="338">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="339">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="342">
+                <IconStyle id="343">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="344">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="347">
+                <IconStyle id="348">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="349">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="352">
+                <IconStyle id="353">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="354">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="357">
+                <IconStyle id="358">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="359">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="362">
+                <IconStyle id="363">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="364">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="367">
+                <IconStyle id="368">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="369">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="372">
+                <IconStyle id="373">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="374">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="377">
+                <IconStyle id="378">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="379">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="382">
+                <IconStyle id="383">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="384">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="387">
+                <IconStyle id="388">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="389">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="392">
+                <IconStyle id="393">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="394">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="397">
+                <IconStyle id="398">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="399">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="402">
+                <IconStyle id="403">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="404">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="407">
+                <IconStyle id="408">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="409">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="412">
+                <IconStyle id="413">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="414">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="417">
+                <IconStyle id="418">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="419">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="422">
+                <IconStyle id="423">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="424">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="427">
+                <IconStyle id="428">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="429">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="432">
+                <IconStyle id="433">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="434">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="437">
+                <IconStyle id="438">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="439">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="442">
+                <IconStyle id="443">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="444">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="447">
+                <IconStyle id="448">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="449">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="452">
+                <IconStyle id="453">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="454">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="457">
+                <IconStyle id="458">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="459">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="462">
+                <IconStyle id="463">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="464">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="467">
+                <IconStyle id="468">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="469">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="472">
+                <IconStyle id="473">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="474">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="477">
+                <IconStyle id="478">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="479">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="482">
+                <IconStyle id="483">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="484">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="487">
+                <IconStyle id="488">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="489">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="492">
+                <IconStyle id="493">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="494">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="497">
+                <IconStyle id="498">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="499">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="502">
+                <IconStyle id="503">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="504">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="507">
+                <IconStyle id="508">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="509">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="512">
+                <IconStyle id="513">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="514">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="517">
+                <IconStyle id="518">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="519">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="522">
+                <IconStyle id="523">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="524">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="527">
+                <IconStyle id="528">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="529">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="532">
+                <IconStyle id="533">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="534">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="537">
+                <IconStyle id="538">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="539">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="542">
+                <IconStyle id="543">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="544">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="547">
+                <IconStyle id="548">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="549">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="552">
+                <IconStyle id="553">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="554">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="557">
+                <IconStyle id="558">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="559">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="562">
+                <IconStyle id="563">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="564">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="567">
+                <IconStyle id="568">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="569">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="572">
+                <IconStyle id="573">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="574">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="577">
+                <IconStyle id="578">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="579">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="582">
+                <IconStyle id="583">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="584">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="587">
+                <IconStyle id="588">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="589">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="592">
+                <IconStyle id="593">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="594">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="597">
+                <IconStyle id="598">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="599">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="602">
+                <IconStyle id="603">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="604">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="607">
+                <IconStyle id="608">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="609">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="612">
+                <IconStyle id="613">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="614">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="617">
+                <IconStyle id="618">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="619">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="622">
+                <IconStyle id="623">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="624">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="627">
+                <IconStyle id="628">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="629">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="632">
+                <IconStyle id="633">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="634">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="637">
+                <IconStyle id="638">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="639">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="642">
+                <IconStyle id="643">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="644">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="647">
+                <IconStyle id="648">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="649">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="652">
+                <IconStyle id="653">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="654">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="657">
+                <IconStyle id="658">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="659">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="662">
+                <IconStyle id="663">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="664">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="667">
+                <IconStyle id="668">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="669">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="672">
+                <IconStyle id="673">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="674">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="677">
+                <IconStyle id="678">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="679">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="682">
+                <IconStyle id="683">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="684">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="687">
+                <IconStyle id="688">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="689">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="692">
+                <IconStyle id="693">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="694">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="697">
+                <IconStyle id="698">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="699">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="702">
+                <IconStyle id="703">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="704">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="707">
+                <IconStyle id="708">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="709">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="712">
+                <IconStyle id="713">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="714">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="717">
+                <IconStyle id="718">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="719">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="722">
+                <IconStyle id="723">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="724">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="727">
+                <IconStyle id="728">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="729">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="732">
+                <IconStyle id="733">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="734">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="737">
+                <IconStyle id="738">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="739">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="742">
+                <IconStyle id="743">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="744">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="747">
+                <IconStyle id="748">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="749">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="752">
+                <IconStyle id="753">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="754">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>No-license states (not researched) — 137</name>
+            <Placemark id="71">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,253 SF
+89 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#72</styleUrl>
+                <Point id="70">
+                    <coordinates>-118.62583751016409,45.71833825877933,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="76">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,412 SF
+83 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#77</styleUrl>
+                <Point id="75">
+                    <coordinates>-118.68152454040934,45.64381957739808,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="81">
+                <name>No-license MT: MT</name>
+                <description>No-license state (not researched)
+MT
+MT · 11,147 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#82</styleUrl>
+                <Point id="80">
+                    <coordinates>-110.50594925370491,45.69101938748824,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="86">
+                <name>No-license MT: 1 GLASSYBABY LANE, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+1 GLASSYBABY LANE, LIVINGSTON, MT, 59047
+MT · 58,411 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#87</styleUrl>
+                <Point id="85">
+                    <coordinates>-110.50724530785253,45.688416421016235,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="91">
+                <name>No-license MT: 3 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+3 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 10,060 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#92</styleUrl>
+                <Point id="90">
+                    <coordinates>-110.51210316036911,45.68398578598271,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="96">
+                <name>No-license MT: 7 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+7 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 20,386 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#97</styleUrl>
+                <Point id="95">
+                    <coordinates>-110.51207986022862,45.68317394417925,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="101">
+                <name>No-license MT: 11 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+11 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 16,802 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#102</styleUrl>
+                <Point id="100">
+                    <coordinates>-110.51132663866912,45.68257787641139,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="106">
+                <name>No-license MT: 6 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+6 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 10,777 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#107</styleUrl>
+                <Point id="105">
+                    <coordinates>-110.5133668315821,45.68320702427431,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="111">
+                <name>No-license MT: 6 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+6 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 10,232 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#112</styleUrl>
+                <Point id="110">
+                    <coordinates>-110.5132720878083,45.68307736494831,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="116">
+                <name>No-license MT: MT</name>
+                <description>No-license state (not researched)
+MT
+MT · 11,244 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#117</styleUrl>
+                <Point id="115">
+                    <coordinates>-110.51017876715332,45.68141113231534,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="121">
+                <name>No-license MT: 21 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+21 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 14,483 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#122</styleUrl>
+                <Point id="120">
+                    <coordinates>-110.51041524761254,45.6815376987846,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="126">
+                <name>No-license MT: 21 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+21 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 14,011 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#127</styleUrl>
+                <Point id="125">
+                    <coordinates>-110.5105194708716,45.68170106770637,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="131">
+                <name>No-license MT: 29 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+29 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 11,952 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#132</styleUrl>
+                <Point id="130">
+                    <coordinates>-110.5128437007854,45.680655297234374,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="136">
+                <name>No-license MT: 29 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+29 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 11,952 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#137</styleUrl>
+                <Point id="135">
+                    <coordinates>-110.51303594184955,45.68050153344687,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="141">
+                <name>No-license MT: 33 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+33 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 11,219 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#142</styleUrl>
+                <Point id="140">
+                    <coordinates>-110.51243253273861,45.679807312495896,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="146">
+                <name>No-license MT: MT</name>
+                <description>No-license state (not researched)
+MT
+MT · 12,424 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#147</styleUrl>
+                <Point id="145">
+                    <coordinates>-110.51190506732374,45.67947847612405,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="151">
+                <name>No-license MT: MT</name>
+                <description>No-license state (not researched)
+MT
+MT · 10,087 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#152</styleUrl>
+                <Point id="150">
+                    <coordinates>-110.51339431223064,45.680233753073274,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="156">
+                <name>No-license MT: MT</name>
+                <description>No-license state (not researched)
+MT
+MT · 10,898 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#157</styleUrl>
+                <Point id="155">
+                    <coordinates>-110.51488825326095,45.6801180488418,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="161">
+                <name>No-license MT: 47 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+47 BUSINESS PARK ROAD, LIVINGSTON, MT, 59047
+MT · 12,424 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#162</styleUrl>
+                <Point id="160">
+                    <coordinates>-110.51424206577103,45.678372930714275,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="166">
+                <name>No-license MT: 207 ANTELOPE DRIVE, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+207 ANTELOPE DRIVE, LIVINGSTON, MT, 59047
+MT · 23,686 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#167</styleUrl>
+                <Point id="165">
+                    <coordinates>-110.60862159231577,45.652179209750216,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="171">
+                <name>No-license MT: 100 PFL WAY, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+100 PFL WAY, LIVINGSTON, MT, 59047
+MT · 93,477 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#172</styleUrl>
+                <Point id="170">
+                    <coordinates>-110.60621002122188,45.652084271669054,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="176">
+                <name>No-license MT: 320 ALPENGLOW LANE, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+320 ALPENGLOW LANE, LIVINGSTON, MT, 59047
+MT · 66,506 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#177</styleUrl>
+                <Point id="175">
+                    <coordinates>-110.52674650044617,45.67520898480127,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="181">
+                <name>No-license MT: 110 NORTH N STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+110 NORTH N STREET, LIVINGSTON, MT, 59047
+MT · 13,608 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#182</styleUrl>
+                <Point id="180">
+                    <coordinates>-110.54642718915254,45.66922687041918,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="186">
+                <name>No-license MT: 1110 EAST PARK STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+1110 EAST PARK STREET, LIVINGSTON, MT, 59047
+MT · 18,128 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#187</styleUrl>
+                <Point id="185">
+                    <coordinates>-110.54878829033201,45.6687551255307,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="191">
+                <name>No-license MT: 704 EAST GALLATIN STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+704 EAST GALLATIN STREET, LIVINGSTON, MT, 59047
+MT · 39,218 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#192</styleUrl>
+                <Point id="190">
+                    <coordinates>-110.55806903183893,45.66807084401095,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="196">
+                <name>No-license MT: 107 NORTH M STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+107 NORTH M STREET, LIVINGSTON, MT, 59047
+MT · 12,745 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#197</styleUrl>
+                <Point id="195">
+                    <coordinates>-110.54828773435904,45.66833808554892,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="201">
+                <name>No-license MT: 704 EAST GALLATIN STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+704 EAST GALLATIN STREET, LIVINGSTON, MT, 59047
+MT · 11,716 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#202</styleUrl>
+                <Point id="200">
+                    <coordinates>-110.55807083311937,45.66686590414249,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="206">
+                <name>No-license MT: 924 EAST PARK STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+924 EAST PARK STREET, LIVINGSTON, MT, 59047
+MT · 13,962 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#207</styleUrl>
+                <Point id="205">
+                    <coordinates>-110.55087656603708,45.66740681737891,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="211">
+                <name>No-license MT: MT</name>
+                <description>No-license state (not researched)
+MT
+MT · 11,837 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#212</styleUrl>
+                <Point id="210">
+                    <coordinates>-110.57210556234277,45.656015111521356,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="216">
+                <name>No-license MT: 1106 WEST PARK STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+1106 WEST PARK STREET, LIVINGSTON, MT, 59047
+MT · 52,873 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#217</styleUrl>
+                <Point id="215">
+                    <coordinates>-110.57288562856753,45.65478947017363,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="221">
+                <name>No-license MT: 46 VIEW VISTA DRIVE, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+46 VIEW VISTA DRIVE, LIVINGSTON, MT, 59047
+MT · 16,675 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#222</styleUrl>
+                <Point id="220">
+                    <coordinates>-110.54691758374923,45.66033714293597,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="226">
+                <name>No-license MT: 2222 WILLOW DRIVE, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+2222 WILLOW DRIVE, LIVINGSTON, MT, 59047
+MT · 16,811 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#227</styleUrl>
+                <Point id="225">
+                    <coordinates>-110.57865178113349,45.64188884000295,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="231">
+                <name>No-license MT: 5237 UNITED STATES HIGHWAY 89 SOUTH, LIVINGSTON, M</name>
+                <description>No-license state (not researched)
+5237 UNITED STATES HIGHWAY 89 SOUTH, LIVINGSTON, MT, 59047
+MT · 15,512 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#232</styleUrl>
+                <Point id="230">
+                    <coordinates>-110.57680423676253,45.633726244300924,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="236">
+                <name>No-license MT: 322 SOUTH MAIN STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+322 SOUTH MAIN STREET, LIVINGSTON, MT, 59047
+MT · 39,779 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#237</styleUrl>
+                <Point id="235">
+                    <coordinates>-110.55777026637107,45.65886937487433,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="241">
+                <name>No-license MT: MT</name>
+                <description>No-license state (not researched)
+MT
+MT · 12,548 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#242</styleUrl>
+                <Point id="240">
+                    <coordinates>-110.5478022206263,45.65951735331349,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="246">
+                <name>No-license MT: 5237 UNITED STATES HIGHWAY 89 SOUTH, LIVINGSTON, M</name>
+                <description>No-license state (not researched)
+5237 UNITED STATES HIGHWAY 89 SOUTH, LIVINGSTON, MT, 59047
+MT · 11,637 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#247</styleUrl>
+                <Point id="245">
+                    <coordinates>-110.57676460082888,45.63446982537678,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="251">
+                <name>No-license MT: 1217 WEST PARK STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+1217 WEST PARK STREET, LIVINGSTON, MT, 59047
+MT · 46,603 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#252</styleUrl>
+                <Point id="250">
+                    <coordinates>-110.57082848264274,45.65239138759644,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="256">
+                <name>No-license MT: 2221 WILLOW DRIVE, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+2221 WILLOW DRIVE, LIVINGSTON, MT, 59047
+MT · 16,151 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#257</styleUrl>
+                <Point id="255">
+                    <coordinates>-110.57698168608701,45.6418815892112,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="261">
+                <name>No-license MT: 1313 WEST PARK STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+1313 WEST PARK STREET, LIVINGSTON, MT, 59047
+MT · 29,268 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#262</styleUrl>
+                <Point id="260">
+                    <coordinates>-110.57140464454275,45.6512428913769,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="266">
+                <name>No-license MT: 2420 PARK STREET SOUTH, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+2420 PARK STREET SOUTH, LIVINGSTON, MT, 59047
+MT · 45,528 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#267</styleUrl>
+                <Point id="265">
+                    <coordinates>-110.57629470296611,45.63893214615789,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="271">
+                <name>No-license MT: 422 SOUTH MAIN STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+422 SOUTH MAIN STREET, LIVINGSTON, MT, 59047
+MT · 14,985 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#272</styleUrl>
+                <Point id="270">
+                    <coordinates>-110.55645229966974,45.657714509306075,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="276">
+                <name>No-license MT: 5242 UNITED STATES HIGHWAY 89 SOUTH, LIVINGSTON, M</name>
+                <description>No-license state (not researched)
+5242 UNITED STATES HIGHWAY 89 SOUTH, LIVINGSTON, MT, 59047
+MT · 16,880 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#277</styleUrl>
+                <Point id="275">
+                    <coordinates>-110.57509073100393,45.635097393598436,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="281">
+                <name>No-license MT: 2120 PARK STREET SOUTH, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+2120 PARK STREET SOUTH, LIVINGSTON, MT, 59047
+MT · 47,526 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#282</styleUrl>
+                <Point id="280">
+                    <coordinates>-110.57578215206044,45.64228588232504,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="286">
+                <name>No-license MT: 1409 WEST PARK STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+1409 WEST PARK STREET, LIVINGSTON, MT, 59047
+MT · 15,500 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#287</styleUrl>
+                <Point id="285">
+                    <coordinates>-110.57159280893879,45.64977888509213,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="291">
+                <name>No-license MT: 1415 WEST PARK STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+1415 WEST PARK STREET, LIVINGSTON, MT, 59047
+MT · 13,223 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#292</styleUrl>
+                <Point id="290">
+                    <coordinates>-110.57154155273862,45.649376964268804,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="296">
+                <name>No-license MT: 504 SOUTH 13TH STREET, LIVINGSTON, MT, 59047</name>
+                <description>No-license state (not researched)
+504 SOUTH 13TH STREET, LIVINGSTON, MT, 59047
+MT · 34,373 SF
+72 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount. Independent contractors with no employees are exempt. (general info, not legal advice)</description>
+                <styleUrl>#297</styleUrl>
+                <Point id="295">
+                    <coordinates>-110.569329799202,45.649308797169844,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="301">
+                <name>No-license WA: 3978 PEPPERS BRIDGE ROAD, WA, 99362</name>
+                <description>No-license state (not researched)
+3978 PEPPERS BRIDGE ROAD, WA, 99362
+WA · 12,788 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State registration; threshold: Any amount (general info, not legal advice)</description>
+                <styleUrl>#302</styleUrl>
+                <Point id="300">
+                    <coordinates>-118.38498005028586,46.014189944026114,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="306">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,341 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#307</styleUrl>
+                <Point id="305">
+                    <coordinates>-118.44519886161488,45.96148848268715,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="311">
+                <name>No-license WA: 1564 WHITELEY ROAD, WA, 99362</name>
+                <description>No-license state (not researched)
+1564 WHITELEY ROAD, WA, 99362
+WA · 10,693 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State registration; threshold: Any amount (general info, not legal advice)</description>
+                <styleUrl>#312</styleUrl>
+                <Point id="310">
+                    <coordinates>-118.36005857563674,46.01349079010382,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="316">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,188 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#317</styleUrl>
+                <Point id="315">
+                    <coordinates>-118.4323956906232,45.94852856784231,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="321">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 14,265 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#322</styleUrl>
+                <Point id="320">
+                    <coordinates>-118.38814260673144,45.99365139521288,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="326">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 27,295 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#327</styleUrl>
+                <Point id="325">
+                    <coordinates>-118.38926661537987,45.990582015254844,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="331">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,080 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#332</styleUrl>
+                <Point id="330">
+                    <coordinates>-118.3892483556216,45.990052358695,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="336">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 40,933 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#337</styleUrl>
+                <Point id="335">
+                    <coordinates>-118.40247352368527,45.98112139647101,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="341">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 34,466 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#342</styleUrl>
+                <Point id="340">
+                    <coordinates>-118.38918958895091,45.98931991614543,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="346">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 22,106 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#347</styleUrl>
+                <Point id="345">
+                    <coordinates>-118.38667708879082,45.989307699812436,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="351">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 50,084 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#352</styleUrl>
+                <Point id="350">
+                    <coordinates>-118.3822913047348,45.914269951756424,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="356">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 37,300 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#357</styleUrl>
+                <Point id="355">
+                    <coordinates>-118.40458418581143,45.94209272570702,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="361">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 22,523 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#362</styleUrl>
+                <Point id="360">
+                    <coordinates>-118.40457413239699,45.9428795393352,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="366">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 10,602 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#367</styleUrl>
+                <Point id="365">
+                    <coordinates>-118.4039944893193,45.94072989049255,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="371">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 11,973 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#372</styleUrl>
+                <Point id="370">
+                    <coordinates>-118.40366453699113,45.94092659412138,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="376">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 53,648 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#377</styleUrl>
+                <Point id="375">
+                    <coordinates>-118.40390473120436,45.94209156963183,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="381">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 13,042 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#382</styleUrl>
+                <Point id="380">
+                    <coordinates>-118.38665209359993,45.976562892461466,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="386">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 43,276 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#387</styleUrl>
+                <Point id="385">
+                    <coordinates>-118.40066916686635,45.939978398373356,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="391">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 52,915 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#392</styleUrl>
+                <Point id="390">
+                    <coordinates>-118.40052260403739,45.940527336309906,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="396">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 25,221 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#397</styleUrl>
+                <Point id="395">
+                    <coordinates>-118.37853953321496,45.92027492168213,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="401">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 47,874 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#402</styleUrl>
+                <Point id="400">
+                    <coordinates>-118.3990489794236,45.94000018627962,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="406">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 61,510 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#407</styleUrl>
+                <Point id="405">
+                    <coordinates>-118.39873327127017,45.93964197086266,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="411">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 40,688 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#412</styleUrl>
+                <Point id="410">
+                    <coordinates>-118.38025880100693,45.92138696340179,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="416">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 27,927 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#417</styleUrl>
+                <Point id="415">
+                    <coordinates>-118.37873678709244,45.92066613361394,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="421">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 53,325 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#422</styleUrl>
+                <Point id="420">
+                    <coordinates>-118.37994722236022,45.92216913158999,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="426">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 13,036 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#427</styleUrl>
+                <Point id="425">
+                    <coordinates>-118.39776767041586,45.94067353736239,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="431">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 14,898 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#432</styleUrl>
+                <Point id="430">
+                    <coordinates>-118.39794437459747,45.941362094583155,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="436">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 10,275 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#437</styleUrl>
+                <Point id="435">
+                    <coordinates>-118.38033857831614,45.92278867954878,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="441">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 15,264 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#442</styleUrl>
+                <Point id="440">
+                    <coordinates>-118.39769537498448,45.94174643508558,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="446">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 22,103 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#447</styleUrl>
+                <Point id="445">
+                    <coordinates>-118.39767197127888,45.94262156277024,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="451">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,050 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#452</styleUrl>
+                <Point id="450">
+                    <coordinates>-118.39712282926712,45.94088055571877,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="456">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 15,418 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#457</styleUrl>
+                <Point id="455">
+                    <coordinates>-118.38323968191332,45.92500232146108,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="461">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 13,880 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#462</styleUrl>
+                <Point id="460">
+                    <coordinates>-118.39637125681566,45.939224433273466,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="466">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 13,051 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#467</styleUrl>
+                <Point id="465">
+                    <coordinates>-118.38356826155618,45.92552426692976,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="471">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,518 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#472</styleUrl>
+                <Point id="470">
+                    <coordinates>-118.39676024851823,45.940814570724086,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="476">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 14,123 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#477</styleUrl>
+                <Point id="475">
+                    <coordinates>-118.38383905988985,45.92589981745406,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="481">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 16,947 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#482</styleUrl>
+                <Point id="480">
+                    <coordinates>-118.39709124880346,45.94174383271653,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="486">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,041 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#487</styleUrl>
+                <Point id="485">
+                    <coordinates>-118.39708155774663,45.94258720013645,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="491">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 30,092 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#492</styleUrl>
+                <Point id="490">
+                    <coordinates>-118.38425767186837,45.92657397040632,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="496">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 13,714 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#497</styleUrl>
+                <Point id="495">
+                    <coordinates>-118.39662165023007,45.94227316985346,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="501">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 16,578 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#502</styleUrl>
+                <Point id="500">
+                    <coordinates>-118.39548662444389,45.9398169592889,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="506">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,860 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#507</styleUrl>
+                <Point id="505">
+                    <coordinates>-118.38313004648327,45.92618651650996,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="511">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 10,172 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#512</styleUrl>
+                <Point id="510">
+                    <coordinates>-118.39548179377205,45.94018188947453,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="516">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,395 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#517</styleUrl>
+                <Point id="515">
+                    <coordinates>-118.38358661982537,45.92677040776051,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="521">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 36,056 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#522</styleUrl>
+                <Point id="520">
+                    <coordinates>-118.39369019462691,45.93760092549194,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="526">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,942 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#527</styleUrl>
+                <Point id="525">
+                    <coordinates>-118.39385160518584,45.939845814800194,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="531">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 41,360 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#532</styleUrl>
+                <Point id="530">
+                    <coordinates>-118.39249580331757,45.93789440331243,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="536">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,065 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#537</styleUrl>
+                <Point id="535">
+                    <coordinates>-118.38872636443037,45.9326433663563,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="541">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 22,351 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#542</styleUrl>
+                <Point id="540">
+                    <coordinates>-118.39318454272973,45.93882526702092,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="546">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 48,077 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#547</styleUrl>
+                <Point id="545">
+                    <coordinates>-118.39354750660036,45.940514309697015,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="551">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 14,749 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#552</styleUrl>
+                <Point id="550">
+                    <coordinates>-118.3932080883464,45.93986370325137,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="556">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 13,529 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#557</styleUrl>
+                <Point id="555">
+                    <coordinates>-118.3936375446011,45.9418068140319,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="561">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 13,762 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#562</styleUrl>
+                <Point id="560">
+                    <coordinates>-118.38785889469871,45.966821886219876,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="566">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 50,233 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#567</styleUrl>
+                <Point id="565">
+                    <coordinates>-118.39140846327906,45.93804233371465,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="571">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 114,994 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#572</styleUrl>
+                <Point id="570">
+                    <coordinates>-118.39187738795528,45.93889449610504,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="576">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 21,229 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#577</styleUrl>
+                <Point id="575">
+                    <coordinates>-118.38837824750955,45.93424114589688,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="581">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,285 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#582</styleUrl>
+                <Point id="580">
+                    <coordinates>-118.39030999231473,45.96254036926511,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="586">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 18,869 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#587</styleUrl>
+                <Point id="585">
+                    <coordinates>-118.38984208300583,45.93755350946095,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="591">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,454 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#592</styleUrl>
+                <Point id="590">
+                    <coordinates>-118.39088913972121,45.93983316708125,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="596">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,521 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#597</styleUrl>
+                <Point id="595">
+                    <coordinates>-118.39088671302073,45.939585163276185,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="601">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 65,705 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#602</styleUrl>
+                <Point id="600">
+                    <coordinates>-118.39080052875721,45.94178160190732,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="606">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 10,623 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#607</styleUrl>
+                <Point id="605">
+                    <coordinates>-118.3887830214719,45.93811454745134,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="611">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 24,800 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#612</styleUrl>
+                <Point id="610">
+                    <coordinates>-118.38821541573448,45.93783043207859,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="616">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 29,753 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#617</styleUrl>
+                <Point id="615">
+                    <coordinates>-118.38706875809642,45.93624635422068,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="621">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,400 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#622</styleUrl>
+                <Point id="620">
+                    <coordinates>-118.38895757188064,45.93959707660366,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="626">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 11,628 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#627</styleUrl>
+                <Point id="625">
+                    <coordinates>-118.3879280382334,45.96160584686097,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="631">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,715 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#632</styleUrl>
+                <Point id="630">
+                    <coordinates>-118.39003677178438,45.94237302727031,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="636">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 33,867 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#637</styleUrl>
+                <Point id="635">
+                    <coordinates>-118.38823016855758,45.94073906855484,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="641">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 10,048 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#642</styleUrl>
+                <Point id="640">
+                    <coordinates>-118.38787408808045,45.952289596988145,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="646">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,816 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#647</styleUrl>
+                <Point id="645">
+                    <coordinates>-118.38694799151027,45.947741061592644,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="651">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 16,566 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#652</styleUrl>
+                <Point id="650">
+                    <coordinates>-118.38684473479319,45.947002446788424,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="656">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 11,574 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#657</styleUrl>
+                <Point id="655">
+                    <coordinates>-118.38643312258426,45.94506387309425,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="661">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 14,309 SF
+70 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#662</styleUrl>
+                <Point id="660">
+                    <coordinates>-118.34168196966117,45.9749295168281,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="666">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 11,443 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#667</styleUrl>
+                <Point id="665">
+                    <coordinates>-118.83586276575772,45.48021529235437,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="671">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 11,788 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#672</styleUrl>
+                <Point id="670">
+                    <coordinates>-118.83577734681975,45.48348300238473,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="676">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 15,670 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#677</styleUrl>
+                <Point id="675">
+                    <coordinates>-118.83452163023546,45.48315277447508,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="681">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 20,485 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#682</styleUrl>
+                <Point id="680">
+                    <coordinates>-118.8338712869141,45.48668452769747,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="686">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,321 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#687</styleUrl>
+                <Point id="685">
+                    <coordinates>-118.8334513428637,45.48758495653734,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="691">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 14,386 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#692</styleUrl>
+                <Point id="690">
+                    <coordinates>-118.8332865477588,45.493110995496124,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="696">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 39,719 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#697</styleUrl>
+                <Point id="695">
+                    <coordinates>-118.8325913926293,45.491743249543205,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="701">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 17,801 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#702</styleUrl>
+                <Point id="700">
+                    <coordinates>-118.83090336554321,45.49122589978157,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="706">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 41,130 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#707</styleUrl>
+                <Point id="705">
+                    <coordinates>-118.83095930505671,45.49223696948036,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="711">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 57,247 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#712</styleUrl>
+                <Point id="710">
+                    <coordinates>-118.83056758818871,45.49056398360733,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="716">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 184,910 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#717</styleUrl>
+                <Point id="715">
+                    <coordinates>-118.83001864921886,45.49570861286145,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="721">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 27,555 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#722</styleUrl>
+                <Point id="720">
+                    <coordinates>-118.83021623831563,45.492896394675675,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="726">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 11,443 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#727</styleUrl>
+                <Point id="725">
+                    <coordinates>-118.8292081229945,45.492495353899606,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="731">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 12,206 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#732</styleUrl>
+                <Point id="730">
+                    <coordinates>-118.82910438789605,45.49306111054977,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="736">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 11,867 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#737</styleUrl>
+                <Point id="735">
+                    <coordinates>-118.8291576030951,45.49277726482857,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="741">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 11,607 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#742</styleUrl>
+                <Point id="740">
+                    <coordinates>-118.82929466909985,45.49210552925597,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="746">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 18,818 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#747</styleUrl>
+                <Point id="745">
+                    <coordinates>-118.8280139418973,45.49030426506753,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="751">
+                <name>No-license OR: OR</name>
+                <description>No-license state (not researched)
+OR
+OR · 10,102 SF
+68 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)</description>
+                <styleUrl>#752</styleUrl>
+                <Point id="750">
+                    <coordinates>-118.82731172518926,45.48650934704667,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="755">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="756">
+            <Style id="759">
+                <IconStyle id="760">
+                    <color>ff0080ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="761">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Social Media — 1 (0 with phone/email)</name>
+            <Placemark id="758">
+                <name>Commercial building(s) on N. Pacific Hwy (Hwy 99E) between Mt. Hood Ave &amp; Young St (KPTV URL notes Safeway), Woodburn OR (Woodburn, OR)</name>
+                <description>Social Media | has contact: No
+NEW this report
+storm damage |  | 2026-12-26 (occurred ~3:45-4:00 PM PST / ~5:45-6:00 PM CST Dec 26, 2026; reported Dec 26-27)
+Strong winds (~3:45-4:00 PM PST Saturday, Dec 26, 2026; NWS Portland investigating straight-line winds/microburst; SPC 261226 wind-damage report at 2345Z) pulled metal roof panels off commercial building(s) along N. Pacific Hwy (Hwy 99E) between Mt. Hood Ave. and Young St. in Woodburn, OR, wrapping metal roofing around traffic lights and closing Hwy 214 east of N. Pacific Hwy. KPTV URL slug references Safeway Woodburn (1550 N. Pacific Hwy). Note: Pacific Valley Apartment Complex nearby also had debris, excluded as residential. Oregon is a no-license state (do not solicit).
+Contact: -
+Phone: -
+Email: -
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (limited exemptions in ORS 701.010) (general info, not legal advice)
+Website: -
+Confidence: High (confirmed by Woodburn Police, NWS Portland SPC report 2345Z 12/26, KPTV FOX 12, and Woodburn Independent)
+Source: https://www.kptv.com/2026/12/27/strong-winds-pull-roof-off-safeway-woodburn/
+~1375 mi from Omaha</description>
+                <styleUrl>#759</styleUrl>
+                <Point id="757">
+                    <coordinates>-122.8489,45.1469,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
