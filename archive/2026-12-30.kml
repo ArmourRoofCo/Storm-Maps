@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Dec 30</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="23">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+            <Placemark id="25">
+                <name>1 N Fort Bragg CA 0.25" (4:41 PM CST 12/29, 1467 mi)</name>
+                <Point id="24">
+                    <coordinates>1466.7,0.25,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="20">
+                <name>No contact</name>
+            </Folder>
+            <Placemark id="27">
+                <name>77 mph Montague (Siskiyou Co AP) CA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="26">
+                    <coordinates>-122.4682,41.7737,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="21">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="22">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="28">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="29">
+            <Style id="32">
+                <IconStyle id="33">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="34">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="37">
+                <IconStyle id="38">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="39">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="42">
+                <IconStyle id="43">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="44">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="47">
+                <IconStyle id="48">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="49">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>No-license states (not researched) — 4</name>
+            <Placemark id="31">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 15,815 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#32</styleUrl>
+                <Point id="30">
+                    <coordinates>-122.53407230724027,41.72284163056075,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="36">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 12,582 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#37</styleUrl>
+                <Point id="35">
+                    <coordinates>-122.53536779839733,41.72788459295008,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="41">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 12,800 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#42</styleUrl>
+                <Point id="40">
+                    <coordinates>-122.52839400717514,41.72756222271178,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="46">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 10,747 SF
+77 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#47</styleUrl>
+                <Point id="45">
+                    <coordinates>-122.5042045914162,41.725496820848036,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="50">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="51">
+            <Style id="54">
+                <IconStyle id="55">
+                    <color>ff0080ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="56">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="59">
+                <IconStyle id="60">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="61">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="64">
+                <IconStyle id="65">
+                    <color>ff0080ff</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="66">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Social Media — 3 (1 with phone/email)</name>
+            <Placemark id="53">
+                <name>Carroll County Public Schools - Kessler Building (school warehouse) (Westminster area, Carroll County, MD)</name>
+                <description>Social Media | has contact: No
+NEW this report
+seeking roofer |  | 2026-12-30 (7:11 AM CST)
+An excess $1 million from the Oklahoma Road Middle School roof project is being moved to fund roof repairs at the school system's Kessler Building warehouse. The original Baltimore Sun article could not be fetched (HTTP 403); the Cedar News summary was opened.
+Contact: -
+Phone: -
+Email: -
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+Website: https://www.carrollk12.org/
+Confidence: Medium - funding approved; the address and roof size were not verified (map pin at the Westminster town center)
+Source: https://cedarnews.net/newstasks/1372170/excess-1m-carroll-middle-school-project-moved/
+~1001 mi from Omaha</description>
+                <styleUrl>#54</styleUrl>
+                <Point id="52">
+                    <coordinates>-76.9959,39.5752,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="58">
+                <name>Mitchell's Public House, 490 Pleasant St (Holyoke, MA)</name>
+                <description>Social Media | has contact: Yes
+NEW this report
+storm damage |  | 2026-12-29 (2:25 PM CST)
+Mitchell's Public House closed temporarily after rain from the Christmas Eve storm and again on Sunday and Monday caused roof leaks, water damage and a ceiling collapse. The co-owner said they had patched the roof over the summer but are having trouble finding the source of the leaks. They hope to finish repairs Wednesday and reopen Thursday. No roofer is named.
+Contact: Orla Mitchell (co-owner, quoted)
+Phone: (413) 322-8816
+Email: -
+Can solicit: Check (Partial state license)
+Roof Covering CSL needed only for buildings under 35,000 cu ft; large commercial usually exempt, confirm (general info, not legal advice)
+Website: -
+Confidence: Medium - roof leak confirmed by the owner; building is probably small
+Source: https://www.westernmassnews.com/2026/12/29/holyoke-restaurant-picking-up-pieces-after-major-storms/
+~1200 mi from Omaha</description>
+                <styleUrl>#59</styleUrl>
+                <Point id="57">
+                    <coordinates>-72.62029,42.2128,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="63">
+                <name>Grafton Public Schools (South Grafton Elementary, North Street Elementary, Grafton Middle School) (Grafton, MA)</name>
+                <description>Social Media | has contact: No
+NEW this report
+seeking roofer |  | 2026-12-29 (morning CST)
+Grafton has three failing school roofs. South Grafton Elementary has a 31-year-old, 35,000 SF roof that is at end of life, with an estimated replacement cost of $2.65M. North Street Elementary has a 31-year-old, 62,000 SF roof, estimated at $4.5M. The Grafton Middle School roof reconstruction was approved at Town Meeting but has not started because of contractor issues. The town plans to apply to the MSBA Accelerated Repair Program, with a Statement of Interest due in January.
+Contact: -
+Phone: -
+Email: -
+Can solicit: Check (Partial state license)
+Roof Covering CSL needed only for buildings under 35,000 cu ft; large commercial usually exempt, confirm (general info, not legal advice)
+Website: -
+Confidence: High that the roofs need replacement; public procurement is likely
+Source: https://www.communityadvocate.com/grafton/with-three-failing-school-roofs-across-town-grafton-leaders-discuss-priorities-financial-strategy/article_868f248a-cc92-4465-ab2d-01248bd0bd91.html
+~1247 mi from Omaha</description>
+                <styleUrl>#64</styleUrl>
+                <Point id="62">
+                    <coordinates>-71.692346,42.210838,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>

@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <base href="../"><!-- SM-ARCHIVE-BASE: lets callstatus.js and called.json resolve from the site root -->
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7760b70ab733d2878c20a575fcc516b0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    
+                    <style>
+                        .foliumpopup {
+                            margin: auto;
+                        }
+                       .foliumpopup table{
+                            margin: auto;
+                        }
+                        .foliumpopup tr{
+                            text-align: left;
+                        }
+                        .foliumpopup th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-search@2.9.7/dist/leaflet-search.min.css"/>
+</head>
+<body>
+    
+    <div style="position:fixed;bottom:30px;left:30px;z-index:9999;background:white;padding:8px;border:1px solid #888;font-size:13px;max-width:330px"><b>Storm leads Dec 30 (68 mph)</b><br><span style="color:#00b300">&#9679;</span> Building – has contact (phone and/or email)<br><span style="color:#ff8c00">&#9679;</span> Building – no phone or email found<br><span style="color:red">&#9679;</span> 2in+ hail ground report · <span style="color:red">&#9711;</span> 5-mile lead radius (report-based)<br><span style="color:#6a1b9a">&#9679;</span> 68+ mph wind gust report<br><span style="color:#1565c0">&#9679;</span> rain report/gauge over 2in within 180 miles of Omaha · <span style="color:#1565c0">&#9711;</span> 2-mile lead radius · dashed blue = MRMS QPE 2in+ radar estimate (unconfirmed)<br><span style="display:inline-block;width:14px;height:9px;background:rgba(128,0,128,.15);border:1.5px dashed purple"></span> 2in+ radar hail swath (MRMS MESH) – Radar estimate (unconfirmed)<br><b>Report basis</b> <small>(confirmed always rank first)</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#555;border:2px solid #555"></span> Solid = confirmed ground report (measured, or spotter/public)<br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:rgba(85,85,85,.3);border:2px dashed #555"></span> <span style="display:inline-block;width:14px;height:9px;background:rgba(128,0,128,.15);border:1.5px dashed purple"></span> Light / dashed = Radar estimate (unconfirmed)<br><b>Can solicit?</b> <small>(state license — general info, not legal advice)</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#00b300;border:3px solid #c62828"></span> <span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#ff8c00;border:3px solid #c62828"></span> Red ring = do not solicit (state license required / pending)<br><small>Fill color still means contact: <span style="color:#00b300">green</span> = has phone/email · <span style="color:#ff8c00">orange</span> = none. Use the “Can solicit only” layer to hide No pins.</small><br><span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:#bdbdbd;border:2px solid #9e9e9e"></span> No-license states (not researched) — counts only, layer off by default<br><span style="color:#d4a017;font-size:15px;text-shadow:0 0 1px #000">&#9733;</span> Our Assets (HailTrace prior lead/customer/bid) <small>– dashed ring = low-precision location</small><br><span style="display:inline-block;width:11px;height:11px;background:#1a3d8f;border:2px solid #00b300;border-radius:2px"></span> <span style="display:inline-block;width:11px;height:11px;background:#1a3d8f;border:2px solid #ff8c00;border-radius:2px"></span> Bid Requests (square “B”)<br><span style="display:inline-block;width:11px;height:11px;background:#7b2cbf;border:2px solid #00b300;border-radius:50%"></span> <span style="display:inline-block;width:11px;height:11px;background:#7b2cbf;border:2px solid #ff8c00;border-radius:50%"></span> Social Media (round “S”)<br><small>Ring/pin color: <span style="color:#00b300">green</span> = has phone and/or email · <span style="color:#ff8c00">orange</span> = no phone or email</small><br><b>Assets hit:</b> 0 (HailTrace)<br><b>This report:</b> 0 solicitable storm buildings; 4 no-license (layer off by default); hail 0 reports 2in+ + 0 MESH swaths; wind 1 gust sites (thunderstorm 0 / non-thunderstorm 1); rain 0 over 2in within 180 miles<br>Rain check: within 180 miles of Omaha<br><i>Contacts only: untick the 'no contact' layers. Solicit only: enable 'Can solicit only'. Grey layer: no-license states not researched.</i></div>
+    <script src="callstatus.js"></script>
+    
+            <div class="folium-map" id="map_7760b70ab733d2878c20a575fcc516b0" ></div>
+        
+<!-- SM-DATEPICKER:BEGIN -->
+<div id="sm-datepick" style="position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:10000;background:#fff;border:1px solid #888;border-radius:4px;padding:4px 8px;font:13px sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.3);max-width:92vw">
+ <label for="sm-date-sel"><b>Report date:</b></label>
+ <select id="sm-date-sel" style="font:13px sans-serif;max-width:60vw"></select>
+ <span id="sm-date-note" style="color:#b3261e;margin-left:4px"></span>
+</div>
+<script>
+(function(){
+  var C={"date": "2026-12-30", "key": "2026-12-30", "label": "Wed 12/30/2026", "live": "https://armourroofco.github.io/Storm-Maps/"};
+  var sel=document.getElementById('sm-date-sel'), note=document.getElementById('sm-date-note');
+  function opt(v,t,s){var o=document.createElement('option');o.value=v;o.textContent=t;if(s)o.selected=true;sel.appendChild(o);}
+  function only(){sel.innerHTML='';opt('',C.label,true);sel.disabled=true;note.innerHTML=' <a href="'+C.live+'" target="_blank">open live map for other dates</a>';}
+  function build(j,base){
+    var L=j.dates||[];if(!L.length){only();return;}
+    sel.innerHTML='';sel.disabled=false;note.innerHTML='';var have=false;
+    L.forEach(function(e){var t=e.label+(e.key===j.latest?' \u2014 latest':'')+(e.summary?' \u00b7 '+e.summary:'');
+      var s=e.key===C.key;have=have||s;opt(e.key,t,s);});
+    if(!have)opt(C.key,C.label+' (this file)',true);
+    sel.onchange=function(){var k=sel.value;var e=L.filter(function(x){return x.key===k;})[0];if(!e)return;
+      window.location.href=(k===j.latest)?(base||'./'):(base+e.file);};
+    if(C.key!==j.latest){note.innerHTML=' archived report \u00b7 <a href="'+(base||'./')+'">back to latest</a>';}
+    // ?date=YYYY-MM-DD on the live root jumps to that archived day
+    var q=(location.search.match(/[?&]date=([0-9A-Za-z-]+)/)||[])[1];
+    if(q&&q!==C.key){var e=L.filter(function(x){return x.key===q;})[0];if(e&&q!==j.latest)location.replace(base+e.file);}
+  }
+  function get(u){return fetch(u+(u.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json();});}
+  var onLive=/^https?:$/.test(location.protocol);
+  only();
+  (onLive?get('archive/index.json').then(function(j){build(j,'');}):Promise.reject())
+   .catch(function(){return get(C.live+'archive/index.json').then(function(j){build(j,C.live);});})
+   .catch(function(){only();});
+})();
+</script>
+<!-- SM-DATEPICKER:END -->
+<!-- SM-COLLAPSE:BEGIN -->
+<style id="sm-collapse-css">
+.sm-fold-btn{display:block;width:100%;box-sizing:border-box;margin:0;font:bold 13px/1.2 sans-serif;color:#fff;background:#1a3d8f;border:0;border-radius:3px;padding:7px 10px;min-height:32px;cursor:pointer;text-align:left;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.sm-fold-btn:focus-visible{outline:2px solid #ff8c00;outline-offset:1px}
+.leaflet-control-layers.sm-fold-host{padding:4px}
+.leaflet-control-layers.sm-fold-host .sm-fold-btn{margin-bottom:4px}
+.leaflet-control-layers.sm-folded>:not(.sm-fold-btn){display:none!important}
+.leaflet-control-layers.sm-folded .sm-fold-btn{margin-bottom:0}
+.sm-legend-host .sm-fold-btn{margin:-4px -4px 6px -4px;width:calc(100% + 8px)}
+.sm-legend-host.sm-folded{padding:4px!important;max-width:none!important;width:auto!important}
+.sm-legend-host.sm-folded .sm-fold-btn{margin:0;width:auto}
+.sm-legend-host.sm-folded>.sm-fold-body{display:none!important}
+@media (max-width:767px){
+ .leaflet-control-layers.sm-fold-host .leaflet-control-layers-list{max-height:55vh;overflow-y:auto}
+ .sm-legend-host{left:10px!important;bottom:20px!important;max-width:calc(100vw - 20px)!important;box-sizing:border-box}
+ .sm-legend-host>.sm-fold-body{max-height:45vh;overflow-y:auto}
+}
+</style>
+<script>
+(function(){
+  var NARROW=768, K_F='sm.filters.open', K_L='sm.legend.open';
+  function get(k){try{var v=localStorage.getItem(k);return v===null?null:v==='1';}catch(e){return null;}}
+  function put(k,v){try{localStorage.setItem(k,v?'1':'0');}catch(e){}}
+  function dflt(k){var v=get(k);return v===null?window.innerWidth>=NARROW:v;}
+  function makeBtn(name,key,hosts){
+    var b=document.createElement('button');b.type='button';b.className='sm-fold-btn';
+    function set(open,save){
+      hosts.forEach(function(h){h.classList.toggle('sm-folded',!open);});
+      b.textContent=name+(open?' \u25BE':' \u25B8');b.setAttribute('aria-expanded',open?'true':'false');
+      b.title=(open?'Hide ':'Show ')+name.toLowerCase();
+      if(save)put(key,open);
+      clearPicker();
+    }
+    b.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();
+      set(hosts[0].classList.contains('sm-folded'),true);});
+    b._smSet=set;return b;
+  }
+  function stopMap(el){if(window.L&&L.DomEvent){L.DomEvent.disableClickPropagation(el);L.DomEvent.disableScrollPropagation(el);}}
+  function setupFilters(){
+    var cs=[].slice.call(document.querySelectorAll('.leaflet-control-layers')).filter(function(c){return !c.classList.contains('sm-fold-host');});
+    if(!cs.length)return false;
+    cs.forEach(function(c,i){
+      c.classList.add('sm-fold-host');
+      var b=makeBtn(cs.length>1?'Filters '+(i+1):'Filters',K_F,[c]);
+      b.id=i?'sm-filters-btn-'+(i+1):'sm-filters-btn';
+      c.insertBefore(b,c.firstChild);b._smSet(dflt(K_F),false);
+    });
+    return true;
+  }
+  function setupLegends(){
+    var ds=[].slice.call(document.querySelectorAll('div[style]')).filter(function(d){
+      var s=(d.getAttribute('style')||'').replace(/\s+/g,'').toLowerCase();
+      return s.indexOf('position:fixed')>=0 && !d.closest('#sm-datepick') && d.id!=='sm-datepick' &&
+             !d.classList.contains('sm-legend-host') && !d.closest('.leaflet-container') && d.title!=='Gray markers have been called';
+    });
+    ds.forEach(function(d,i){
+      d.classList.add('sm-legend-host');
+      var body=document.createElement('div');body.className='sm-fold-body';
+      while(d.firstChild)body.appendChild(d.firstChild);
+      var b=makeBtn(ds.length>1?'Legend '+(i+1):'Legend',K_L,[d]);
+      b.id=i?'sm-legend-btn-'+(i+1):'sm-legend-btn';
+      d.appendChild(b);d.appendChild(body);stopMap(d);b._smSet(dflt(K_L),false);
+    });
+    return ds.length>0;
+  }
+  // keep the top map controls (Filters, zoom, search) clear of the centred date picker when they would overlap
+  function clearPicker(){
+    var p=document.getElementById('sm-datepick'),tops=document.querySelectorAll('.leaflet-top');
+    for(var i=0;i<tops.length;i++)tops[i].style.top='';
+    if(!p)return;var r=p.getBoundingClientRect();if(!r.height)return;
+    var narrow=window.innerWidth<NARROW,hits=[];
+    for(i=0;i<tops.length;i++){var hit=false;
+      [].slice.call(tops[i].children).forEach(function(c){var q=c.getBoundingClientRect();
+        if(q.width&&q.left<r.right&&q.right>r.left&&q.top<r.bottom)hit=true;});
+      hits.push(hit);}
+    var any=hits.some(function(h){return h;});
+    // on phones shift both top corners together so the right column never lands on the left search box
+    for(i=0;i<tops.length;i++)if(hits[i]||(narrow&&any))tops[i].style.top=Math.ceil(r.bottom+4-tops[i].getBoundingClientRect().top)+'px';
+  }
+  var tries=0,fOK=false,lDone=false;
+  function run(){
+    if(!lDone){lDone=true;setupLegends();}  // static legend HTML only (one pass; never the called-counter)
+    if(!fOK)fOK=setupFilters();
+    clearPicker();
+    if(!fOK&&++tries<40)setTimeout(run,250);
+  }
+  window.addEventListener('resize',clearPicker);
+  if(window.MutationObserver){var p=document.getElementById('sm-datepick');if(p)new MutationObserver(clearPicker).observe(p,{childList:true,subtree:true,characterData:true});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
+</script>
+<!-- SM-COLLAPSE:END -->
+</body>
+<script>
+    
+    
+            var map_7760b70ab733d2878c20a575fcc516b0 = L.map(
+                "map_7760b70ab733d2878c20a575fcc516b0",
+                {
+                    center: [41.2565, -95.9345],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_83916ffadd744c682569c9dc787f5ce8 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri World Imagery",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_83916ffadd744c682569c9dc787f5ce8.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var tile_layer_263b7bd5d14ae023e90de8ca7405c99f = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_263b7bd5d14ae023e90de8ca7405c99f.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var feature_group_27017fcd8fe0e2ea579d157834899c1b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_0eed3b8b3d947c01d017ada406fe7a5d = L.circleMarker(
+                [0.25, 1466.7],
+                {"bubblingMouseEvents": true, "color": "#c62828", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c62828", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(feature_group_27017fcd8fe0e2ea579d157834899c1b);
+        
+    
+        var popup_3c5f9e33c12cb5b43a79f60c7407c0ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db17b6e4c75dacce6959d3d928faa4fe = $(`<div id="html_db17b6e4c75dacce6959d3d928faa4fe" style="width: 100.0%; height: 100.0%;">1 N Fort Bragg CA 0.25" (4:41 PM CST 12/29, 1467 mi)</div>`)[0];
+                popup_3c5f9e33c12cb5b43a79f60c7407c0ec.setContent(html_db17b6e4c75dacce6959d3d928faa4fe);
+            
+        
+
+        circle_marker_0eed3b8b3d947c01d017ada406fe7a5d.bindPopup(popup_3c5f9e33c12cb5b43a79f60c7407c0ec)
+        ;
+
+        
+    
+    
+            circle_marker_0eed3b8b3d947c01d017ada406fe7a5d.bindTooltip(
+                `<div>
+                     1 N Fort Bragg CA 0.25" (4:41 PM CST 12/29, 1467 mi)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_27017fcd8fe0e2ea579d157834899c1b.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var feature_group_964af61a705be33341e24b0fe718cbaa = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_de819c7eb6089e76264a95a7253676c6 = L.circleMarker(
+                [41.7737, -122.4682],
+                {"bubblingMouseEvents": true, "color": "#6a1b9a", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a1b9a", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(feature_group_964af61a705be33341e24b0fe718cbaa);
+        
+    
+        var popup_8d5ed57a581c464f3ee07430a1d59e34 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_18c1323e519a9ab7c38ccb27f10f0a05 = $(`<div id="html_18c1323e519a9ab7c38ccb27f10f0a05" style="width: 100.0%; height: 100.0%;"><b>77 mph – Montague (Siskiyou Co AP) CA</b><br>Non-thunderstorm · Non-thunderstorm<br>12/29 1907Z<br><span style='color:#0b6e2e'><b>Basis: Confirmed: measured</b></span><br><b>Can solicit: No</b> – State license/registration required<br>77 mph measured non-thunderstorm gust, ASOS/AWOS station KSIY (2026-12-29T19:07:00Z, 1:07 PM CST 12/29); KSIY METAR 291953Z AUTO 17045G60KT ... RMK AO2 PK WND 17067/1907 (67 kt = 77 mph at 19:07Z 12/29); no TS in METARs (SQ noted 21Z, no thunder).<br><small>ASOS METAR verified (KSIY 291953Z PK WND 17067/1907 = 77 mph; KSIY 292053Z PK WND 16063/2000 = 72 mph); no matching NWS LSR filed; no TS in any KSIY METAR</small><br>Active (in-window)</div>`)[0];
+                popup_8d5ed57a581c464f3ee07430a1d59e34.setContent(html_18c1323e519a9ab7c38ccb27f10f0a05);
+            
+        
+
+        circle_marker_de819c7eb6089e76264a95a7253676c6.bindPopup(popup_8d5ed57a581c464f3ee07430a1d59e34)
+        ;
+
+        
+    
+    
+            circle_marker_de819c7eb6089e76264a95a7253676c6.bindTooltip(
+                `<div>
+                     77 mph Montague (Siskiyou Co AP) CA (Non-thunderstorm)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+        function geo_json_a60f920253d9ae9c8e0150976008b14c_styler(feature) {
+            switch(feature.id) {
+                default:
+                    return {"color": "#6a1b9a", "dashArray": "5", "fillOpacity": 0.03, "weight": 2};
+            }
+        }
+
+        function geo_json_a60f920253d9ae9c8e0150976008b14c_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_a60f920253d9ae9c8e0150976008b14c = L.geoJson(null, {
+                onEachFeature: geo_json_a60f920253d9ae9c8e0150976008b14c_onEachFeature,
+            
+                style: geo_json_a60f920253d9ae9c8e0150976008b14c_styler,
+            ...{
+}
+        });
+
+        function geo_json_a60f920253d9ae9c8e0150976008b14c_add (data) {
+            geo_json_a60f920253d9ae9c8e0150976008b14c
+                .addData(data);
+        }
+            geo_json_a60f920253d9ae9c8e0150976008b14c_add({"features": [{"geometry": {"coordinates": [[[-122.37103517118236, 41.7737], [-122.37150304639096, 41.780802691328226], [-122.37290216612276, 41.78783697985624], [-122.37521905608988, 41.79473512154018], [-122.37843140337542, 41.80143068350471], [-122.38250827131894, 41.80785918382797], [-122.38741039745355, 41.81395871253765], [-122.39309057162475, 41.81967052783794], [-122.39949409065021, 41.82493962182511], [-122.40655928514117, 41.82971525024367], [-122.41421811341247, 41.83395142118134], [-122.42239681676111, 41.83760733799625], [-122.4310166298029, 41.84064779221096], [-122.43999453902619, 41.84304350258929], [-122.44924408225732, 41.844771397130664], [-122.45867618133867, 41.8458148352661], [-122.4682, 41.84616376811594], [-122.47772381866132, 41.8458148352661], [-122.48715591774267, 41.844771397130664], [-122.4964054609738, 41.84304350258929], [-122.5053833701971, 41.84064779221096], [-122.51400318323888, 41.83760733799625], [-122.52218188658752, 41.83395142118134], [-122.52984071485882, 41.82971525024367], [-122.53690590934978, 41.82493962182511], [-122.54330942837524, 41.81967052783794], [-122.54898960254644, 41.81395871253765], [-122.55389172868105, 41.80785918382797], [-122.55796859662458, 41.80143068350471], [-122.56118094391012, 41.79473512154018], [-122.56349783387724, 41.78783697985624], [-122.56489695360904, 41.780802691328226], [-122.56536482881764, 41.7737], [-122.56489695360904, 41.76659730867177], [-122.56349783387724, 41.75956302014376], [-122.56118094391012, 41.75266487845982], [-122.55796859662458, 41.745969316495284], [-122.55389172868105, 41.739540816172024], [-122.54898960254644, 41.73344128746235], [-122.54330942837524, 41.72772947216205], [-122.53690590934978, 41.72246037817489], [-122.52984071485882, 41.71768474975632], [-122.52218188658752, 41.71344857881866], [-122.51400318323888, 41.70979266200374], [-122.5053833701971, 41.70675220778904], [-122.4964054609738, 41.70435649741071], [-122.48715591774267, 41.70262860286933], [-122.47772381866132, 41.7015851647339], [-122.4682, 41.70123623188405], [-122.45867618133867, 41.7015851647339], [-122.44924408225732, 41.70262860286933], [-122.43999453902619, 41.70435649741071], [-122.4310166298029, 41.70675220778904], [-122.42239681676111, 41.70979266200374], [-122.41421811341247, 41.71344857881866], [-122.40655928514117, 41.71768474975632], [-122.39949409065021, 41.72246037817489], [-122.39309057162475, 41.72772947216205], [-122.38741039745355, 41.73344128746235], [-122.38250827131894, 41.739540816172024], [-122.37843140337542, 41.745969316495284], [-122.37521905608988, 41.75266487845982], [-122.37290216612276, 41.75956302014376], [-122.37150304639096, 41.76659730867177], [-122.37103517118236, 41.7737]]], "type": "Polygon"}, "id": "0", "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+            geo_json_a60f920253d9ae9c8e0150976008b14c.bindTooltip(
+                `<div>
+                     Wind lead radius 5 mi – Montague (Siskiyou Co AP) CA (outline based on NWS LSR report; 4 C/I buildings inside)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            geo_json_a60f920253d9ae9c8e0150976008b14c.addTo(feature_group_964af61a705be33341e24b0fe718cbaa);
+        
+    
+            feature_group_964af61a705be33341e24b0fe718cbaa.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var feature_group_8acb33e468c12922e3cc31d9942f5533 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_8acb33e468c12922e3cc31d9942f5533.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var feature_group_714f7bb72f236bdabbda783443bec847 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_a48f96a346d0d9edc3c2ba85a142de27 = L.circle(
+                [41.2565, -95.9345],
+                {"bubblingMouseEvents": true, "color": "#2e7d32", "dashArray": "6", "dashOffset": null, "fill": false, "fillColor": "#2e7d32", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 289681.2, "stroke": true, "weight": 1}
+            ).addTo(feature_group_714f7bb72f236bdabbda783443bec847);
+        
+    
+            circle_a48f96a346d0d9edc3c2ba85a142de27.bindTooltip(
+                `<div>
+                     Rain search radius: 180 miles from Omaha
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_cluster_810e631971930866e3fb9eac28d198d2 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_810e631971930866e3fb9eac28d198d2.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var marker_cluster_e9c7d6d95468e929d7473862d392ee3d = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_e9c7d6d95468e929d7473862d392ee3d.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var marker_cluster_bc3fee49f35849e0b96bef887ea72a2d = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_bc3fee49f35849e0b96bef887ea72a2d.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var marker_cluster_7c9a06f2758f7e994df46e5508448c40 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_7c9a06f2758f7e994df46e5508448c40.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var marker_cluster_87148c7e30155d93479b4ae44b07848c = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_87148c7e30155d93479b4ae44b07848c.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var marker_cluster_2fb5e1e3d0a33f9b9b190655cc915fb6 = L.markerClusterGroup(
+                {
+  "disableClusteringAtZoom": 14,
+}
+            );
+        
+    
+            marker_cluster_2fb5e1e3d0a33f9b9b190655cc915fb6.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var feature_group_17cf44846ff306c5fcc89efc5dff72e1 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_17cf44846ff306c5fcc89efc5dff72e1.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var feature_group_8a25382014361ef527ca2e0bd19e16ed = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var feature_group_3db7fe4767c8e06486a4789e84dccb52 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_02154ada32a8167283c09de69b2efc58 = L.circleMarker(
+                [41.72284163056075, -122.53407230724027],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_3db7fe4767c8e06486a4789e84dccb52);
+        
+    
+        var popup_669335294c496088752a704a10b43155 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_8e851daea390b451e1cf1ac96237887b = $(`<div id="html_8e851daea390b451e1cf1ac96237887b" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>CA<br>CA · 15,815 SF footprint<br>77 mph wind · Montague (Siskiyou Co AP)<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_669335294c496088752a704a10b43155.setContent(html_8e851daea390b451e1cf1ac96237887b);
+            
+        
+
+        circle_marker_02154ada32a8167283c09de69b2efc58.bindPopup(popup_669335294c496088752a704a10b43155)
+        ;
+
+        
+    
+    
+            circle_marker_02154ada32a8167283c09de69b2efc58.bindTooltip(
+                `<div>
+                     No-license (CA): CA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_716f0227dab85795a934fd5cd5ae7373 = L.circleMarker(
+                [41.72788459295008, -122.53536779839733],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_3db7fe4767c8e06486a4789e84dccb52);
+        
+    
+        var popup_6d36fa6519256a70b17d1ab48c0a0c78 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_366fc8a1398be07a9489febb1dd43562 = $(`<div id="html_366fc8a1398be07a9489febb1dd43562" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>CA<br>CA · 12,582 SF footprint<br>77 mph wind · Montague (Siskiyou Co AP)<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_6d36fa6519256a70b17d1ab48c0a0c78.setContent(html_366fc8a1398be07a9489febb1dd43562);
+            
+        
+
+        circle_marker_716f0227dab85795a934fd5cd5ae7373.bindPopup(popup_6d36fa6519256a70b17d1ab48c0a0c78)
+        ;
+
+        
+    
+    
+            circle_marker_716f0227dab85795a934fd5cd5ae7373.bindTooltip(
+                `<div>
+                     No-license (CA): CA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a8a39601a4aaf4764d6c8de0b39ecf36 = L.circleMarker(
+                [41.72756222271178, -122.52839400717514],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_3db7fe4767c8e06486a4789e84dccb52);
+        
+    
+        var popup_be2bbf7aec6c98b80766d3ad4bb1bffb = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_44f6cace5e9b2b5ce36101238a044693 = $(`<div id="html_44f6cace5e9b2b5ce36101238a044693" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>CA<br>CA · 12,800 SF footprint<br>77 mph wind · Montague (Siskiyou Co AP)<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_be2bbf7aec6c98b80766d3ad4bb1bffb.setContent(html_44f6cace5e9b2b5ce36101238a044693);
+            
+        
+
+        circle_marker_a8a39601a4aaf4764d6c8de0b39ecf36.bindPopup(popup_be2bbf7aec6c98b80766d3ad4bb1bffb)
+        ;
+
+        
+    
+    
+            circle_marker_a8a39601a4aaf4764d6c8de0b39ecf36.bindTooltip(
+                `<div>
+                     No-license (CA): CA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_054916fb39ed2bae59179a0e737ae774 = L.circleMarker(
+                [41.725496820848036, -122.5042045914162],
+                {"bubblingMouseEvents": true, "color": "#9e9e9e", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#bdbdbd", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 0.8, "radius": 5, "stroke": true, "weight": 1}
+            ).addTo(feature_group_3db7fe4767c8e06486a4789e84dccb52);
+        
+    
+        var popup_9e823528f30b12f8934184f697c344d2 = L.popup({
+  "maxWidth": 320,
+});
+
+        
+            
+                var html_69fe6b69cbdbda310796192e5386d15e = $(`<div id="html_69fe6b69cbdbda310796192e5386d15e" style="width: 100.0%; height: 100.0%;"><b>No-license state (not researched)</b><br>CA<br>CA · 10,747 SF footprint<br>77 mph wind · Montague (Siskiyou Co AP)<br><span style='color:#9C0006'><b>Can solicit: No</b> (State license/registration required)</span><br><small>State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</small><br><small>Owner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.</small></div>`)[0];
+                popup_9e823528f30b12f8934184f697c344d2.setContent(html_69fe6b69cbdbda310796192e5386d15e);
+            
+        
+
+        circle_marker_054916fb39ed2bae59179a0e737ae774.bindPopup(popup_9e823528f30b12f8934184f697c344d2)
+        ;
+
+        
+    
+    
+            circle_marker_054916fb39ed2bae59179a0e737ae774.bindTooltip(
+                `<div>
+                     No-license (CA): CA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var feature_group_0320baec299f8e4e580e0ddef56c4943 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            feature_group_0320baec299f8e4e580e0ddef56c4943.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var feature_group_1dd52b411b2c483059bfeb5cfabeee30 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_6e57634e66323fa6660ab4e920247d33 = L.marker(
+                [39.5752, -76.9959],
+                {
+}
+            ).addTo(feature_group_1dd52b411b2c483059bfeb5cfabeee30);
+        
+    
+            var div_icon_d3d779cdd81cb9d9b49faecbfe10a85d = L.divIcon({
+  "html": "\u003cdiv style=\u0027width:18px;height:18px;background:#7b2cbf;border:3px solid #ff8c00;border-radius:50%;color:#fff;font:bold 11px/18px sans-serif;text-align:center;box-shadow:0 0 2px #000\u0027\u003eS\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+        var popup_269ea710e841238eea053be38e9a4460 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_138b5271b52c090c00652e9cbbafe8ed = $(`<div id="html_138b5271b52c090c00652e9cbbafe8ed" style="width: 100.0%; height: 100.0%;"><b>Social Media — seeking roofer</b> – NEW this report<br><b>Carroll County Public Schools - Kessler Building (school warehouse)</b><br><span style='color:#006100'><b>Can solicit: Yes</b> (No state license)</span><br><small>No state license for commercial roofing; check city/county rules (general info, not legal advice)</small><br>Westminster area, Carroll County, MD · ~1001 mi from Omaha · preferred state: No<br><div style='max-height:90px;overflow:auto'><small>2026-12-30 (7:11 AM CST)</small></div><div style='max-height:120px;overflow:auto'>An excess $1 million from the Oklahoma Road Middle School roof project is being moved to fund roof repairs at the school system&#x27;s Kessler Building warehouse. The original Baltimore Sun article could not be fetched (HTTP 403); the Cedar News summary was opened.</div><span style='color:#c25e00'><b>No phone or email found</b></span><br>Contact: -<br>Phone: -<br>Email: -<br>Website: https://www.carrollk12.org/<br>Confidence: Medium - funding approved; the address and roof size were not verified (map pin at the Westminster town center)<br><a href='https://cedarnews.net/newstasks/1372170/excess-1m-carroll-middle-school-project-moved/' target='_blank'>source</a></div>`)[0];
+                popup_269ea710e841238eea053be38e9a4460.setContent(html_138b5271b52c090c00652e9cbbafe8ed);
+            
+        
+
+        marker_6e57634e66323fa6660ab4e920247d33.bindPopup(popup_269ea710e841238eea053be38e9a4460)
+        ;
+
+        
+    
+    
+            marker_6e57634e66323fa6660ab4e920247d33.bindTooltip(
+                `<div>
+                     Social Media: Carroll County Public Schools - Kessler Building (school warehouse)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6e57634e66323fa6660ab4e920247d33.setIcon(div_icon_d3d779cdd81cb9d9b49faecbfe10a85d);
+            
+    
+            var marker_c3f04d3fba13f1953be68ea16aa2cf32 = L.marker(
+                [42.2128, -72.62029],
+                {
+}
+            ).addTo(feature_group_1dd52b411b2c483059bfeb5cfabeee30);
+        
+    
+            var div_icon_b6900867ad57dc4f1c91f5444a59cb31 = L.divIcon({
+  "html": "\u003cdiv style=\u0027width:18px;height:18px;background:#7b2cbf;border:3px solid #00b300;border-radius:50%;color:#fff;font:bold 11px/18px sans-serif;text-align:center;box-shadow:0 0 2px #000\u0027\u003eS\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+        var popup_4322734f6a72d3ced97b1e127bfebc95 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_8cdf1e671392d190a5817ed18eb42411 = $(`<div id="html_8cdf1e671392d190a5817ed18eb42411" style="width: 100.0%; height: 100.0%;"><b>Social Media — storm damage</b> – NEW this report<br><b>Mitchell&#x27;s Public House, 490 Pleasant St</b><br><span style='color:#9C5700'><b>Can solicit: Check</b> (Partial state license)</span><br><small>Roof Covering CSL needed only for buildings under 35,000 cu ft; large commercial usually exempt, confirm (general info, not legal advice)</small><br>Holyoke, MA · ~1200 mi from Omaha · preferred state: No<br><div style='max-height:90px;overflow:auto'><small>2026-12-29 (2:25 PM CST)</small></div><div style='max-height:120px;overflow:auto'>Mitchell&#x27;s Public House closed temporarily after rain from the Christmas Eve storm and again on Sunday and Monday caused roof leaks, water damage and a ceiling collapse. The co-owner said they had patched the roof over the summer but are having trouble finding the source of the leaks. They hope to finish repairs Wednesday and reopen Thursday. No roofer is named.</div><span style='color:#00873c'><b>Has phone/email</b></span><br>Contact: Orla Mitchell (co-owner, quoted)<br>Phone: <a href='tel:4133228816'>(413) 322-8816</a><br>Email: -<br>Confidence: Medium - roof leak confirmed by the owner; building is probably small<br><a href='https://www.westernmassnews.com/2026/12/29/holyoke-restaurant-picking-up-pieces-after-major-storms/' target='_blank'>source</a></div>`)[0];
+                popup_4322734f6a72d3ced97b1e127bfebc95.setContent(html_8cdf1e671392d190a5817ed18eb42411);
+            
+        
+
+        marker_c3f04d3fba13f1953be68ea16aa2cf32.bindPopup(popup_4322734f6a72d3ced97b1e127bfebc95)
+        ;
+
+        
+    
+    
+            marker_c3f04d3fba13f1953be68ea16aa2cf32.bindTooltip(
+                `<div>
+                     Social Media: Mitchell's Public House, 490 Pleasant St
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c3f04d3fba13f1953be68ea16aa2cf32.setIcon(div_icon_b6900867ad57dc4f1c91f5444a59cb31);
+            
+    
+            var marker_805c0cc604debe5301c0dbb066c1aec2 = L.marker(
+                [42.210838, -71.692346],
+                {
+}
+            ).addTo(feature_group_1dd52b411b2c483059bfeb5cfabeee30);
+        
+    
+            var div_icon_ebabe64be9fba33a4853860aaf360ff1 = L.divIcon({
+  "html": "\u003cdiv style=\u0027width:18px;height:18px;background:#7b2cbf;border:3px solid #ff8c00;border-radius:50%;color:#fff;font:bold 11px/18px sans-serif;text-align:center;box-shadow:0 0 2px #000\u0027\u003eS\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+        var popup_ef8ce53105a8b8f30a202f56d1f985d5 = L.popup({
+  "maxWidth": 360,
+});
+
+        
+            
+                var html_9d4b2a7544d42c0c126da16ea5b1ed65 = $(`<div id="html_9d4b2a7544d42c0c126da16ea5b1ed65" style="width: 100.0%; height: 100.0%;"><b>Social Media — seeking roofer</b> – NEW this report<br><b>Grafton Public Schools (South Grafton Elementary, North Street Elementary, Grafton Middle School)</b><br><span style='color:#9C5700'><b>Can solicit: Check</b> (Partial state license)</span><br><small>Roof Covering CSL needed only for buildings under 35,000 cu ft; large commercial usually exempt, confirm (general info, not legal advice)</small><br>Grafton, MA · ~1247 mi from Omaha · preferred state: No<br><div style='max-height:90px;overflow:auto'><small>2026-12-29 (morning CST)</small></div><div style='max-height:120px;overflow:auto'>Grafton has three failing school roofs. South Grafton Elementary has a 31-year-old, 35,000 SF roof that is at end of life, with an estimated replacement cost of $2.65M. North Street Elementary has a 31-year-old, 62,000 SF roof, estimated at $4.5M. The Grafton Middle School roof reconstruction was approved at Town Meeting but has not started because of contractor issues. The town plans to apply to the MSBA Accelerated Repair Program, with a Statement of Interest due in January.</div><span style='color:#c25e00'><b>No phone or email found</b></span><br>Contact: -<br>Phone: -<br>Email: -<br>Confidence: High that the roofs need replacement; public procurement is likely<br><a href='https://www.communityadvocate.com/grafton/with-three-failing-school-roofs-across-town-grafton-leaders-discuss-priorities-financial-strategy/article_868f248a-cc92-4465-ab2d-01248bd0bd91.html' target='_blank'>source</a></div>`)[0];
+                popup_ef8ce53105a8b8f30a202f56d1f985d5.setContent(html_9d4b2a7544d42c0c126da16ea5b1ed65);
+            
+        
+
+        marker_805c0cc604debe5301c0dbb066c1aec2.bindPopup(popup_ef8ce53105a8b8f30a202f56d1f985d5)
+        ;
+
+        
+    
+    
+            marker_805c0cc604debe5301c0dbb066c1aec2.bindTooltip(
+                `<div>
+                     Social Media: Grafton Public Schools (South Grafton Elementary, North Street Elementary, Grafton Middle School)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_805c0cc604debe5301c0dbb066c1aec2.setIcon(div_icon_ebabe64be9fba33a4853860aaf360ff1);
+            
+    
+            feature_group_1dd52b411b2c483059bfeb5cfabeee30.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+        function geo_json_81a2b8c9768e234ef25989d2ef5c480e_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 1,
+};
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_81a2b8c9768e234ef25989d2ef5c480e_onEachFeature(feature, layer) {
+
+            layer.on({
+            });
+        };
+        var geo_json_81a2b8c9768e234ef25989d2ef5c480e = L.geoJson(null, {
+                onEachFeature: geo_json_81a2b8c9768e234ef25989d2ef5c480e_onEachFeature,
+            
+                pointToLayer: geo_json_81a2b8c9768e234ef25989d2ef5c480e_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_81a2b8c9768e234ef25989d2ef5c480e_add (data) {
+            geo_json_81a2b8c9768e234ef25989d2ef5c480e
+                .addData(data);
+        }
+            geo_json_81a2b8c9768e234ef25989d2ef5c480e_add({"features": [{"geometry": {"coordinates": [-122.53407230724027, 41.72284163056075], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eCA\u003cbr\u003eCA \u00b7 15,815 SF footprint\u003cbr\u003e77 mph wind \u00b7 Montague (Siskiyou Co AP)\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: $1,000+, or any job needing a permit (B\u0026amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license CA: CA"}, "type": "Feature"}, {"geometry": {"coordinates": [-122.53536779839733, 41.72788459295008], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eCA\u003cbr\u003eCA \u00b7 12,582 SF footprint\u003cbr\u003e77 mph wind \u00b7 Montague (Siskiyou Co AP)\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: $1,000+, or any job needing a permit (B\u0026amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license CA: CA"}, "type": "Feature"}, {"geometry": {"coordinates": [-122.52839400717514, 41.72756222271178], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eCA\u003cbr\u003eCA \u00b7 12,800 SF footprint\u003cbr\u003e77 mph wind \u00b7 Montague (Siskiyou Co AP)\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: $1,000+, or any job needing a permit (B\u0026amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license CA: CA"}, "type": "Feature"}, {"geometry": {"coordinates": [-122.5042045914162, 41.725496820848036], "type": "Point"}, "properties": {"info": "\u003cb\u003eNo-license state (not researched)\u003c/b\u003e\u003cbr\u003eCA\u003cbr\u003eCA \u00b7 10,747 SF footprint\u003cbr\u003e77 mph wind \u00b7 Montague (Siskiyou Co AP)\u003cbr\u003e\u003cspan style=\u0027color:#9C0006\u0027\u003e\u003cb\u003eCan solicit: No\u003c/b\u003e (State license/registration required)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eState license; threshold: $1,000+, or any job needing a permit (B\u0026amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)\u003c/small\u003e\u003cbr\u003e\u003csmall\u003eOwner/operator contact research is skipped in states Armour cannot solicit. Counted on the Missed Opportunity tab only.\u003c/small\u003e", "name": "No-license CA: CA"}, "type": "Feature"}, {"geometry": {"coordinates": [-76.9959, 39.5752], "type": "Point"}, "properties": {"info": "\u003cb\u003eSocial Media \u2014 seeking roofer\u003c/b\u003e \u2013 NEW this report\u003cbr\u003e\u003cb\u003eCarroll County Public Schools - Kessler Building (school warehouse)\u003c/b\u003e\u003cbr\u003e\u003cspan style=\u0027color:#006100\u0027\u003e\u003cb\u003eCan solicit: Yes\u003c/b\u003e (No state license)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eNo state license for commercial roofing; check city/county rules (general info, not legal advice)\u003c/small\u003e\u003cbr\u003eWestminster area, Carroll County, MD \u00b7 ~1001 mi from Omaha \u00b7 preferred state: No\u003cbr\u003e\u003cdiv style=\u0027max-height:90px;overflow:auto\u0027\u003e\u003csmall\u003e2026-12-30 (7:11 AM CST)\u003c/small\u003e\u003c/div\u003e\u003cdiv style=\u0027max-height:120px;overflow:auto\u0027\u003eAn excess $1 million from the Oklahoma Road Middle School roof project is being moved to fund roof repairs at the school system\u0026#x27;s Kessler Building warehouse. The original Baltimore Sun article could not be fetched (HTTP 403); the Cedar News summary was opened.\u003c/div\u003e\u003cspan style=\u0027color:#c25e00\u0027\u003e\u003cb\u003eNo phone or email found\u003c/b\u003e\u003c/span\u003e\u003cbr\u003eContact: -\u003cbr\u003ePhone: -\u003cbr\u003eEmail: -\u003cbr\u003eWebsite: https://www.carrollk12.org/\u003cbr\u003eConfidence: Medium - funding approved; the address and roof size were not verified (map pin at the Westminster town center)\u003cbr\u003e\u003ca href=\u0027https://cedarnews.net/newstasks/1372170/excess-1m-carroll-middle-school-project-moved/\u0027 target=\u0027_blank\u0027\u003esource\u003c/a\u003e", "name": "Social Media: Carroll County Public Schools - Kessler Building (school warehouse) (Westminster area, Carroll County, MD)"}, "type": "Feature"}, {"geometry": {"coordinates": [-72.62029, 42.2128], "type": "Point"}, "properties": {"info": "\u003cb\u003eSocial Media \u2014 storm damage\u003c/b\u003e \u2013 NEW this report\u003cbr\u003e\u003cb\u003eMitchell\u0026#x27;s Public House, 490 Pleasant St\u003c/b\u003e\u003cbr\u003e\u003cspan style=\u0027color:#9C5700\u0027\u003e\u003cb\u003eCan solicit: Check\u003c/b\u003e (Partial state license)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eRoof Covering CSL needed only for buildings under 35,000 cu ft; large commercial usually exempt, confirm (general info, not legal advice)\u003c/small\u003e\u003cbr\u003eHolyoke, MA \u00b7 ~1200 mi from Omaha \u00b7 preferred state: No\u003cbr\u003e\u003cdiv style=\u0027max-height:90px;overflow:auto\u0027\u003e\u003csmall\u003e2026-12-29 (2:25 PM CST)\u003c/small\u003e\u003c/div\u003e\u003cdiv style=\u0027max-height:120px;overflow:auto\u0027\u003eMitchell\u0026#x27;s Public House closed temporarily after rain from the Christmas Eve storm and again on Sunday and Monday caused roof leaks, water damage and a ceiling collapse. The co-owner said they had patched the roof over the summer but are having trouble finding the source of the leaks. They hope to finish repairs Wednesday and reopen Thursday. No roofer is named.\u003c/div\u003e\u003cspan style=\u0027color:#00873c\u0027\u003e\u003cb\u003eHas phone/email\u003c/b\u003e\u003c/span\u003e\u003cbr\u003eContact: Orla Mitchell (co-owner, quoted)\u003cbr\u003ePhone: \u003ca href=\u0027tel:4133228816\u0027\u003e(413) 322-8816\u003c/a\u003e\u003cbr\u003eEmail: -\u003cbr\u003eConfidence: Medium - roof leak confirmed by the owner; building is probably small\u003cbr\u003e\u003ca href=\u0027https://www.westernmassnews.com/2026/12/29/holyoke-restaurant-picking-up-pieces-after-major-storms/\u0027 target=\u0027_blank\u0027\u003esource\u003c/a\u003e", "name": "Social Media: Mitchell\u0027s Public House, 490 Pleasant St (Holyoke, MA)"}, "type": "Feature"}, {"geometry": {"coordinates": [-71.692346, 42.210838], "type": "Point"}, "properties": {"info": "\u003cb\u003eSocial Media \u2014 seeking roofer\u003c/b\u003e \u2013 NEW this report\u003cbr\u003e\u003cb\u003eGrafton Public Schools (South Grafton Elementary, North Street Elementary, Grafton Middle School)\u003c/b\u003e\u003cbr\u003e\u003cspan style=\u0027color:#9C5700\u0027\u003e\u003cb\u003eCan solicit: Check\u003c/b\u003e (Partial state license)\u003c/span\u003e\u003cbr\u003e\u003csmall\u003eRoof Covering CSL needed only for buildings under 35,000 cu ft; large commercial usually exempt, confirm (general info, not legal advice)\u003c/small\u003e\u003cbr\u003eGrafton, MA \u00b7 ~1247 mi from Omaha \u00b7 preferred state: No\u003cbr\u003e\u003cdiv style=\u0027max-height:90px;overflow:auto\u0027\u003e\u003csmall\u003e2026-12-29 (morning CST)\u003c/small\u003e\u003c/div\u003e\u003cdiv style=\u0027max-height:120px;overflow:auto\u0027\u003eGrafton has three failing school roofs. South Grafton Elementary has a 31-year-old, 35,000 SF roof that is at end of life, with an estimated replacement cost of $2.65M. North Street Elementary has a 31-year-old, 62,000 SF roof, estimated at $4.5M. The Grafton Middle School roof reconstruction was approved at Town Meeting but has not started because of contractor issues. The town plans to apply to the MSBA Accelerated Repair Program, with a Statement of Interest due in January.\u003c/div\u003e\u003cspan style=\u0027color:#c25e00\u0027\u003e\u003cb\u003eNo phone or email found\u003c/b\u003e\u003c/span\u003e\u003cbr\u003eContact: -\u003cbr\u003ePhone: -\u003cbr\u003eEmail: -\u003cbr\u003eConfidence: High that the roofs need replacement; public procurement is likely\u003cbr\u003e\u003ca href=\u0027https://www.communityadvocate.com/grafton/with-three-failing-school-roofs-across-town-grafton-leaders-discuss-priorities-financial-strategy/article_868f248a-cc92-4465-ab2d-01248bd0bd91.html\u0027 target=\u0027_blank\u0027\u003esource\u003c/a\u003e", "name": "Social Media: Grafton Public Schools (South Grafton Elementary, North Street Elementary, Grafton Middle School) (Grafton, MA)"}, "type": "Feature"}], "type": "FeatureCollection"});
+        geo_json_81a2b8c9768e234ef25989d2ef5c480e.setStyle(function(feature) {return feature.properties.style;});
+
+        
+    
+    geo_json_81a2b8c9768e234ef25989d2ef5c480e.bindPopup(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["info"];
+    let aliases = ["info"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <td>${handleObject(layer.feature.properties[v]).toLocaleString()}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "className": "foliumpopup",
+});
+                     
+    
+            geo_json_81a2b8c9768e234ef25989d2ef5c480e.addTo(map_7760b70ab733d2878c20a575fcc516b0);
+        
+    
+            var geo_json_81a2b8c9768e234ef25989d2ef5c480esearchControl = new L.Control.Search({
+                layer: geo_json_81a2b8c9768e234ef25989d2ef5c480e,
+                
+                propertyName: 'name',
+                
+                collapsed: false,
+                textPlaceholder: 'Search owner, address, operator, bid request or social media lead',
+                position:'topleft',
+            
+                initial: false,
+                
+                zoom: 15,
+                
+                hideMarkerOnCollapse: true
+            
+                });
+                geo_json_81a2b8c9768e234ef25989d2ef5c480esearchControl.on('search:locationfound', function(e) {
+                    geo_json_81a2b8c9768e234ef25989d2ef5c480e.setStyle(function(feature){
+                        return feature.properties.style
+                    })
+                    
+                    if(e.layer._popup)
+                        e.layer.openPopup();
+                })
+                geo_json_81a2b8c9768e234ef25989d2ef5c480esearchControl.on('search:collapsed', function(e) {
+                        geo_json_81a2b8c9768e234ef25989d2ef5c480e.setStyle(function(feature){
+                            return feature.properties.style
+                    });
+                });
+            map_7760b70ab733d2878c20a575fcc516b0.addControl( geo_json_81a2b8c9768e234ef25989d2ef5c480esearchControl );
+
+        
+    
+            var layer_control_241a47924712898a0462529aa4925d26_layers = {
+                base_layers : {
+                    "Satellite" : tile_layer_83916ffadd744c682569c9dc787f5ce8,
+                    "Street map" : tile_layer_263b7bd5d14ae023e90de8ca7405c99f,
+                },
+                overlays :  {
+                    "Hail \u2013 0 ground reports 2in+ \u00b7 0 MESH 2in+ swaths (radar estimate, 0 bldgs inside) \u2013 0 bldgs" : feature_group_27017fcd8fe0e2ea579d157834899c1b,
+                    "Wind \u2013 1 gust sites 68 mph+ (thunderstorm 0 / non-thunderstorm 1; CA 1; 0 solicitable bldgs, 4 no-license bldgs)" : feature_group_964af61a705be33341e24b0fe718cbaa,
+                    "Rain \u2013 0 gauges over 2in within 180 miles of Omaha (max 0.47in) \u2013 0 bldgs; MRMS 24h QPE max 0.72in within 180 miles of Omaha (0 cells 2in+)" : feature_group_8acb33e468c12922e3cc31d9942f5533,
+                    "Rain search radius (180 miles of Omaha)" : feature_group_714f7bb72f236bdabbda783443bec847,
+                    "Hail \u2013 no contact (orange) \u2014 0" : marker_cluster_810e631971930866e3fb9eac28d198d2,
+                    "Wind \u2013 no contact (orange) \u2014 0" : marker_cluster_e9c7d6d95468e929d7473862d392ee3d,
+                    "Rain \u2013 no contact (orange) \u2014 0" : marker_cluster_bc3fee49f35849e0b96bef887ea72a2d,
+                    "Hail \u2013 with contact (green) \u2014 0" : marker_cluster_7c9a06f2758f7e994df46e5508448c40,
+                    "Wind \u2013 with contact (green) \u2014 0" : marker_cluster_87148c7e30155d93479b4ae44b07848c,
+                    "Rain \u2013 with contact (green) \u2014 0" : marker_cluster_2fb5e1e3d0a33f9b9b190655cc915fb6,
+                    "\u0026#9733; Our Assets (HailTrace) \u2014 0 hit" : feature_group_17cf44846ff306c5fcc89efc5dff72e1,
+                    "Can solicit only (Yes/Check) \u2014 0" : feature_group_8a25382014361ef527ca2e0bd19e16ed,
+                    "No-license states (not researched) \u2014 4" : feature_group_3db7fe4767c8e06486a4789e84dccb52,
+                    "Bid Requests (square B pins) \u2014 0" : feature_group_0320baec299f8e4e580e0ddef56c4943,
+                    "Social Media (round S pins) \u2014 3" : feature_group_1dd52b411b2c483059bfeb5cfabeee30,
+                },
+            };
+            let layer_control_241a47924712898a0462529aa4925d26 = L.control.layers(
+                layer_control_241a47924712898a0462529aa4925d26_layers.base_layers,
+                layer_control_241a47924712898a0462529aa4925d26_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_7760b70ab733d2878c20a575fcc516b0);
+
+        
+</script>
+</html>
