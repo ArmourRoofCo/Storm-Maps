@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
     <Document id="1">
-        <name>Storm leads Dec 30</name>
+        <name>Storm leads Dec 31</name>
         <Folder id="14">
             <name>Hail</name>
             <Folder id="17">
@@ -10,243 +10,2056 @@
             <Folder id="18">
                 <name>No contact</name>
             </Folder>
-            <Folder id="23">
+            <Folder id="117">
                 <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
             </Folder>
-            <Placemark id="25">
-                <name>1 N Fort Bragg CA 0.25" (4:41 PM CST 12/29, 1467 mi)</name>
-                <Point id="24">
-                    <coordinates>1466.7,0.25,0.0</coordinates>
+            <Placemark id="119">
+                <name>Below threshold: Myrtletown CA 0.25" (2026-12-30T20:55:00Z)</name>
+                <Point id="118">
+                    <coordinates>-124.13,40.78,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="121">
+                <name>Below threshold: Bayview CA 0.25" (2026-12-30T20:50:00Z)</name>
+                <Point id="120">
+                    <coordinates>-124.18,40.76,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="123">
+                <name>Below threshold: 3 W Dinsmore CA 0.13" (2026-12-30T17:30:00Z)</name>
+                <Point id="122">
+                    <coordinates>-123.65,40.49,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="125">
+                <name>Below threshold: 1 S Arcata Arpt CA 0.25" (2026-12-30T21:13:00Z)</name>
+                <Point id="124">
+                    <coordinates>-124.1,40.96,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="127">
+                <name>Below threshold: 1 S Tiburon CA 0.25" (2026-12-31T04:35:00Z)</name>
+                <Point id="126">
+                    <coordinates>-122.46,37.88,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="129">
+                <name>Below threshold: 6 N Requa CA 0.25" (2026-12-30T21:19:00Z)</name>
+                <Point id="128">
+                    <coordinates>-124.12,41.63,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="131">
+                <name>Below threshold: Trinidad CA 0.25" (2026-12-30T18:19:00Z)</name>
+                <Point id="130">
+                    <coordinates>-124.14,41.06,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="133">
+                <name>Below threshold: 4 E Dinsmore CA 0.25" (2026-12-30T20:57:00Z)</name>
+                <Point id="132">
+                    <coordinates>-123.52,40.46,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="135">
+                <name>Below threshold: 3 N Freshwater CA 0.25" (2026-12-30T16:55:00Z)</name>
+                <Point id="134">
+                    <coordinates>-124.08,40.82,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="137">
+                <name>Below threshold: 1 N Moraga Town CA 0.25" (2026-12-31T03:48:00Z)</name>
+                <Point id="136">
+                    <coordinates>-122.13,37.85,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="139">
+                <name>Below threshold: 1 SE Humboldt Hill CA 0.13" (2026-12-30T18:36:00Z)</name>
+                <Point id="138">
+                    <coordinates>-124.18,40.72,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="141">
+                <name>Below threshold: 5 E Bridgeville CA 0.25" (2026-12-31T00:16:00Z)</name>
+                <Point id="140">
+                    <coordinates>-123.71,40.48,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="143">
+                <name>Below threshold: 3 N Kneeland CA 0.13" (2026-12-30T17:36:00Z)</name>
+                <Point id="142">
+                    <coordinates>-123.97,40.79,0.0</coordinates>
                 </Point>
             </Placemark>
         </Folder>
         <Folder id="15">
             <name>Wind</name>
             <Folder id="19">
+                <Style id="8">
+                    <IconStyle id="9">
+                        <color>ff00ff00</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="10">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
                 <name>With contact</name>
+                <Placemark id="22">
+                    <name>House of Pinz (bowling alley) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: PINZ HOLDING LLC
+116 N 3rd St, Douglas, WY
+40,715 SF footprint; built n/a
+2.08 mi from report
+Has contact (phone/email): Yes
+Owner contact: House of Pinz (116 N 3rd St, Douglas) - likely owner-operator; ask for owner/facilities
+Owner phone: (307) 358-2695
+Owner email: -
+Operator / Tenant: House of Pinz (bowling alley)
+Op contact: -
+Op phone: (307) 358-2695
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.76013314822977,-105.38447295281564</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="21">
+                        <coordinates>-105.38447295281564,42.76013314822977,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="24">
+                    <name>Memorial Hospital Of Converse County (hospital) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: not identified (parcel owner blank in WY Dept. of Revenue statewide parcel layer)
+111 S 5th St, Douglas, WY
+40,429 SF footprint; built n/a
+2.15 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Memorial Hospital Of Converse County (hospital)
+Op contact: -
+Op phone: (307) 358-2122
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Previously contacted 2026-12-22 (re-pitch OK)
+SOS: N/A - no owner name in public parcel layer; SOS unconfirmed
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75893712193425,-105.38068896439722</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="23">
+                        <coordinates>-105.38068896439722,42.75893712193425,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="26">
+                    <name>Safeway (grocery store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: SAFEWAY REALTY LLC / ATTN: ALBERTSONS COMPANIES
+1900 E Richards St, Douglas, WY
+40,348 SF footprint; built n/a
+3.27 mi from report
+Has contact (phone/email): Yes
+Owner contact: Safeway (1900 E Richards St, Douglas) - likely owner-operator; ask for owner/facilities
+Owner phone: (307) 358-3446
+Owner email: -
+Operator / Tenant: Safeway (grocery store)
+Op contact: -
+Op phone: (307) 358-3446
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.74457371316555,-105.36161398713196</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="25">
+                        <coordinates>-105.36161398713196,42.74457371316555,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="28">
+                    <name>White Manufacturing Inc (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: TMT ENTERPRISES LLC
+2132 E Richards St, Douglas, WY
+39,107 SF footprint; built n/a
+3.63 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: White Manufacturing Inc
+Op contact: -
+Op phone: (307) 358-5066
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): TMT Enterprises, LLC; Wyoming DoS ID 000340193; registered address 2132 E Richards / PO Box 950, Douglas; http://www.datalog.co.uk/browse/detail.php/CompanyNumber/USWY000340193/TMT+Enterprises%2C+LLC
+494 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.740931089162835,-105.35470320025814</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="27">
+                        <coordinates>-105.35470320025814,42.740931089162835,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="30">
+                    <name>Bomgaars (hardware home and garden store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: WY1 LLC
+1950 E Richards St, Douglas, WY
+36,758 SF footprint; built n/a
+3.33 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Bomgaars (hardware home and garden store)
+Op contact: -
+Op phone: (307) 298-5285
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): WY1 LLC; Wyoming 2015-000678459 (same name; address not confirmed); https://b2bhint.com/en/company/us-wy/wy1-llc--2015-000678459
+494 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.74397326610427,-105.36071941816749</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="29">
+                        <coordinates>-105.36071941816749,42.74397326610427,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="32">
+                    <name>Allure Boutique (fashion boutique) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: MAG LLC
+130 N 2nd St, Douglas, WY
+32,707 SF footprint; built n/a
+2.06 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Allure Boutique (fashion boutique)
+Op contact: -
+Op phone: (307) 358-8075
+Op email: info@allurewyoming.com
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.7604680039533,-105.38582704506081</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="31">
+                        <coordinates>-105.38582704506081,42.7604680039533,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="34">
+                    <name>L&amp;L Fabrication (manufacturer) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: THUNDER BASIN LAND CO LLC
+306 St Hwy 59, Douglas, WY
+23,026 SF footprint; built n/a
+1.38 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: L&amp;L Fabrication (manufacturer)
+Op contact: -
+Op phone: (307) 358-5834
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): Thunder Basin Land Co, LLC; Wyoming filing 2018-000831854; https://wyobiz.wyo.gov/Business/FilingDetails.aspx?eFNum=148125048193024141159155108020138192002117009068
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.79471170107886,-105.35357056318675</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="33">
+                        <coordinates>-105.35357056318675,42.79471170107886,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="36">
+                    <name>Tractor Supply Co. (hardware store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: REALTY INCOME PROPERTIES 17 LLC
+2140 E Richards St, Douglas, WY
+20,525 SF footprint; built n/a
+3.65 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Tractor Supply Co. (hardware store)
+Op contact: -
+Op phone: (307) 358-8301
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): Realty Income Properties 17, LLC; Wyoming 2012-000623041; 11995 El Camino Real, San Diego; https://businessprofiles.com/details/realty-income-properties-17-llc/US-WY-2012-000623041
+494 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.74091703577769,-105.35344533128468</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="35">
+                        <coordinates>-105.35344533128468,42.74091703577769,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="38">
+                    <name>White Manufacturing Inc (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: TMT ENTERPRISES LLC
+2132 E Richards St, Douglas, WY
+18,527 SF footprint; built n/a
+3.58 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: White Manufacturing Inc
+Op contact: -
+Op phone: (307) 358-5066
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): TMT Enterprises, LLC; Wyoming DoS ID 000340193; registered address 2132 E Richards / PO Box 950, Douglas; http://www.datalog.co.uk/browse/detail.php/CompanyNumber/USWY000340193/TMT+Enterprises%2C+LLC
+494 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.741321310855085,-105.35567245744593</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="37">
+                        <coordinates>-105.35567245744593,42.741321310855085,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="40">
+                    <name>Kodi Raes Coffee &amp; Bakery (coffee shop) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: THOMAS, CODY L
+119 N 3rd St, Douglas, WY
+18,203 SF footprint; built n/a
+2.07 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Kodi Raes Coffee &amp; Bakery (coffee shop)
+Op contact: -
+Op phone: (307) 358-8335
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.76023362788163,-105.38377530960162</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="39">
+                        <coordinates>-105.38377530960162,42.76023362788163,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="42">
+                    <name>Douglas Budget - owner-operator (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: SAGE PUBLISHING CO INC / DBA DOUGLAS BUDGET
+310 Center St, Douglas, WY
+17,855 SF footprint; built n/a
+2.1 mi from report
+Has contact (phone/email): Yes
+Owner contact: Douglas Budget (DBA of Sage Publishing Co Inc)
+Owner phone: (307) 358-2965
+Owner email: publisher@douglas-budget.com
+Operator / Tenant: Douglas Budget - owner-operator
+Op contact: -
+Op phone: (307) 358-2965
+Op email: publisher@douglas-budget.com
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75977949384174,-105.38365104762441</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="41">
+                        <coordinates>-105.38365104762441,42.75977949384174,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="44">
+                    <name>Douglas Hardware Hank (shopping) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: RIVERROCK INVESTMENTS LLC
+1120 E Richards St, Douglas, WY
+16,566 SF footprint; built n/a
+2.84 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Douglas Hardware Hank (shopping)
+Op contact: -
+Op phone: (307) 358-2924
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.74923880897087,-105.37241611296027</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="43">
+                        <coordinates>-105.37241611296027,42.74923880897087,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="46">
+                    <name>Backcountry Super Cubs (aircraft dealer) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - REPEAT HIT (possibly in the event area)
+Basis: Confirmed: measured
+Owner: CANDO
+1162 Prosperity Parkway, Douglas, WY
+16,142 SF footprint; built n/a
+3.27 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Backcountry Super Cubs (aircraft dealer)
+Op contact: -
+Op phone: (800) 862-1276
+Op email: brian@supercub.com
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 22, 2026 (prior: 2026-12-22)
+Previously contacted 2026-12-22 (re-pitch OK)
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; assessor/parcel owner retained
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.74633643922159,-105.40472955647003</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="45">
+                        <coordinates>-105.40472955647003,42.74633643922159,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="48">
+                    <name>Mrs. Surplus Laramie Range Outfitters (second hand clothing  (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: KREYCIK LIVING TRUST
+122 N 4th St, Douglas, WY
+16,087 SF footprint; built n/a
+2.07 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Mrs. Surplus Laramie Range Outfitters (second hand clothing store)
+Op contact: -
+Op phone: (307) 298-4755
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.76015118469521,-105.38308804981779</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="47">
+                        <coordinates>-105.38308804981779,42.76015118469521,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="50">
+                    <name>One Stop Autoplex (automotive repair) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - REPEAT HIT (possibly in the event area)
+Basis: Confirmed: measured
+Owner: M &amp; S PARTNERSHIP
+1281 W Richards St, Douglas, WY
+15,884 SF footprint; built n/a
+2.92 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: One Stop Autoplex (automotive repair)
+Op contact: -
+Op phone: (307) 358-6904
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 22, 2026 (prior: 2026-12-22)
+Previously contacted 2026-12-22 (re-pitch OK)
+SOS: Match - indexed business registration record (secondary/search index): Similar Wyoming registration M &amp; S Partnership LLC at 1281 W. Richards Street, Douglas; entity name differs slightly; http://www.datalog.co.uk/browse/detail.php/CompanyNumber/USWY000967386/M+%26+S+Partnership+LLC
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75103068741215,-105.4020594965285</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="49">
+                        <coordinates>-105.4020594965285,42.75103068741215,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="52">
+                    <name>Converse County Bank (bank or credit union) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: CONVERSE COUNTY BANK
+322 Walnut St, Douglas, WY
+15,712 SF footprint; built n/a
+1.99 mi from report
+Has contact (phone/email): Yes
+Owner contact: Converse County Bank (322 Walnut St, Douglas) - likely owner-operator; ask for owner/facilities
+Owner phone: (307) 358-5300
+Owner email: -
+Operator / Tenant: Converse County Bank (bank or credit union)
+Op contact: -
+Op phone: (307) 358-5300
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.76122758089298,-105.38313416634695</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="51">
+                        <coordinates>-105.38313416634695,42.76122758089298,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="54">
+                    <name>Falkenburg Auctions (flowers and gifts store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: FALKENBURG, JEFFREY G ET UX
+1005 E Richards St, Douglas, WY
+15,648 SF footprint; built n/a
+2.91 mi from report
+Has contact (phone/email): Yes
+Owner contact: Falkenburg Auctions (1005 E Richards St, Douglas) - likely owner-operator; ask for owner/facilities
+Owner phone: (307) 358-1676
+Owner email: -
+Operator / Tenant: Falkenburg Auctions (flowers and gifts store)
+Op contact: -
+Op phone: (307) 358-1676
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.74805031967035,-105.37435952476986</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="53">
+                        <coordinates>-105.37435952476986,42.74805031967035,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="56">
+                    <name>solutions for life (charity organization) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: not identified (parcel owner blank in WY Dept. of Revenue statewide parcel layer)
+1835 Madora Ave, Douglas, WY
+15,645 SF footprint; built n/a
+3.18 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: solutions for life (charity organization)
+Op contact: -
+Op phone: (307) 358-2846
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Previously contacted 2026-12-22 (re-pitch OK)
+SOS: N/A - no owner name in public parcel layer; SOS unconfirmed
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.74565785644602,-105.36286956881804</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="55">
+                        <coordinates>-105.36286956881804,42.74565785644602,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="58">
+                    <name>City Shoe &amp; Saddle Shop (clothing store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: YOUNG, JAMES R ET UX / NOTIFY: JAMES R YOUNG
+104 N 2nd St, Douglas, WY
+14,359 SF footprint; built n/a
+2.11 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: City Shoe &amp; Saddle Shop (clothing store)
+Op contact: -
+Op phone: (307) 358-2734
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.759823714577706,-105.38582007230657</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="57">
+                        <coordinates>-105.38582007230657,42.759823714577706,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="60">
+                    <name>Bloedorn Lumber (hardware store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - REPEAT HIT (possibly in the event area)
+Basis: Confirmed: measured
+Owner: BLOEDORN LUMBER COMPANY-DOUGLAS
+120 S Riverbend Dr, Douglas, WY
+14,295 SF footprint; built n/a
+2.58 mi from report
+Has contact (phone/email): Yes
+Owner contact: Bloedorn Lumber (120 S Riverbend Dr, Douglas) - likely owner-operator; ask for owner/facilities
+Owner phone: (307) 358-3151
+Owner email: -
+Operator / Tenant: Bloedorn Lumber (hardware store)
+Op contact: -
+Op phone: (307) 358-3151
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 22, 2026 (prior: 2026-12-22)
+Previously contacted 2026-12-22 (re-pitch OK)
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75850859070128,-105.4074929869165</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="59">
+                        <coordinates>-105.4074929869165,42.75850859070128,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="62">
+                    <name>Douglas Grocery (grocery store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: R CORP A WYOMING CORP
+130 S 4th St, Douglas, WY
+14,177 SF footprint; built n/a
+2.17 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Douglas Grocery (grocery store)
+Op contact: -
+Op phone: (307) 358-2250
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75870525346246,-105.38322230827289</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="61">
+                        <coordinates>-105.38322230827289,42.75870525346246,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="64">
+                    <name>LINCARE INC. (medical supply store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: OBAN, STEVE ET UX
+815 E Richards St, Douglas, WY
+13,950 SF footprint; built n/a
+2.91 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: LINCARE INC. (medical supply store)
+Op contact: -
+Op phone: (307) 358-5805
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.747964584389315,-105.37578495935723</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="63">
+                        <coordinates>-105.37578495935723,42.747964584389315,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="66">
+                    <name>CONTINENTAL RESOURCES INC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: CONTINENTAL RESOURCES INC
+13 Powder River Rd, Douglas, WY
+12,709 SF footprint; built n/a
+1.1 mi from report
+Has contact (phone/email): Yes
+Owner contact: Continental Resources, Inc. corporate office
+Owner phone: (405) 234-9000
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.782086440014574,-105.39888585235478</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="65">
+                        <coordinates>-105.39888585235478,42.782086440014574,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="68">
+                    <name>Laramie Range Water Treatment &amp; Plumbing (plumbing) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: THOMAS, BRANDON M
+200 Oak St, Douglas, WY
+12,291 SF footprint; built n/a
+2.2 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Laramie Range Water Treatment &amp; Plumbing (plumbing)
+Op contact: -
+Op phone: (307) 358-2898
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75839234177408,-105.38506655321167</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="67">
+                        <coordinates>-105.38506655321167,42.75839234177408,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="70">
+                    <name>Style Stop (beauty salon) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: MARCUS INVESTMENTS LLC
+124 S 2nd St, Douglas, WY
+12,194 SF footprint; built n/a
+2.16 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Style Stop (beauty salon)
+Op contact: -
+Op phone: (307) 358-4808
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): Marcus Investments, LLC; Wyoming 2014-000663181; 1207 Townsend Ct, Douglas; https://businessprofiles.com/details/marcus-investments-llc/US-WY-2014-000663181
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75897883488342,-105.38580340353873</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="69">
+                        <coordinates>-105.38580340353873,42.75897883488342,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="72">
+                    <name>U.s. Forest Service (government office) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: DOUGLAS GOVERNMENTAL LLC
+2250 E Richards St, Douglas, WY
+12,049 SF footprint; built n/a
+3.7 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: U.s. Forest Service (government office)
+Op contact: -
+Op phone: (307) 358-4690
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+494 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.740355926768146,-105.35269362282345</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="71">
+                        <coordinates>-105.35269362282345,42.740355926768146,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="74">
+                    <name>Plains restaurant &amp; bar (bar) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: 5 RIVERS INC
+522 E Richards St, Douglas, WY
+11,740 SF footprint; built n/a
+2.85 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Plains restaurant &amp; bar (bar)
+Op contact: -
+Op phone: (307) 358-4489
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.748795786060114,-105.38045774912989</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="73">
+                        <coordinates>-105.38045774912989,42.748795786060114,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="76">
+                    <name>Jerry's Welding Service Steel Fab Division (manufacturer) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: LITTLE BEAR PROPERTIES LLC
+158 St Hwy 59 (Behind), Douglas, WY
+11,625 SF footprint; built n/a
+0.73 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Jerry's Welding Service Steel Fab Division (manufacturer)
+Op contact: -
+Op phone: (307) 358-5888
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): Little Bear Properties LLC; Wyoming 2021-001001728; 158 Highway 59, Douglas; https://opencorporates.com/companies/us_wy/2021-001001728
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.78000908412108,-105.37530843408427</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="75">
+                        <coordinates>-105.37530843408427,42.78000908412108,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="78">
+                    <name>Curves (gym) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: VZ PROPERTIES LLC
+1954 E Richards St, Douglas, WY
+11,492 SF footprint; built n/a
+3.36 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Curves (gym)
+Op contact: -
+Op phone: (307) 358-0889
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): VZ Properties, Limited Liability Company; Wyoming 2009-000568201; https://businessprofiles.com/details/vz-properties-limited-liability-co/US-WY-2009-000568201
+494 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.74353843045318,-105.36011437182482</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="77">
+                        <coordinates>-105.36011437182482,42.74353843045318,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="80">
+                    <name>Douglas Tire Center (automotive repair) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: TH PROPERTIES LLC
+213 W Yellowstone Hwy, Douglas, WY
+10,590 SF footprint; built n/a
+2.05 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Douglas Tire Center (automotive repair)
+Op contact: -
+Op phone: (307) 358-6422
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.76116530627068,-105.38939961060308</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="79">
+                        <coordinates>-105.38939961060308,42.76116530627068,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="82">
+                    <name>K N Gas Gathering Inc (public utility) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: KM UPSTREAM LLC / ATTN: KE ANDREWS &amp; CO
+252 St Hwy 59, Douglas, WY
+10,559 SF footprint; built n/a
+1.28 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: K N Gas Gathering Inc (public utility)
+Op contact: -
+Op phone: (307) 358-2623
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.7893280718616,-105.354812120034</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="81">
+                        <coordinates>-105.354812120034,42.7893280718616,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="84">
+                    <name>Douglas Feed (pet store) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - REPEAT HIT (possibly in the event area)
+Basis: Confirmed: measured
+Owner: LARSON, COREY ET UX
+55 Esterbrook Rd, Douglas, WY
+10,456 SF footprint; built n/a
+3.11 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Douglas Feed (pet store)
+Op contact: -
+Op phone: (307) 358-3570
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 22, 2026 (prior: 2026-12-22)
+Previously contacted 2026-12-22 (re-pitch OK)
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75024739228178,-105.40873637463453</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="83">
+                        <coordinates>-105.40873637463453,42.75024739228178,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="86">
+                    <name>CAYA Construction (building or construction service) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - REPEAT HIT (possibly in the event area)
+Basis: Confirmed: measured
+Owner: TCB4U LLC
+333 S Riverbend Dr, Douglas, WY
+10,426 SF footprint; built n/a
+2.7 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: CAYA Construction (building or construction service)
+Op contact: -
+Op phone: (307) 358-2292
+Op email: office@cayaconstruction.com
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 22, 2026 (prior: 2026-12-22)
+Previously contacted 2026-12-22 (re-pitch OK)
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75590824415857,-105.4058982560862</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="85">
+                        <coordinates>-105.4058982560862,42.75590824415857,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="88">
+                    <name>Stevenson's Hy-rail Services Llc (oil change station) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - REPEAT HIT (possibly in the event area)
+Basis: Confirmed: measured
+Owner: STEVENSON, GERALD F ET UX
+701 S Riverbend Dr, Douglas, WY
+10,281 SF footprint; built n/a
+3.0 mi from report
+Has contact (phone/email): Yes
+Owner contact: Stevenson's Hy-rail Services Llc (701 S Riverbend Dr, Douglas) - likely owner-operator; ask for owner/facilities
+Owner phone: (307) 358-2665
+Owner email: -
+Operator / Tenant: Stevenson's Hy-rail Services Llc (oil change station)
+Op contact: -
+Op phone: (307) 358-2665
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 22, 2026 (prior: 2026-12-22)
+Previously contacted 2026-12-22 (re-pitch OK)
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75099482233204,-105.40588025000214</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="87">
+                        <coordinates>-105.40588025000214,42.75099482233204,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="90">
+                    <name>Krispy Krunchy Chicken (chicken restaurant) (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: JOSHNIK LLLP
+2332 E Richards St, Douglas, WY
+10,087 SF footprint; built n/a
+3.96 mi from report
+Has contact (phone/email): Yes
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: Krispy Krunchy Chicken (chicken restaurant)
+Op contact: -
+Op phone: (307) 358-4444
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+494 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.73819499821059,-105.34650366048521</description>
+                    <styleUrl>#8</styleUrl>
+                    <Point id="89">
+                        <coordinates>-105.34650366048521,42.73819499821059,0.0</coordinates>
+                    </Point>
+                </Placemark>
             </Folder>
             <Folder id="20">
+                <Style id="2">
+                    <IconStyle id="3">
+                        <color>ff0080ff</color>
+                        <colorMode>normal</colorMode>
+                        <scale>1</scale>
+                        <heading>0</heading>
+                        <Icon id="4">
+                            <href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href>
+                        </Icon>
+                    </IconStyle>
+                </Style>
                 <name>No contact</name>
+                <Placemark id="92">
+                    <name>WILLOX PROPERTIES LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: WILLOX PROPERTIES LLC
+441 Brownfield Rd, Douglas, WY
+22,160 SF footprint; built n/a
+2.55 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.7533313116412,-105.3860699503548</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="91">
+                        <coordinates>-105.3860699503548,42.7533313116412,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="94">
+                    <name>TJ DIVERSIFICATION INVESTMENTS LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: TJ DIVERSIFICATION INVESTMENTS LLC
+111 S 2nd St, Douglas, WY
+22,015 SF footprint; built n/a
+2.16 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: Match - indexed business registration record (secondary/search index): TJ Diversification Investments LLC; Wyoming 2010-000582855 (same name; address not confirmed); https://businessprofiles.com/details/tj-diversification-investments-llc/WY-2010-000582855
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75899784362317,-105.38502575950751</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="93">
+                        <coordinates>-105.38502575950751,42.75899784362317,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="96">
+                    <name>RIVERROCK INVESTMENTS LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: RIVERROCK INVESTMENTS LLC
+1100 E Richards St, Douglas, WY
+19,887 SF footprint; built n/a
+2.85 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.749100711257285,-105.37293504193467</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="95">
+                        <coordinates>-105.37293504193467,42.749100711257285,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="98">
+                    <name>not identified in parcel record (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - REPEAT HIT (possibly in the event area)
+Basis: Confirmed: measured
+Owner: not identified in parcel record
+no street address in source, near KDGW (Converse Co., WY)
+16,075 SF footprint; built n/a
+2.54 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+Repeat hit: 2x since Dec 22, 2026 (prior: 2026-12-22)
+Previously contacted 2026-12-29 (re-pitch OK)
+SOS: N/A - no owner name in public parcel layer; SOS unconfirmed
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75920672767717,-105.40741982609121</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="97">
+                        <coordinates>-105.40741982609121,42.75920672767717,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="100">
+                    <name>WILLOX PROPERTIES LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: WILLOX PROPERTIES LLC
+441 Brownfield Rd, Douglas, WY
+15,506 SF footprint; built n/a
+2.57 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.753043000215,-105.38602242488597</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="99">
+                        <coordinates>-105.38602242488597,42.753043000215,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="102">
+                    <name>BUCKEYE LAND AND PROPERTIES LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: BUCKEYE LAND AND PROPERTIES LLC
+211 West Yellowstone Hwy, Douglas, WY
+14,749 SF footprint; built n/a
+2.07 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.76078273868195,-105.38887994387332</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="101">
+                        <coordinates>-105.38887994387332,42.76078273868195,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="104">
+                    <name>GOOSE CREEK LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: GOOSE CREEK LLC
+10 Energy Ln, Douglas, WY
+13,732 SF footprint; built n/a
+0.71 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+495 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.784900745296234,-105.36793838092593</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="103">
+                        <coordinates>-105.36793838092593,42.784900745296234,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="106">
+                    <name>ALLEY, DAVE L SR (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: ALLEY, DAVE L SR
+27 Twin Bridges Rd, Douglas, WY
+12,315 SF footprint; built n/a
+1.41 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: N/A - individual/trust or named owner (no SOS entity expected); assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.77052021117277,-105.38810257129974</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="105">
+                        <coordinates>-105.38810257129974,42.77052021117277,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="108">
+                    <name>ROCK CANYON INVESTMENTS LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: ROCK CANYON INVESTMENTS LLC
+19 Locke Rd, Douglas, WY
+11,244 SF footprint; built n/a
+1.12 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.77831489522739,-105.3953849992377</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="107">
+                        <coordinates>-105.3953849992377,42.77831489522739,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="110">
+                    <name>LARSEN HOLDINGS LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: LARSEN HOLDINGS LLC
+20 Locke Rd, Douglas, WY
+10,811 SF footprint; built n/a
+1.07 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.778343974959235,-105.39383402888676</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="109">
+                        <coordinates>-105.39383402888676,42.778343974959235,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="112">
+                    <name>26 POWDER RIVER ROAD LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: 26 POWDER RIVER ROAD LLC
+26 Powder River Rd, Douglas, WY
+10,759 SF footprint; built n/a
+1.33 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+497 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.780603421758904,-105.40298453677481</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="111">
+                        <coordinates>-105.40298453677481,42.780603421758904,0.0</coordinates>
+                    </Point>
+                </Placemark>
+                <Placemark id="114">
+                    <name>T &amp; R RENTAL PROPERTIES LLC (wind)</name>
+                    <description>Wind 68 mph Non-thunderstorm KDGW WY (1053Z 12/31) - NEW building (possibly in the event area)
+Basis: Confirmed: measured
+Owner: T &amp; R RENTAL PROPERTIES LLC
+204 Housiaux Rd, Douglas, WY
+10,172 SF footprint; built n/a
+2.8 mi from report
+Has contact (phone/email): No
+Owner contact: -
+Owner phone: -
+Owner email: -
+Operator / Tenant: -
+Op contact: -
+Op phone: -
+Op email: -
+Can solicit: Yes (Licensed/registered)
+Armour is licensed or registered here (Cheyenne) (general info, not legal advice)
+
+SOS: SOS unconfirmed - Wyoming SOS site (wyobiz.wyo.gov) returned HTTP 503 on 12/31; public web search did not confirm this entity; assessor/parcel owner retained
+496 mi from Omaha
+Street View: https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=42.75001645291751,-105.38844925410662</description>
+                    <styleUrl>#2</styleUrl>
+                    <Point id="113">
+                        <coordinates>-105.38844925410662,42.75001645291751,0.0</coordinates>
+                    </Point>
+                </Placemark>
             </Folder>
-            <Placemark id="27">
-                <name>77 mph Montague (Siskiyou Co AP) CA - Non-thunderstorm</name>
+            <Placemark id="145">
+                <name>100 mph Mount Washington NH - Non-thunderstorm</name>
                 <description>Basis: Confirmed: measured
 Active (in-window)</description>
-                <Point id="26">
-                    <coordinates>-122.4682,41.7737,0.0</coordinates>
+                <Point id="144">
+                    <coordinates>-71.3035,44.2708,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="147">
+                <name>85 mph 4 NE Twin Lakes CA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="146">
+                    <coordinates>-119.32,38.2,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="149">
+                <name>84 mph 6 N Leavitt Meadows CA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="148">
+                    <coordinates>-119.53,38.4,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="151">
+                <name>83 mph 1 NW Twin Lakes CA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="150">
+                    <coordinates>-119.35,38.16,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="153">
+                <name>75 mph June Mountain Ski Base CA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (late-filed)</description>
+                <Point id="152">
+                    <coordinates>-119.09,37.77,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="155">
+                <name>73 mph 1 SW Mammoth Lakes CA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="154">
+                    <coordinates>-118.98,37.64,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="157">
+                <name>73 mph 5 SE Sierraville CA - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="156">
+                    <coordinates>-120.33,39.53,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="159">
+                <name>68 mph KDGW WY - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="158">
+                    <coordinates>-105.38,42.79,0.0</coordinates>
                 </Point>
             </Placemark>
         </Folder>
         <Folder id="16">
             <name>Rain</name>
-            <Folder id="21">
+            <Folder id="115">
                 <name>With contact</name>
             </Folder>
-            <Folder id="22">
+            <Folder id="116">
                 <name>No contact</name>
             </Folder>
         </Folder>
-        <Folder id="28">
+        <Folder id="160">
             <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
             <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
         </Folder>
-        <Folder id="29">
-            <Style id="32">
-                <IconStyle id="33">
+        <Folder id="161">
+            <Style id="164">
+                <IconStyle id="165">
                     <color>ff9e9e9e</color>
                     <colorMode>normal</colorMode>
                     <scale>1</scale>
                     <heading>0</heading>
-                    <Icon id="34">
+                    <Icon id="166">
                         <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
                     </Icon>
                 </IconStyle>
             </Style>
-            <Style id="37">
-                <IconStyle id="38">
+            <Style id="169">
+                <IconStyle id="170">
                     <color>ff9e9e9e</color>
                     <colorMode>normal</colorMode>
                     <scale>1</scale>
                     <heading>0</heading>
-                    <Icon id="39">
+                    <Icon id="171">
                         <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
                     </Icon>
                 </IconStyle>
             </Style>
-            <Style id="42">
-                <IconStyle id="43">
+            <Style id="174">
+                <IconStyle id="175">
                     <color>ff9e9e9e</color>
                     <colorMode>normal</colorMode>
                     <scale>1</scale>
                     <heading>0</heading>
-                    <Icon id="44">
+                    <Icon id="176">
                         <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
                     </Icon>
                 </IconStyle>
             </Style>
-            <Style id="47">
-                <IconStyle id="48">
+            <Style id="179">
+                <IconStyle id="180">
                     <color>ff9e9e9e</color>
                     <colorMode>normal</colorMode>
                     <scale>1</scale>
                     <heading>0</heading>
-                    <Icon id="49">
+                    <Icon id="181">
                         <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
                     </Icon>
                 </IconStyle>
             </Style>
-            <name>No-license states (not researched) — 4</name>
-            <Placemark id="31">
+            <Style id="184">
+                <IconStyle id="185">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="186">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="189">
+                <IconStyle id="190">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="191">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="194">
+                <IconStyle id="195">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="196">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="199">
+                <IconStyle id="200">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="201">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="204">
+                <IconStyle id="205">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="206">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="209">
+                <IconStyle id="210">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="211">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="214">
+                <IconStyle id="215">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="216">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="219">
+                <IconStyle id="220">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="221">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="224">
+                <IconStyle id="225">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="226">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="229">
+                <IconStyle id="230">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="231">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="234">
+                <IconStyle id="235">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="236">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="239">
+                <IconStyle id="240">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="241">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="244">
+                <IconStyle id="245">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="246">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="249">
+                <IconStyle id="250">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="251">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="254">
+                <IconStyle id="255">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="256">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="259">
+                <IconStyle id="260">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="261">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="264">
+                <IconStyle id="265">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="266">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="269">
+                <IconStyle id="270">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="271">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="274">
+                <IconStyle id="275">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="276">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="279">
+                <IconStyle id="280">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="281">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>No-license states (not researched) — 24</name>
+            <Placemark id="163">
                 <name>No-license CA: CA</name>
                 <description>No-license state (not researched)
 CA
-CA · 15,815 SF
-77 mph wind
+CA · 10,245 SF
+84 mph wind
 Can solicit: No (State license/registration required)
 State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
-                <styleUrl>#32</styleUrl>
-                <Point id="30">
-                    <coordinates>-122.53407230724027,41.72284163056075,0.0</coordinates>
+                <styleUrl>#164</styleUrl>
+                <Point id="162">
+                    <coordinates>-119.51390619011251,38.35930726809758,0.0</coordinates>
                 </Point>
             </Placemark>
-            <Placemark id="36">
+            <Placemark id="168">
                 <name>No-license CA: CA</name>
                 <description>No-license state (not researched)
 CA
-CA · 12,582 SF
-77 mph wind
+CA · 15,694 SF
+73 mph wind
 Can solicit: No (State license/registration required)
 State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
-                <styleUrl>#37</styleUrl>
-                <Point id="35">
-                    <coordinates>-122.53536779839733,41.72788459295008,0.0</coordinates>
+                <styleUrl>#169</styleUrl>
+                <Point id="167">
+                    <coordinates>-118.94900995404623,37.64222784595433,0.0</coordinates>
                 </Point>
             </Placemark>
-            <Placemark id="41">
+            <Placemark id="173">
                 <name>No-license CA: CA</name>
                 <description>No-license state (not researched)
 CA
-CA · 12,800 SF
-77 mph wind
+CA · 13,787 SF
+73 mph wind
 Can solicit: No (State license/registration required)
 State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
-                <styleUrl>#42</styleUrl>
-                <Point id="40">
-                    <coordinates>-122.52839400717514,41.72756222271178,0.0</coordinates>
+                <styleUrl>#174</styleUrl>
+                <Point id="172">
+                    <coordinates>-118.9495755901676,37.642263496146235,0.0</coordinates>
                 </Point>
             </Placemark>
-            <Placemark id="46">
+            <Placemark id="178">
                 <name>No-license CA: CA</name>
                 <description>No-license state (not researched)
 CA
-CA · 10,747 SF
-77 mph wind
+CA · 11,116 SF
+73 mph wind
 Can solicit: No (State license/registration required)
 State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
-                <styleUrl>#47</styleUrl>
-                <Point id="45">
-                    <coordinates>-122.5042045914162,41.725496820848036,0.0</coordinates>
+                <styleUrl>#179</styleUrl>
+                <Point id="177">
+                    <coordinates>-118.95032744909166,37.64178599708394,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="183">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 16,711 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#184</styleUrl>
+                <Point id="182">
+                    <coordinates>-118.95027760608863,37.64126036609191,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="188">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 10,765 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#189</styleUrl>
+                <Point id="187">
+                    <coordinates>-118.95091012426788,37.642018064282595,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="193">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 11,395 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#194</styleUrl>
+                <Point id="192">
+                    <coordinates>-118.95207388280774,37.64373389381628,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="198">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 16,868 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#199</styleUrl>
+                <Point id="197">
+                    <coordinates>-118.95404710755842,37.642639234701825,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="203">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 77,748 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#204</styleUrl>
+                <Point id="202">
+                    <coordinates>-118.96265324669271,37.64387335334291,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="208">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 22,717 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#209</styleUrl>
+                <Point id="207">
+                    <coordinates>-118.9644730808297,37.64418680253615,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="213">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 14,767 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#214</styleUrl>
+                <Point id="212">
+                    <coordinates>-118.96508440942316,37.64519442860026,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="218">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 22,729 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#219</styleUrl>
+                <Point id="217">
+                    <coordinates>-118.9657830437917,37.645627452379166,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="223">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 20,628 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#224</styleUrl>
+                <Point id="222">
+                    <coordinates>-118.9649187807597,37.63663033532672,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="228">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 12,094 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#229</styleUrl>
+                <Point id="227">
+                    <coordinates>-118.96440805342795,37.64147177414215,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="233">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 14,107 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#234</styleUrl>
+                <Point id="232">
+                    <coordinates>-118.96693967008585,37.64666132011461,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="238">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 52,179 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#239</styleUrl>
+                <Point id="237">
+                    <coordinates>-118.96712517559173,37.645801172998844,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="243">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 13,896 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#244</styleUrl>
+                <Point id="242">
+                    <coordinates>-118.96537641638074,37.641546944678375,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="248">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 13,287 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#249</styleUrl>
+                <Point id="247">
+                    <coordinates>-118.96606896823158,37.63806054208082,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="253">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 11,443 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#254</styleUrl>
+                <Point id="252">
+                    <coordinates>-118.9667878878,37.64396132543693,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="258">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 11,171 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#259</styleUrl>
+                <Point id="257">
+                    <coordinates>-118.96721624694347,37.64427518280239,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="263">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 50,430 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#264</styleUrl>
+                <Point id="262">
+                    <coordinates>-118.98432416246828,37.64951445784783,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="268">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 35,785 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#269</styleUrl>
+                <Point id="267">
+                    <coordinates>-118.97173657128997,37.64750916411773,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="273">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 61,479 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#274</styleUrl>
+                <Point id="272">
+                    <coordinates>-118.96741959661544,37.639511201958086,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="278">
+                <name>No-license CA: CA</name>
+                <description>No-license state (not researched)
+CA
+CA · 18,157 SF
+73 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: $1,000+, or any job needing a permit (B&amp;P 7048, eff. Jan 1, 2026) (general info, not legal advice)</description>
+                <styleUrl>#279</styleUrl>
+                <Point id="277">
+                    <coordinates>-118.97286050261954,37.64760547371307,0.0</coordinates>
                 </Point>
             </Placemark>
         </Folder>
-        <Folder id="50">
+        <Folder id="282">
             <name>Bid Requests — 0 (0 with phone/email)</name>
         </Folder>
-        <Folder id="51">
-            <Style id="54">
-                <IconStyle id="55">
-                    <color>ff0080ff</color>
-                    <colorMode>normal</colorMode>
-                    <scale>1</scale>
-                    <heading>0</heading>
-                    <Icon id="56">
-                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
-                    </Icon>
-                </IconStyle>
-            </Style>
-            <Style id="59">
-                <IconStyle id="60">
-                    <color>ff00ff00</color>
-                    <colorMode>normal</colorMode>
-                    <scale>1</scale>
-                    <heading>0</heading>
-                    <Icon id="61">
-                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
-                    </Icon>
-                </IconStyle>
-            </Style>
-            <Style id="64">
-                <IconStyle id="65">
-                    <color>ff0080ff</color>
-                    <colorMode>normal</colorMode>
-                    <scale>1</scale>
-                    <heading>0</heading>
-                    <Icon id="66">
-                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
-                    </Icon>
-                </IconStyle>
-            </Style>
-            <name>Social Media — 3 (1 with phone/email)</name>
-            <Placemark id="53">
-                <name>Carroll County Public Schools - Kessler Building (school warehouse) (Westminster area, Carroll County, MD)</name>
-                <description>Social Media | has contact: No
-NEW this report
-seeking roofer |  | 2026-12-30 (7:11 AM CST)
-An excess $1 million from the Oklahoma Road Middle School roof project is being moved to fund roof repairs at the school system's Kessler Building warehouse. The original Baltimore Sun article could not be fetched (HTTP 403); the Cedar News summary was opened.
-Contact: -
-Phone: -
-Email: -
-Can solicit: Yes (No state license)
-No state license for commercial roofing; check city/county rules (general info, not legal advice)
-Website: https://www.carrollk12.org/
-Confidence: Medium - funding approved; the address and roof size were not verified (map pin at the Westminster town center)
-Source: https://cedarnews.net/newstasks/1372170/excess-1m-carroll-middle-school-project-moved/
-~1001 mi from Omaha</description>
-                <styleUrl>#54</styleUrl>
-                <Point id="52">
-                    <coordinates>-76.9959,39.5752,0.0</coordinates>
-                </Point>
-            </Placemark>
-            <Placemark id="58">
-                <name>Mitchell's Public House, 490 Pleasant St (Holyoke, MA)</name>
-                <description>Social Media | has contact: Yes
-NEW this report
-storm damage |  | 2026-12-29 (2:25 PM CST)
-Mitchell's Public House closed temporarily after rain from the Christmas Eve storm and again on Sunday and Monday caused roof leaks, water damage and a ceiling collapse. The co-owner said they had patched the roof over the summer but are having trouble finding the source of the leaks. They hope to finish repairs Wednesday and reopen Thursday. No roofer is named.
-Contact: Orla Mitchell (co-owner, quoted)
-Phone: (413) 322-8816
-Email: -
-Can solicit: Check (Partial state license)
-Roof Covering CSL needed only for buildings under 35,000 cu ft; large commercial usually exempt, confirm (general info, not legal advice)
-Website: -
-Confidence: Medium - roof leak confirmed by the owner; building is probably small
-Source: https://www.westernmassnews.com/2026/12/29/holyoke-restaurant-picking-up-pieces-after-major-storms/
-~1200 mi from Omaha</description>
-                <styleUrl>#59</styleUrl>
-                <Point id="57">
-                    <coordinates>-72.62029,42.2128,0.0</coordinates>
-                </Point>
-            </Placemark>
-            <Placemark id="63">
-                <name>Grafton Public Schools (South Grafton Elementary, North Street Elementary, Grafton Middle School) (Grafton, MA)</name>
-                <description>Social Media | has contact: No
-NEW this report
-seeking roofer |  | 2026-12-29 (morning CST)
-Grafton has three failing school roofs. South Grafton Elementary has a 31-year-old, 35,000 SF roof that is at end of life, with an estimated replacement cost of $2.65M. North Street Elementary has a 31-year-old, 62,000 SF roof, estimated at $4.5M. The Grafton Middle School roof reconstruction was approved at Town Meeting but has not started because of contractor issues. The town plans to apply to the MSBA Accelerated Repair Program, with a Statement of Interest due in January.
-Contact: -
-Phone: -
-Email: -
-Can solicit: Check (Partial state license)
-Roof Covering CSL needed only for buildings under 35,000 cu ft; large commercial usually exempt, confirm (general info, not legal advice)
-Website: -
-Confidence: High that the roofs need replacement; public procurement is likely
-Source: https://www.communityadvocate.com/grafton/with-three-failing-school-roofs-across-town-grafton-leaders-discuss-priorities-financial-strategy/article_868f248a-cc92-4465-ab2d-01248bd0bd91.html
-~1247 mi from Omaha</description>
-                <styleUrl>#64</styleUrl>
-                <Point id="62">
-                    <coordinates>-71.692346,42.210838,0.0</coordinates>
-                </Point>
-            </Placemark>
+        <Folder id="283">
+            <name>Social Media — 0 (0 with phone/email)</name>
         </Folder>
     </Document>
 </kml>
