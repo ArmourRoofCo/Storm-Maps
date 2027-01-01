@@ -1,0 +1,3474 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <name>Storm leads Jan 1</name>
+        <Folder id="14">
+            <name>Hail</name>
+            <Folder id="17">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="18">
+                <name>No contact</name>
+            </Folder>
+            <Folder id="23">
+                <name>Radar estimate (unconfirmed) - MESH 2in+ swaths</name>
+            </Folder>
+            <Placemark id="25">
+                <name>Below threshold: 2 SE Fernbridge CA 0.25" (2026-12-31T20:39:00Z)</name>
+                <Point id="24">
+                    <coordinates>-124.17,40.6,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="27">
+                <name>Below threshold: 1 N Willits CA 0.25" (2026-12-29T22:30:00Z)</name>
+                <Point id="26">
+                    <coordinates>-123.35,39.41,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="29">
+                <name>Below threshold: 1 N Hidden Valley Lake CA 0.25" (2026-12-30T22:39:00Z)</name>
+                <Point id="28">
+                    <coordinates>-122.56,38.83,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="15">
+            <name>Wind</name>
+            <Folder id="19">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="20">
+                <name>No contact</name>
+            </Folder>
+            <Placemark id="31">
+                <name>88 mph Snowbasin UT - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="30">
+                    <coordinates>-111.87,41.19,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="33">
+                <name>83 mph Alta UT - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (late-filed)</description>
+                <Point id="32">
+                    <coordinates>-111.64,40.56,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="35">
+                <name>75 mph Mount Washington NH - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (in-window)</description>
+                <Point id="34">
+                    <coordinates>-71.3035,44.2708,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="37">
+                <name>74 mph Brighton UT - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (late-filed)</description>
+                <Point id="36">
+                    <coordinates>-111.54,40.61,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="39">
+                <name>68 mph Park City UT - Non-thunderstorm</name>
+                <description>Basis: Confirmed: measured
+Active (late-filed)</description>
+                <Point id="38">
+                    <coordinates>-111.53,40.61,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="16">
+            <name>Rain</name>
+            <Folder id="21">
+                <name>With contact</name>
+            </Folder>
+            <Folder id="22">
+                <name>No contact</name>
+            </Folder>
+        </Folder>
+        <Folder id="40">
+            <name>Our Assets (HailTrace prior lead/customer/bid) - 0 hit</name>
+            <description>0 HailTrace assets (prior leads/customers/bids) were hit by a qualifying event this period.</description>
+        </Folder>
+        <Folder id="41">
+            <Style id="44">
+                <IconStyle id="45">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="46">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="49">
+                <IconStyle id="50">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="51">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="54">
+                <IconStyle id="55">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="56">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="59">
+                <IconStyle id="60">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="61">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="64">
+                <IconStyle id="65">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="66">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="69">
+                <IconStyle id="70">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="71">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="74">
+                <IconStyle id="75">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="76">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="79">
+                <IconStyle id="80">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="81">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="84">
+                <IconStyle id="85">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="86">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="89">
+                <IconStyle id="90">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="91">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="94">
+                <IconStyle id="95">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="96">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="99">
+                <IconStyle id="100">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="101">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="104">
+                <IconStyle id="105">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="106">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="109">
+                <IconStyle id="110">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="111">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="114">
+                <IconStyle id="115">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="116">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="119">
+                <IconStyle id="120">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="121">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="124">
+                <IconStyle id="125">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="126">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="129">
+                <IconStyle id="130">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="131">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="134">
+                <IconStyle id="135">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="136">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="139">
+                <IconStyle id="140">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="141">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="144">
+                <IconStyle id="145">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="146">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="149">
+                <IconStyle id="150">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="151">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="154">
+                <IconStyle id="155">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="156">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="159">
+                <IconStyle id="160">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="161">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="164">
+                <IconStyle id="165">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="166">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="169">
+                <IconStyle id="170">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="171">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="174">
+                <IconStyle id="175">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="176">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="179">
+                <IconStyle id="180">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="181">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="184">
+                <IconStyle id="185">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="186">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="189">
+                <IconStyle id="190">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="191">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="194">
+                <IconStyle id="195">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="196">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="199">
+                <IconStyle id="200">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="201">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="204">
+                <IconStyle id="205">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="206">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="209">
+                <IconStyle id="210">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="211">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="214">
+                <IconStyle id="215">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="216">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="219">
+                <IconStyle id="220">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="221">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="224">
+                <IconStyle id="225">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="226">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="229">
+                <IconStyle id="230">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="231">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="234">
+                <IconStyle id="235">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="236">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="239">
+                <IconStyle id="240">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="241">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="244">
+                <IconStyle id="245">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="246">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="249">
+                <IconStyle id="250">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="251">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="254">
+                <IconStyle id="255">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="256">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="259">
+                <IconStyle id="260">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="261">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="264">
+                <IconStyle id="265">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="266">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="269">
+                <IconStyle id="270">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="271">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="274">
+                <IconStyle id="275">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="276">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="279">
+                <IconStyle id="280">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="281">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="284">
+                <IconStyle id="285">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="286">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="289">
+                <IconStyle id="290">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="291">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="294">
+                <IconStyle id="295">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="296">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="299">
+                <IconStyle id="300">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="301">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="304">
+                <IconStyle id="305">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="306">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="309">
+                <IconStyle id="310">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="311">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="314">
+                <IconStyle id="315">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="316">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="319">
+                <IconStyle id="320">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="321">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="324">
+                <IconStyle id="325">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="326">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="329">
+                <IconStyle id="330">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="331">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="334">
+                <IconStyle id="335">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="336">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="339">
+                <IconStyle id="340">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="341">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="344">
+                <IconStyle id="345">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="346">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="349">
+                <IconStyle id="350">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="351">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="354">
+                <IconStyle id="355">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="356">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="359">
+                <IconStyle id="360">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="361">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="364">
+                <IconStyle id="365">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="366">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="369">
+                <IconStyle id="370">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="371">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="374">
+                <IconStyle id="375">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="376">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="379">
+                <IconStyle id="380">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="381">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="384">
+                <IconStyle id="385">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="386">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="389">
+                <IconStyle id="390">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="391">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="394">
+                <IconStyle id="395">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="396">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="399">
+                <IconStyle id="400">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="401">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="404">
+                <IconStyle id="405">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="406">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="409">
+                <IconStyle id="410">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="411">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="414">
+                <IconStyle id="415">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="416">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="419">
+                <IconStyle id="420">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="421">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="424">
+                <IconStyle id="425">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="426">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="429">
+                <IconStyle id="430">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="431">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="434">
+                <IconStyle id="435">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="436">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="439">
+                <IconStyle id="440">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="441">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="444">
+                <IconStyle id="445">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="446">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="449">
+                <IconStyle id="450">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="451">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="454">
+                <IconStyle id="455">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="456">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="459">
+                <IconStyle id="460">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="461">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="464">
+                <IconStyle id="465">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="466">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="469">
+                <IconStyle id="470">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="471">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="474">
+                <IconStyle id="475">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="476">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="479">
+                <IconStyle id="480">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="481">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="484">
+                <IconStyle id="485">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="486">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="489">
+                <IconStyle id="490">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="491">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="494">
+                <IconStyle id="495">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="496">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="499">
+                <IconStyle id="500">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="501">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="504">
+                <IconStyle id="505">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="506">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="509">
+                <IconStyle id="510">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="511">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="514">
+                <IconStyle id="515">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="516">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="519">
+                <IconStyle id="520">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="521">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="524">
+                <IconStyle id="525">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="526">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="529">
+                <IconStyle id="530">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="531">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="534">
+                <IconStyle id="535">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="536">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="539">
+                <IconStyle id="540">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="541">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="544">
+                <IconStyle id="545">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="546">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="549">
+                <IconStyle id="550">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="551">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="554">
+                <IconStyle id="555">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="556">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="559">
+                <IconStyle id="560">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="561">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="564">
+                <IconStyle id="565">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="566">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="569">
+                <IconStyle id="570">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="571">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="574">
+                <IconStyle id="575">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="576">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="579">
+                <IconStyle id="580">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="581">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="584">
+                <IconStyle id="585">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="586">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="589">
+                <IconStyle id="590">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="591">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="594">
+                <IconStyle id="595">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="596">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="599">
+                <IconStyle id="600">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="601">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="604">
+                <IconStyle id="605">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="606">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="609">
+                <IconStyle id="610">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="611">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="614">
+                <IconStyle id="615">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="616">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="619">
+                <IconStyle id="620">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="621">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="624">
+                <IconStyle id="625">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="626">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="629">
+                <IconStyle id="630">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="631">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="634">
+                <IconStyle id="635">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="636">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="639">
+                <IconStyle id="640">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="641">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="644">
+                <IconStyle id="645">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="646">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="649">
+                <IconStyle id="650">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="651">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="654">
+                <IconStyle id="655">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="656">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="659">
+                <IconStyle id="660">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="661">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="664">
+                <IconStyle id="665">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="666">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="669">
+                <IconStyle id="670">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="671">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="674">
+                <IconStyle id="675">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="676">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="679">
+                <IconStyle id="680">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="681">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="684">
+                <IconStyle id="685">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="686">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="689">
+                <IconStyle id="690">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="691">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="694">
+                <IconStyle id="695">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="696">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="699">
+                <IconStyle id="700">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="701">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="704">
+                <IconStyle id="705">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="706">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="709">
+                <IconStyle id="710">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="711">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="714">
+                <IconStyle id="715">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="716">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="719">
+                <IconStyle id="720">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="721">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="724">
+                <IconStyle id="725">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="726">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="729">
+                <IconStyle id="730">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="731">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <Style id="734">
+                <IconStyle id="735">
+                    <color>ff9e9e9e</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="736">
+                        <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>No-license states (not researched) — 139</name>
+            <Placemark id="43">
+                <name>No-license UT: 5640 SOUTH 850 EAST, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+5640 SOUTH 850 EAST, OGDEN, UT, 84405
+UT · 26,783 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#44</styleUrl>
+                <Point id="42">
+                    <coordinates>-111.95769042331378,41.1610823883088,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="48">
+                <name>No-license UT: 950 25TH STREET, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+950 25TH STREET, OGDEN, UT, 84401
+UT · 41,898 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#49</styleUrl>
+                <Point id="47">
+                    <coordinates>-111.95457664599611,41.221002863993306,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="53">
+                <name>No-license UT: 905 26TH STREET, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+905 26TH STREET, OGDEN, UT, 84401
+UT · 17,480 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#54</styleUrl>
+                <Point id="52">
+                    <coordinates>-111.95610982902679,41.21805308058512,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="58">
+                <name>No-license UT: 1490 PARK BOULEVARD, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+1490 PARK BOULEVARD, OGDEN, UT, 84401
+UT · 11,462 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#59</styleUrl>
+                <Point id="57">
+                    <coordinates>-111.93926678111983,41.23773276807363,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="63">
+                <name>No-license UT: 2020 HARRISON BOULEVARD, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+2020 HARRISON BOULEVARD, OGDEN, UT, 84401
+UT · 78,148 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#64</styleUrl>
+                <Point id="62">
+                    <coordinates>-111.94660120016117,41.22976932221348,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="68">
+                <name>No-license UT: 1544 PARK BOULEVARD, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+1544 PARK BOULEVARD, OGDEN, UT, 84401
+UT · 14,979 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#69</styleUrl>
+                <Point id="67">
+                    <coordinates>-111.93792989900406,41.23772551953953,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="73">
+                <name>No-license UT: 2212 EAST 7400 SOUTH, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+2212 EAST 7400 SOUTH, OGDEN, UT, 84405
+UT · 14,107 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#74</styleUrl>
+                <Point id="72">
+                    <coordinates>-111.92185206701899,41.1332895785832,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="78">
+                <name>No-license UT: 955 EAST CHAMBERS STREET, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+955 EAST CHAMBERS STREET, OGDEN, UT, 84403
+UT · 19,490 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#79</styleUrl>
+                <Point id="77">
+                    <coordinates>-111.95460162419067,41.16494942898009,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="83">
+                <name>No-license UT: 975 EAST CHAMBERS STREET, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+975 EAST CHAMBERS STREET, OGDEN, UT, 84403
+UT · 16,614 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#84</styleUrl>
+                <Point id="82">
+                    <coordinates>-111.95336623493002,41.16450648078636,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="88">
+                <name>No-license UT: 1701 PARK BOULEVARD, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+1701 PARK BOULEVARD, OGDEN, UT, 84401
+UT · 28,690 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#89</styleUrl>
+                <Point id="87">
+                    <coordinates>-111.93324954635467,41.23781839748952,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="93">
+                <name>No-license UT: 7636 SOUTH 2725 EAST, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+7636 SOUTH 2725 EAST, OGDEN, UT, 84405
+UT · 12,763 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#94</styleUrl>
+                <Point id="92">
+                    <coordinates>-111.90484493566404,41.12818696491461,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="98">
+                <name>No-license UT: 982 EAST CHAMBERS STREET, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+982 EAST CHAMBERS STREET, OGDEN, UT, 84403
+UT · 11,280 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#99</styleUrl>
+                <Point id="97">
+                    <coordinates>-111.95279394188516,41.164927251889964,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="103">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 12,709 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#104</styleUrl>
+                <Point id="102">
+                    <coordinates>-111.95855162551557,41.19845490543827,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="108">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 10,375 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#109</styleUrl>
+                <Point id="107">
+                    <coordinates>-111.95760381857936,41.1981556557852,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="113">
+                <name>No-license UT: 875 EAST COUNTRY HILLS DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+875 EAST COUNTRY HILLS DRIVE, OGDEN, UT, 84403
+UT · 21,945 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#114</styleUrl>
+                <Point id="112">
+                    <coordinates>-111.95803289327708,41.188211778327606,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="118">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 13,320 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#119</styleUrl>
+                <Point id="117">
+                    <coordinates>-111.9129261878628,41.13223759834229,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="123">
+                <name>No-license UT: 1245 CAPITOL STREET, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+1245 CAPITOL STREET, OGDEN, UT, 84401
+UT · 15,997 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#124</styleUrl>
+                <Point id="122">
+                    <coordinates>-111.94703301768635,41.22116535296818,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="128">
+                <name>No-license UT: 1523 EAST SKYLINE DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+1523 EAST SKYLINE DRIVE, OGDEN, UT, 84405
+UT · 10,305 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#129</styleUrl>
+                <Point id="127">
+                    <coordinates>-111.94040086877075,41.15105381879295,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="133">
+                <name>No-license UT: 3710 QUINCY AVENUE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+3710 QUINCY AVENUE, OGDEN, UT, 84403
+UT · 16,469 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#134</styleUrl>
+                <Point id="132">
+                    <coordinates>-111.95655295526466,41.19571104267603,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="138">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 16,057 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#139</styleUrl>
+                <Point id="137">
+                    <coordinates>-111.94065521120342,41.1523430099699,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="143">
+                <name>No-license UT: 6028 SOUTH RIDGELINE DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+6028 SOUTH RIDGELINE DRIVE, OGDEN, UT, 84405
+UT · 17,734 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#144</styleUrl>
+                <Point id="142">
+                    <coordinates>-111.94174088944767,41.153511913547966,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="148">
+                <name>No-license UT: 7528 SOUTH CORNIA DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+7528 SOUTH CORNIA DRIVE, OGDEN, UT, 84405
+UT · 20,852 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#149</styleUrl>
+                <Point id="147">
+                    <coordinates>-111.90303989787274,41.130183188428525,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="153">
+                <name>No-license UT: 5740 SOUTH CRESTWOOD DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+5740 SOUTH CRESTWOOD DRIVE, OGDEN, UT, 84405
+UT · 11,056 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#154</styleUrl>
+                <Point id="152">
+                    <coordinates>-111.94437663086683,41.15793708621903,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="158">
+                <name>No-license UT: 6112 SOUTH 1550 EAST, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+6112 SOUTH 1550 EAST, OGDEN, UT, 84405
+UT · 15,088 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#159</styleUrl>
+                <Point id="157">
+                    <coordinates>-111.93925675780568,41.152006649963425,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="163">
+                <name>No-license UT: 1525 EAST 6000 SOUTH, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+1525 EAST 6000 SOUTH, OGDEN, UT, 84405
+UT · 18,007 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#164</styleUrl>
+                <Point id="162">
+                    <coordinates>-111.94038252640028,41.15353798585804,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="168">
+                <name>No-license UT: 1483 EAST RIDGELINE DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+1483 EAST RIDGELINE DRIVE, OGDEN, UT, 84405
+UT · 10,172 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#169</styleUrl>
+                <Point id="167">
+                    <coordinates>-111.94112836027016,41.15443979922862,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="173">
+                <name>No-license UT: 1657 EAST SKYLINE DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+1657 EAST SKYLINE DRIVE, OGDEN, UT, 84405
+UT · 13,199 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#174</styleUrl>
+                <Point id="172">
+                    <coordinates>-111.9377205084214,41.15102615442316,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="178">
+                <name>No-license UT: 1492 EAST RIDGELINE DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+1492 EAST RIDGELINE DRIVE, OGDEN, UT, 84405
+UT · 10,136 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#179</styleUrl>
+                <Point id="177">
+                    <coordinates>-111.9416024606181,41.155479715234215,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="183">
+                <name>No-license UT: 1875 VALLEY DRIVE, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+1875 VALLEY DRIVE, OGDEN, UT, 84401
+UT · 37,170 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#184</styleUrl>
+                <Point id="182">
+                    <coordinates>-111.92924672416328,41.23593306572413,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="188">
+                <name>No-license UT: 1491 EAST RIDGELINE DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+1491 EAST RIDGELINE DRIVE, OGDEN, UT, 84405
+UT · 10,753 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#189</styleUrl>
+                <Point id="187">
+                    <coordinates>-111.94034846221149,41.154195728536976,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="193">
+                <name>No-license UT: 1710 EAST SKYLINE DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+1710 EAST SKYLINE DRIVE, OGDEN, UT, 84405
+UT · 42,943 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#194</styleUrl>
+                <Point id="192">
+                    <coordinates>-111.93847914281719,41.15219744755695,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="198">
+                <name>No-license UT: 5711 SOUTH 1475 EAST, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5711 SOUTH 1475 EAST, OGDEN, UT, 84403
+UT · 12,727 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#199</styleUrl>
+                <Point id="197">
+                    <coordinates>-111.94438485941899,41.15943866754454,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="203">
+                <name>No-license UT: 5734 SOUTH 1475 EAST, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5734 SOUTH 1475 EAST, OGDEN, UT, 84403
+UT · 10,929 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#204</styleUrl>
+                <Point id="202">
+                    <coordinates>-111.94296485177257,41.1581855732937,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="208">
+                <name>No-license UT: 1759 EAST SKYLINE DRIVE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+1759 EAST SKYLINE DRIVE, OGDEN, UT, 84405
+UT · 10,898 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#209</styleUrl>
+                <Point id="207">
+                    <coordinates>-111.93618008806433,41.150648171468156,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="213">
+                <name>No-license UT: 6016 SOUTH 1550 EAST, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+6016 SOUTH 1550 EAST, OGDEN, UT, 84405
+UT · 16,081 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#214</styleUrl>
+                <Point id="212">
+                    <coordinates>-111.93910495642358,41.153620870117116,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="218">
+                <name>No-license UT: 1895 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1895 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 240,347 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#219</styleUrl>
+                <Point id="217">
+                    <coordinates>-111.95375139852622,41.18330218670295,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="223">
+                <name>No-license UT: 2452 EAST 6700 SOUTH, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+2452 EAST 6700 SOUTH, OGDEN, UT, 84405
+UT · 30,534 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#224</styleUrl>
+                <Point id="222">
+                    <coordinates>-111.91927485607677,41.138888493463305,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="228">
+                <name>No-license UT: 5685 SOUTH 1475 EAST, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5685 SOUTH 1475 EAST, OGDEN, UT, 84403
+UT · 11,946 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#229</styleUrl>
+                <Point id="227">
+                    <coordinates>-111.94367003177389,41.159940007405595,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="233">
+                <name>No-license UT: 2491 EAST 6700 SOUTH, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+2491 EAST 6700 SOUTH, OGDEN, UT, 84405
+UT · 30,534 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#234</styleUrl>
+                <Point id="232">
+                    <coordinates>-111.91766563677636,41.138409777811844,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="238">
+                <name>No-license UT: 1160 PATTERSON STREET, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1160 PATTERSON STREET, OGDEN, UT, 84403
+UT · 10,108 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#239</styleUrl>
+                <Point id="237">
+                    <coordinates>-111.94958873736195,41.20915686217001,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="243">
+                <name>No-license UT: 5647 SOUTH 1475 EAST, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5647 SOUTH 1475 EAST, OGDEN, UT, 84403
+UT · 56,366 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#244</styleUrl>
+                <Point id="242">
+                    <coordinates>-111.94117258657192,41.15710637880584,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="248">
+                <name>No-license UT: 2955 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+2955 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 14,271 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#249</styleUrl>
+                <Point id="247">
+                    <coordinates>-111.9488535662337,41.2106169987829,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="253">
+                <name>No-license UT: 1165 PATTERSON STREET, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1165 PATTERSON STREET, OGDEN, UT, 84403
+UT · 10,911 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#254</styleUrl>
+                <Point id="252">
+                    <coordinates>-111.9495279036455,41.20848945272979,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="258">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 36,853 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#259</styleUrl>
+                <Point id="257">
+                    <coordinates>-111.953124439915,41.1914913559143,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="263">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 12,291 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#264</styleUrl>
+                <Point id="262">
+                    <coordinates>-111.9384939719918,41.154630334553936,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="268">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 10,850 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#269</styleUrl>
+                <Point id="267">
+                    <coordinates>-111.93715126422111,41.15340687126016,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="273">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 15,261 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#274</styleUrl>
+                <Point id="272">
+                    <coordinates>-111.93882548216176,41.155310580337705,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="278">
+                <name>No-license UT: 5985 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5985 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403
+UT · 15,851 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#279</styleUrl>
+                <Point id="277">
+                    <coordinates>-111.93763603650127,41.15400921903399,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="283">
+                <name>No-license UT: 3150 BRINKER AVENUE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+3150 BRINKER AVENUE, OGDEN, UT, 84403
+UT · 60,538 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#284</styleUrl>
+                <Point id="282">
+                    <coordinates>-111.9495994754441,41.20666330036965,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="288">
+                <name>No-license UT: 6033 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+6033 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403
+UT · 13,950 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#289</styleUrl>
+                <Point id="287">
+                    <coordinates>-111.93654094695401,41.153013531113245,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="293">
+                <name>No-license UT: 2482 EAST 6700 SOUTH, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+2482 EAST 6700 SOUTH, OGDEN, UT, 84405
+UT · 31,279 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#294</styleUrl>
+                <Point id="292">
+                    <coordinates>-111.91818352935654,41.13945730573833,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="298">
+                <name>No-license UT: 5737 SOUTH HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5737 SOUTH HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 85,535 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#299</styleUrl>
+                <Point id="297">
+                    <coordinates>-111.94182648847085,41.15952899790264,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="303">
+                <name>No-license UT: 1100 COUNTRY HILLS DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1100 COUNTRY HILLS DRIVE, OGDEN, UT, 84403
+UT · 13,338 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#304</styleUrl>
+                <Point id="302">
+                    <coordinates>-111.95252802496994,41.1877068064494,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="308">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 13,587 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#309</styleUrl>
+                <Point id="307">
+                    <coordinates>-111.92685966004545,41.145272296034996,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="313">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 11,383 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#314</styleUrl>
+                <Point id="312">
+                    <coordinates>-111.93401107326655,41.151340368868084,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="318">
+                <name>No-license UT: 3903 MEDICAL DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+3903 MEDICAL DRIVE, OGDEN, UT, 84403
+UT · 25,045 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#319</styleUrl>
+                <Point id="317">
+                    <coordinates>-111.95193073634411,41.192430936837724,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="323">
+                <name>No-license UT: 5926 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5926 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403
+UT · 13,535 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#324</styleUrl>
+                <Point id="322">
+                    <coordinates>-111.9378123013849,41.15560106714761,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="328">
+                <name>No-license UT: 1104 COUNTRY HILLS DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1104 COUNTRY HILLS DRIVE, OGDEN, UT, 84403
+UT · 18,353 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#329</styleUrl>
+                <Point id="327">
+                    <coordinates>-111.95168215932885,41.18707940380921,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="333">
+                <name>No-license UT: 4723 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4723 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 10,677 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#334</styleUrl>
+                <Point id="332">
+                    <coordinates>-111.95000099548864,41.17742652859012,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="338">
+                <name>No-license UT: 5974 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5974 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403
+UT · 13,511 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#339</styleUrl>
+                <Point id="337">
+                    <coordinates>-111.93705790743356,41.15491783155551,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="343">
+                <name>No-license UT: 6032 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+6032 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403
+UT · 10,789 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#344</styleUrl>
+                <Point id="342">
+                    <coordinates>-111.93554807084202,41.15359704731332,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="348">
+                <name>No-license UT: 6080 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+6080 SOUTH FASHION POINTE DRIVE, OGDEN, UT, 84403
+UT · 11,870 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#349</styleUrl>
+                <Point id="347">
+                    <coordinates>-111.93503196305562,41.153341951385464,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="353">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 12,037 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#354</styleUrl>
+                <Point id="352">
+                    <coordinates>-111.94201058415243,41.161624279897175,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="358">
+                <name>No-license UT: 4669 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4669 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 10,511 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#359</styleUrl>
+                <Point id="357">
+                    <coordinates>-111.94989969625819,41.178407959400374,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="363">
+                <name>No-license UT: 4605 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4605 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 11,307 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#364</styleUrl>
+                <Point id="362">
+                    <coordinates>-111.94992909038092,41.17914576311909,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="368">
+                <name>No-license UT: 1140 36TH STREET, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1140 36TH STREET, OGDEN, UT, 84403
+UT · 11,825 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#369</styleUrl>
+                <Point id="367">
+                    <coordinates>-111.95045812623174,41.198050633242595,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="373">
+                <name>No-license UT: 3293 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+3293 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 17,970 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#374</styleUrl>
+                <Point id="372">
+                    <coordinates>-111.94914740519916,41.20356103543993,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="378">
+                <name>No-license UT: 4279 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4279 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 96,391 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#379</styleUrl>
+                <Point id="377">
+                    <coordinates>-111.95074459962431,41.18515649320185,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="383">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 11,322 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#384</styleUrl>
+                <Point id="382">
+                    <coordinates>-111.91772117424037,41.14072621061424,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="388">
+                <name>No-license UT: 2415 EAST BELL LANE, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+2415 EAST BELL LANE, OGDEN, UT, 84405
+UT · 10,396 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#389</styleUrl>
+                <Point id="387">
+                    <coordinates>-111.91743206831138,41.14066059690766,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="393">
+                <name>No-license UT: 4155 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4155 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 13,853 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#394</styleUrl>
+                <Point id="392">
+                    <coordinates>-111.95063333332476,41.187851437041864,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="398">
+                <name>No-license UT: 4421 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4421 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 22,160 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#399</styleUrl>
+                <Point id="397">
+                    <coordinates>-111.9500481714834,41.18210123203724,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="403">
+                <name>No-license UT: 1220 EAST 4800 SOUTH, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1220 EAST 4800 SOUTH, OGDEN, UT, 84403
+UT · 14,640 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#404</styleUrl>
+                <Point id="402">
+                    <coordinates>-111.9486737964919,41.1765082969949,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="408">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 21,706 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#409</styleUrl>
+                <Point id="407">
+                    <coordinates>-111.93823384413038,41.15751254725821,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="413">
+                <name>No-license UT: 6658 SOUTH HIGHWAY 89, OGDEN, UT, 84405</name>
+                <description>No-license state (not researched)
+6658 SOUTH HIGHWAY 89, OGDEN, UT, 84405
+UT · 10,747 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#414</styleUrl>
+                <Point id="412">
+                    <coordinates>-111.91220170048886,41.1381125997453,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="418">
+                <name>No-license UT: 1186 EAST 4600 SOUTH, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1186 EAST 4600 SOUTH, OGDEN, UT, 84403
+UT · 11,807 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#419</styleUrl>
+                <Point id="417">
+                    <coordinates>-111.94964213606123,41.18000968755105,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="423">
+                <name>No-license UT: 4387 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4387 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 25,121 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#424</styleUrl>
+                <Point id="422">
+                    <coordinates>-111.95013810342127,41.18316774671469,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="428">
+                <name>No-license UT: 4335 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4335 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 39,204 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#429</styleUrl>
+                <Point id="427">
+                    <coordinates>-111.95014495682294,41.18380549404234,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="433">
+                <name>No-license UT: 1155 36TH STREET, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+1155 36TH STREET, OGDEN, UT, 84403
+UT · 59,033 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#434</styleUrl>
+                <Point id="432">
+                    <coordinates>-111.94961099085418,41.19699095915922,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="438">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 18,164 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#439</styleUrl>
+                <Point id="437">
+                    <coordinates>-111.91273570231131,41.13900927744767,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="443">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 19,284 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#444</styleUrl>
+                <Point id="442">
+                    <coordinates>-111.91363406424671,41.139339194515756,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="448">
+                <name>No-license UT: 4650 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4650 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 30,728 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#449</styleUrl>
+                <Point id="447">
+                    <coordinates>-111.94864542695974,41.177848427578944,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="453">
+                <name>No-license UT: 3531 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+3531 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 10,123 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#454</styleUrl>
+                <Point id="452">
+                    <coordinates>-111.94919622374235,41.198675764623154,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="458">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 42,528 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#459</styleUrl>
+                <Point id="457">
+                    <coordinates>-111.94995734967583,41.192384446230115,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="463">
+                <name>No-license UT: 4185 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4185 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 20,071 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#464</styleUrl>
+                <Point id="462">
+                    <coordinates>-111.94981297891412,41.18684391353565,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="468">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 10,136 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#469</styleUrl>
+                <Point id="467">
+                    <coordinates>-111.91316575355347,41.139380288182615,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="473">
+                <name>No-license UT: 3354 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+3354 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 14,325 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#474</styleUrl>
+                <Point id="472">
+                    <coordinates>-111.94814316946953,41.202376276323285,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="478">
+                <name>No-license UT: 4590 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4590 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 11,141 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#479</styleUrl>
+                <Point id="477">
+                    <coordinates>-111.94862897105052,41.17989220006904,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="483">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 10,462 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#484</styleUrl>
+                <Point id="482">
+                    <coordinates>-111.912137439143,41.13933332508811,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="488">
+                <name>No-license UT: 4240 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4240 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 13,632 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#489</styleUrl>
+                <Point id="487">
+                    <coordinates>-111.94836542977791,41.18566405045144,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="493">
+                <name>No-license UT: 4300 HARRISON BOULEVARD, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4300 HARRISON BOULEVARD, OGDEN, UT, 84403
+UT · 15,506 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#494</styleUrl>
+                <Point id="492">
+                    <coordinates>-111.94831415271673,41.18464934331713,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="498">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 12,203 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#499</styleUrl>
+                <Point id="497">
+                    <coordinates>-111.93893865388915,41.16288958814101,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="503">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 10,547 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#504</styleUrl>
+                <Point id="502">
+                    <coordinates>-111.91372859475031,41.141722749724806,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="508">
+                <name>No-license UT: 4391 EVENTS CENTER DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+4391 EVENTS CENTER DRIVE, OGDEN, UT, 84403
+UT · 83,131 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#509</styleUrl>
+                <Point id="507">
+                    <coordinates>-111.94695528360172,41.183237325731504,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="513">
+                <name>No-license UT: 5877 SOUTH SKYLINE DRIVE, OGDEN, UT, 84403</name>
+                <description>No-license state (not researched)
+5877 SOUTH SKYLINE DRIVE, OGDEN, UT, 84403
+UT · 28,154 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#514</styleUrl>
+                <Point id="512">
+                    <coordinates>-111.9296139513422,41.15649060168679,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="518">
+                <name>No-license UT: 3925 EAST SNOWBASIN ROAD, OGDEN, UT, 84401</name>
+                <description>No-license state (not researched)
+3925 EAST SNOWBASIN ROAD, OGDEN, UT, 84401
+UT · 31,963 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#519</styleUrl>
+                <Point id="517">
+                    <coordinates>-111.85683610454888,41.2160506322974,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="523">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 26,180 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#524</styleUrl>
+                <Point id="522">
+                    <coordinates>-111.8579280391923,41.215898876612705,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="528">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 16,572 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#529</styleUrl>
+                <Point id="527">
+                    <coordinates>-111.85930971947776,41.21599473415141,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="533">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 19,850 SF
+88 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#534</styleUrl>
+                <Point id="532">
+                    <coordinates>-111.8591110906638,41.21569196536227,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="538">
+                <name>No-license UT: 12082 EAST BIG COTTONWOOD CANYON ROAD, SALT LAKE C</name>
+                <description>No-license state (not researched)
+12082 EAST BIG COTTONWOOD CANYON ROAD, SALT LAKE CITY, UT, 84121
+UT · 29,505 SF
+83 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#539</styleUrl>
+                <Point id="537">
+                    <coordinates>-111.59150843402733,40.62003782769647,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="543">
+                <name>No-license UT: 12090 EAST BIG COTTONWOOD CANYON ROAD, SALT LAKE C</name>
+                <description>No-license state (not researched)
+12090 EAST BIG COTTONWOOD CANYON ROAD, SALT LAKE CITY, UT, 84121
+UT · 36,316 SF
+83 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#544</styleUrl>
+                <Point id="542">
+                    <coordinates>-111.59174328894143,40.619198746533115,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="548">
+                <name>No-license UT: 12076 EAST BIG COTTONWOOD CANYON ROAD, SALT LAKE C</name>
+                <description>No-license state (not researched)
+12076 EAST BIG COTTONWOOD CANYON ROAD, SALT LAKE CITY, UT, 84121
+UT · 16,130 SF
+83 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#549</styleUrl>
+                <Point id="547">
+                    <coordinates>-111.59274551665386,40.619221709010034,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="553">
+                <name>No-license UT: 12088 EAST BIG COTTONWOOD CANYON ROAD, SALT LAKE C</name>
+                <description>No-license state (not researched)
+12088 EAST BIG COTTONWOOD CANYON ROAD, SALT LAKE CITY, UT, 84121
+UT · 12,327 SF
+83 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#554</styleUrl>
+                <Point id="552">
+                    <coordinates>-111.5923787284767,40.61872795280996,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="558">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 11,734 SF
+83 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#559</styleUrl>
+                <Point id="557">
+                    <coordinates>-111.6268462920898,40.590954508681705,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="563">
+                <name>No-license UT: 9740 EAST BYPASS ROAD, SANDY, UT, 84092</name>
+                <description>No-license state (not researched)
+9740 EAST BYPASS ROAD, SANDY, UT, 84092
+UT · 11,274 SF
+83 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#564</styleUrl>
+                <Point id="562">
+                    <coordinates>-111.64929343929336,40.58618798423392,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="568">
+                <name>No-license UT: 9070 SOUTH BLACKJACK ROAD, SANDY, UT, 84092</name>
+                <description>No-license state (not researched)
+9070 SOUTH BLACKJACK ROAD, SANDY, UT, 84092
+UT · 10,187 SF
+83 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#569</styleUrl>
+                <Point id="567">
+                    <coordinates>-111.64906699704369,40.58510139209962,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="573">
+                <name>No-license UT: 2060 SIDEWINDER DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+2060 SIDEWINDER DRIVE, PARK CITY, UT, 84060
+UT · 24,546 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#574</styleUrl>
+                <Point id="572">
+                    <coordinates>-111.49495379858557,40.664428869961576,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="578">
+                <name>No-license UT: 2065 SIDEWINDER DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+2065 SIDEWINDER DRIVE, PARK CITY, UT, 84060
+UT · 14,640 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#579</styleUrl>
+                <Point id="577">
+                    <coordinates>-111.49501688793832,40.66375098943241,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="583">
+                <name>No-license UT: 1895 SIDEWINDER DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1895 SIDEWINDER DRIVE, PARK CITY, UT, 84060
+UT · 48,949 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#584</styleUrl>
+                <Point id="582">
+                    <coordinates>-111.496975079109,40.66370542707971,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="588">
+                <name>No-license UT: 1821 SIDEWINDER DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1821 SIDEWINDER DRIVE, PARK CITY, UT, 84060
+UT · 21,414 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#589</styleUrl>
+                <Point id="587">
+                    <coordinates>-111.4980046096054,40.66321988724872,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="593">
+                <name>No-license UT: 1500 KEARNS BOULEVARD, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1500 KEARNS BOULEVARD, PARK CITY, UT, 84060
+UT · 32,483 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#594</styleUrl>
+                <Point id="592">
+                    <coordinates>-111.49997495076619,40.66418608852412,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="598">
+                <name>No-license UT: 1830 PROSPECTOR AVENUE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1830 PROSPECTOR AVENUE, PARK CITY, UT, 84060
+UT · 12,999 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#599</styleUrl>
+                <Point id="597">
+                    <coordinates>-111.49787771117019,40.66249603577574,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="603">
+                <name>No-license UT: 1725 SIDEWINDER DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1725 SIDEWINDER DRIVE, PARK CITY, UT, 84060
+UT · 11,189 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#604</styleUrl>
+                <Point id="602">
+                    <coordinates>-111.49947078696475,40.663250876736214,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="608">
+                <name>No-license UT: 1400 KEARNS BOULEVARD, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1400 KEARNS BOULEVARD, PARK CITY, UT, 84060
+UT · 14,807 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#609</styleUrl>
+                <Point id="607">
+                    <coordinates>-111.50069845960614,40.66368780349573,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="613">
+                <name>No-license UT: 2346 PARK AVENUE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+2346 PARK AVENUE, PARK CITY, UT, 84060
+UT · 37,890 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#614</styleUrl>
+                <Point id="612">
+                    <coordinates>-111.5140801650199,40.66698032974389,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="618">
+                <name>No-license UT: 1755 PROSPECTOR AVENUE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1755 PROSPECTOR AVENUE, PARK CITY, UT, 84060
+UT · 10,871 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#619</styleUrl>
+                <Point id="617">
+                    <coordinates>-111.49871502630891,40.66128347027262,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="623">
+                <name>No-license UT: 1890 BONANZA DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1890 BONANZA DRIVE, PARK CITY, UT, 84060
+UT · 35,804 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#624</styleUrl>
+                <Point id="622">
+                    <coordinates>-111.49991909115596,40.66128528361847,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="628">
+                <name>No-license UT: 1351 KEARNS BOULEVARD, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1351 KEARNS BOULEVARD, PARK CITY, UT, 84060
+UT · 13,160 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#629</styleUrl>
+                <Point id="627">
+                    <coordinates>-111.50281612002901,40.6615161374053,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="633">
+                <name>No-license UT: 1790 BONANZA DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1790 BONANZA DRIVE, PARK CITY, UT, 84060
+UT · 14,852 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#634</styleUrl>
+                <Point id="632">
+                    <coordinates>-111.50089413306333,40.66045579885071,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="638">
+                <name>No-license UT: 1251 KEARNS BOULEVARD, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1251 KEARNS BOULEVARD, PARK CITY, UT, 84060
+UT · 25,935 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#639</styleUrl>
+                <Point id="637">
+                    <coordinates>-111.50402509422194,40.66094629853384,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="643">
+                <name>No-license UT: 1375 MUNCHKIN ROAD, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1375 MUNCHKIN ROAD, PARK CITY, UT, 84060
+UT · 13,896 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#644</styleUrl>
+                <Point id="642">
+                    <coordinates>-111.50260583815907,40.66031653567861,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="648">
+                <name>No-license UT: 1600 SNOW CREEK DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1600 SNOW CREEK DRIVE, PARK CITY, UT, 84060
+UT · 66,771 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#649</styleUrl>
+                <Point id="647">
+                    <coordinates>-111.50915353158653,40.66244064513883,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="653">
+                <name>No-license UT: 1100 IRON HORSE DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1100 IRON HORSE DRIVE, PARK CITY, UT, 84060
+UT · 11,247 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#654</styleUrl>
+                <Point id="652">
+                    <coordinates>-111.50361549685789,40.659318896450934,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="658">
+                <name>No-license UT: 1800 PARK AVENUE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1800 PARK AVENUE, PARK CITY, UT, 84060
+UT · 72,211 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#659</styleUrl>
+                <Point id="657">
+                    <coordinates>-111.50790128722758,40.66022681561289,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="663">
+                <name>No-license UT: 1760 PARK AVENUE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1760 PARK AVENUE, PARK CITY, UT, 84060
+UT · 56,648 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#664</styleUrl>
+                <Point id="662">
+                    <coordinates>-111.5066093863725,40.65949294973629,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="668">
+                <name>No-license UT: 950 IRON HORSE DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+950 IRON HORSE DRIVE, PARK CITY, UT, 84060
+UT · 33,001 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#669</styleUrl>
+                <Point id="667">
+                    <coordinates>-111.50548287327153,40.65886007700293,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="673">
+                <name>No-license UT: 875 IRON HORSE DRIVE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+875 IRON HORSE DRIVE, PARK CITY, UT, 84060
+UT · 16,635 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#674</styleUrl>
+                <Point id="672">
+                    <coordinates>-111.50592053518588,40.657856100509086,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="678">
+                <name>No-license UT: 1375 DEER VALLEY DRIVE SOUTH, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1375 DEER VALLEY DRIVE SOUTH, PARK CITY, UT, 84060
+UT · 18,898 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#679</styleUrl>
+                <Point id="677">
+                    <coordinates>-111.4831546572943,40.64313506020069,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="683">
+                <name>No-license UT: 1700 PARK AVENUE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+1700 PARK AVENUE, PARK CITY, UT, 84060
+UT · 12,715 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#684</styleUrl>
+                <Point id="682">
+                    <coordinates>-111.50671514775352,40.65776321173167,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="688">
+                <name>No-license UT: 675 MAIN STREET, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+675 MAIN STREET, PARK CITY, UT, 84060
+UT · 14,616 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#689</styleUrl>
+                <Point id="687">
+                    <coordinates>-111.4978080313233,40.64640476931782,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="693">
+                <name>No-license UT: 558 MAIN STREET, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+558 MAIN STREET, PARK CITY, UT, 84060
+UT · 10,193 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#694</styleUrl>
+                <Point id="692">
+                    <coordinates>-111.49633021779883,40.645064171721856,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="698">
+                <name>No-license UT: 545 MAIN STREET, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+545 MAIN STREET, PARK CITY, UT, 84060
+UT · 21,119 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#699</styleUrl>
+                <Point id="697">
+                    <coordinates>-111.4969989246852,40.645268150715175,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="703">
+                <name>No-license UT: 544 MAIN STREET, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+544 MAIN STREET, PARK CITY, UT, 84060
+UT · 11,386 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#704</styleUrl>
+                <Point id="702">
+                    <coordinates>-111.49614891781007,40.6447272035436,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="708">
+                <name>No-license UT: 525 MAIN STREET, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+525 MAIN STREET, PARK CITY, UT, 84060
+UT · 11,256 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#709</styleUrl>
+                <Point id="707">
+                    <coordinates>-111.49670215650397,40.644657095207165,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="713">
+                <name>No-license UT: 416 MAIN STREET, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+416 MAIN STREET, PARK CITY, UT, 84060
+UT · 10,096 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#714</styleUrl>
+                <Point id="712">
+                    <coordinates>-111.49535947568762,40.64335351547105,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="718">
+                <name>No-license UT: 449 MAIN STREET, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+449 MAIN STREET, PARK CITY, UT, 84060
+UT · 21,343 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#719</styleUrl>
+                <Point id="717">
+                    <coordinates>-111.49625832361946,40.64376026797396,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="723">
+                <name>No-license UT: UT</name>
+                <description>No-license state (not researched)
+UT
+UT · 13,787 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#724</styleUrl>
+                <Point id="722">
+                    <coordinates>-111.5643513390332,40.648478894943366,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="728">
+                <name>No-license UT: 36 RED CLOUD TRAIL, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+36 RED CLOUD TRAIL, PARK CITY, UT, 84060
+UT · 12,156 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#729</styleUrl>
+                <Point id="727">
+                    <coordinates>-111.50098549789531,40.61026055063965,0.0</coordinates>
+                </Point>
+            </Placemark>
+            <Placemark id="733">
+                <name>No-license UT: 9200 MARSAC AVENUE, PARK CITY, UT, 84060</name>
+                <description>No-license state (not researched)
+9200 MARSAC AVENUE, PARK CITY, UT, 84060
+UT · 21,125 SF
+74 mph wind
+Can solicit: No (State license/registration required)
+State license; threshold: Any amount (statutory exemptions) (general info, not legal advice)</description>
+                <styleUrl>#734</styleUrl>
+                <Point id="732">
+                    <coordinates>-111.50987566399247,40.61517123175557,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+        <Folder id="737">
+            <name>Bid Requests — 0 (0 with phone/email)</name>
+        </Folder>
+        <Folder id="738">
+            <Style id="741">
+                <IconStyle id="742">
+                    <color>ff00ff00</color>
+                    <colorMode>normal</colorMode>
+                    <scale>1</scale>
+                    <heading>0</heading>
+                    <Icon id="743">
+                        <href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href>
+                    </Icon>
+                </IconStyle>
+            </Style>
+            <name>Social Media — 1 (1 with phone/email)</name>
+            <Placemark id="740">
+                <name>Humane Society of Calvert County - kennel building (Sunderland, MD)</name>
+                <description>Social Media | has contact: Yes
+NEW this report
+storm damage |  | 2026-12-31 (11:59 AM CST, Google News timestamp)
+During the Dec. 28 storm an ~80-foot uprooted tree fell on and breached the roof of the Humane Society of Calvert County kennel building off Dalrymple Road in Sunderland, MD (~6:35 a.m.). Wells Home Improvement tarped the roof. The nonprofit's insurer preliminarily says the loss is not covered; the organization is appealing. President: 'We'll have to redo our entire kennel.' No damage estimate yet. Also fits the insurer/claim complaint category.
+Contact: Tanya Gott (president, quoted in article)
+Phone: 410-257-4908
+Email: Info@hsccrescue.com
+Can solicit: Yes (No state license)
+No state license for commercial roofing; check city/county rules (general info, not legal advice)
+Website: https://www.humanesocietyofcalvertcounty.org/
+Confidence: Medium - storm roof damage and insurer denial stated in article; building size and exact address not verified (pin at Sunderland town center)
+Source: https://www.somdnews.com/news/calvert/dog-shelter-damaged-by-fallen-tree/article_a31c4bec-b614-4895-a1db-02b2e368ed4c.html
+~1037 mi from Omaha</description>
+                <styleUrl>#741</styleUrl>
+                <Point id="739">
+                    <coordinates>-76.5983,38.6607,0.0</coordinates>
+                </Point>
+            </Placemark>
+        </Folder>
+    </Document>
+</kml>
