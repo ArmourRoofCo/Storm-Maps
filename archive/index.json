@@ -1,6 +1,24 @@
 {
  "dates": [
   {
+   "key": "2027-01-02",
+   "date": "2027-01-02",
+   "label": "Sat 01/02/2027",
+   "summary": "533 storm bldgs (490 w/ contact)",
+   "file": "archive/2027-01-02.html",
+   "kml": "archive/2027-01-02.kml",
+   "geojson": "archive/2027-01-02.geojson",
+   "counts": {
+    "swath_or_outline": 1,
+    "storm_building_with_contact": 490,
+    "storm_building_no_contact": 43,
+    "storm_report": 1127,
+    "callable_lead_pins": 533,
+    "kml_points": 1660
+   },
+   "archived_at": "2027-01-02T07:20:43-06:00"
+  },
+  {
    "key": "2027-01-01",
    "date": "2027-01-01",
    "label": "Fri 01/01/2027",
@@ -1484,6 +1502,6 @@
    "archived_at": "2026-10-19T18:06:09-05:00"
   }
  ],
- "latest": "2027-01-01",
+ "latest": "2027-01-02",
  "note": "Storm-Maps daily report archive. Root index.html is the latest report; each archive page has its own pins."
 }
